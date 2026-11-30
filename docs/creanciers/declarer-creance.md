@@ -3,7 +3,7 @@ description: Comment déclarer votre créance dans une faillite - Délai de 30 j
   procédure REGSOL, contenu obligatoire, déclarations tardives
 keywords: déclarer créance faillite, délai 30 jours belgique, REGSOL créance, formulaire
   déclaration créance faillite, procédure déclaration faillite
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # Déclarer votre créance dans les trente jours
 
@@ -106,6 +106,7 @@ Vous pouvez modifier votre déclaration après envoi, à condition de contacter 
 ## Pour aller plus loin
 
 - [Les sûretés et cautions dans la faillite](suretes-cautions.md)
+- [Comment savoir si une entreprise est en faillite](savoir-si-une-entreprise-est-en-faillite.md)
 - [La vérification des créances et les procès-verbaux](verification-contestation.md)
 - [Contester une créance admise dans la faillite](contester-creance.md)
 - [Le paiement des dividendes aux créanciers](paiement-dividendes.md)

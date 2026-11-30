@@ -122,6 +122,7 @@ Le choix dépend d'abord de votre situation concrète :
 
 ## Pour aller plus loin
 
+- [Règlement collectif de dettes ou faillite : le cas de l'indépendant](reglement-collectif-de-dettes-ou-faillite.md)
 - [Qu'est-ce qu'une faillite — définition et conditions](definition-faillite.md)
 - [Les dettes avant la faillite : intérêts, frais de recouvrement et saisies](dettes-avant-faillite.md)
 - [Le déroulement de la faillite : du jugement à l'inventaire](deroulement-phase-1-3.md)

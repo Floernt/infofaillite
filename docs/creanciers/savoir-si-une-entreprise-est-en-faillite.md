@@ -1,0 +1,131 @@
+---
+title: Savoir si une entreprise est en faillite
+description: 'Savoir si une entreprise belge est en faillite : BCE Public Search, Moniteur belge, Regsol. Où vérifier, ce que chaque source dit, et quoi faire ensuite.'
+keywords: comment savoir si une entreprise est en faillite, faillite moniteur belge, liste
+  des faillites, vérifier faillite entreprise belgique, BCE situation juridique faillite,
+  Regsol consulter faillite, numéro d'entreprise faillite
+updated: '2026-11-30'
+---
+# Comment savoir si une entreprise est en faillite en Belgique
+
+Pour savoir si une entreprise belge est en faillite, cherchez son numéro d'entreprise dans la **Public Search de la Banque-Carrefour des Entreprises (BCE)** : la rubrique « situation juridique » indique la faillite. Pour lire le jugement lui-même, consultez l'**extrait publié au Moniteur belge**, que le curateur doit faire paraître dans les cinq jours du jugement (article XX.107 du Code de droit économique). Le dossier complet de la faillite se trouve dans **Regsol**, le registre central de la solvabilité, dont l'accès est réservé aux créanciers et aux personnes qui justifient d'un intérêt.
+
+!!! note "Information générale"
+    Cette page explique où trouver l'information et ce qu'elle signifie. Elle ne remplace pas l'examen de votre situation par un avocat.
+
+---
+
+## Les trois sources, en un coup d'œil { #sources }
+
+| Source | Ce qu'elle vous dit | Accès | Délai |
+|---|---|---|---|
+| [BCE Public Search](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=fr) | La situation juridique de l'entreprise (faillite, liquidation, dissolution…) | Libre et gratuit | La base est reproduite avec un jour ouvrable de décalage |
+| [Moniteur belge](https://www.ejustice.just.fgov.be/cgi/welcome.pl?language=fr) | L'extrait du jugement : tribunal, date, curateur, délai pour déclarer les créances | Libre et gratuit | Publication dans les cinq jours du jugement |
+| [Regsol](https://www.regsol.be) | Le dossier de la faillite : déclarations de créance, procès-verbaux, rapports | Créanciers et intéressés, sur demande | Mis à jour au fil de la procédure |
+
+Commencez toujours par la BCE : c'est la recherche la plus rapide, et elle vous donne le numéro d'entreprise dont vous aurez besoin ensuite.
+
+---
+
+## 1. La BCE : la situation juridique de l'entreprise { #bce }
+
+La Banque-Carrefour des Entreprises enregistre toutes les entreprises actives en Belgique : sociétés, associations, mais aussi indépendants en personne physique. Sa [Public Search](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=fr) permet de chercher par numéro, par nom, par adresse ou par activité.
+
+Sur la fiche de l'entreprise, regardez la ligne **« Situation juridique »**. Une entreprise déclarée en faillite y apparaît comme telle, avec la date. Vous y lisez aussi la forme juridique, le siège et les personnes qui la représentent.
+
+Trois précautions :
+
+- **Cherchez par numéro, pas par nom.** Plusieurs entreprises portent parfois des noms proches, et une société peut exploiter un nom commercial différent de sa dénomination. Le numéro d'entreprise (dix chiffres, sous la forme 0123.456.789) figure sur les factures, les bons de commande et le site de l'entreprise.
+- **Une faillite très récente peut ne pas encore apparaître.** La Public Search reflète l'état de la base avec un jour ouvrable de décalage, et l'inscription suit elle-même le jugement.
+- **« Faillite » n'est pas la seule situation de crise.** Une entreprise peut être en liquidation volontaire, en dissolution judiciaire ou en réorganisation judiciaire. Ce ne sont pas des faillites, et vos droits n'y sont pas les mêmes. Voir [les alternatives à la faillite](../comprendre/procedures-alternatives.md).
+
+---
+
+## 2. Le Moniteur belge : le jugement de faillite { #moniteur }
+
+Le jugement qui déclare la faillite est publié par extrait au Moniteur belge, **par les soins du curateur et dans les cinq jours** de sa date (article XX.107, § 1er, du Code de droit économique). La même règle vaut pour le jugement qui fixe plus tard la date de cessation de paiement.
+
+L'extrait est la pièce la plus utile pour un créancier, parce que la loi en fixe le contenu :
+
+| L'extrait mentionne | Pourquoi c'est utile |
+|---|---|
+| L'identité de l'entreprise : dénomination ou nom, forme, siège, numéro d'entreprise | Vérifier qu'il s'agit bien de votre débiteur |
+| La date du jugement, le tribunal et le nom du juge-commissaire | Savoir quel tribunal suit la faillite |
+| La date de cessation de paiement, si elle a été fixée | Repérer la [période suspecte](../comprendre/periode-suspecte.md) |
+| Le nom, l'adresse et l'adresse électronique du ou des curateurs | Savoir qui contacter |
+| Le délai et les modalités de déclaration des créances dans le registre | **Ne pas manquer le délai** |
+| La date de dépôt du premier procès-verbal de vérification des créances | Savoir quand votre créance sera examinée |
+
+Le Moniteur belge se consulte gratuitement sur le site du [Service public fédéral Justice](https://www.ejustice.just.fgov.be/cgi/welcome.pl?language=fr). La recherche par mot permet de taper le nom de l'entreprise ou son numéro.
+
+C'est aussi au Moniteur que se trouvent les **« listes des faillites »** que beaucoup cherchent : il n'existe pas de liste officielle séparée, mais la publication quotidienne des jugements. Pour une vue d'ensemble chiffrée, Statbel publie chaque mois le nombre de faillites (voir notre note sur [les faillites de 2025](../actualites/2026-11-12-faillites-2025-statbel.md)).
+
+---
+
+## 3. Regsol : le dossier de la faillite { #regsol }
+
+Depuis 2017, chaque faillite a un dossier électronique dans le **registre central de la solvabilité**, Regsol. La loi lui donne la valeur de **source authentique** pour tous les actes et données qui y sont enregistrés (article XX.15). Le registre est tenu par les deux ordres d'avocats du pays (article XX.16).
+
+Regsol n'est pas un annuaire public. Y ont accès, pour leur mission, les magistrats, les curateurs, le failli et **les créanciers** (article XX.18). Tout autre **tiers intéressé** peut demander l'accès à tout ou partie du dossier au juge-commissaire. Le juge peut limiter l'accès à certaines pièces confidentielles.
+
+En pratique, Regsol vous sert surtout pour :
+
+- [déclarer votre créance](declarer-creance.md), dans le délai fixé par le jugement, qui ne peut dépasser **trente jours** (article XX.104) ;
+- suivre la [vérification des créances](verification-contestation.md) et l'état de la vôtre ;
+- lire les rapports du curateur sur l'avancement de la faillite.
+
+---
+
+## Vous venez d'apprendre la faillite : que faire ? { #que-faire }
+
+La faillite arrête les poursuites individuelles. Pour être payé, même partiellement, vous devez passer par la procédure. Ce que vous faites ensuite dépend de votre place :
+
+| Vous êtes… | La première chose à faire |
+|---|---|
+| **Fournisseur, prestataire, bailleur** avec des factures impayées | [Déclarer votre créance](declarer-creance.md) sur Regsol dans le délai, avec vos factures |
+| **Fournisseur** dont les marchandises sont encore chez l'entreprise | Vérifier si votre contrat prévoit une réserve de propriété, et revendiquer vite : voir [sûretés et cautions](suretes-cautions.md) |
+| **Client** qui a versé un acompte | Déclarer l'acompte comme créance ; demander au curateur s'il poursuit le contrat |
+| **Travailleur** de l'entreprise | Vous inscrire comme demandeur d'emploi, déclarer votre créance, puis vous tourner vers le [Fonds de fermeture des entreprises](fonds-de-fermeture-des-entreprises.md) |
+| **Caution** de l'entreprise | Lire [ce que la faillite change pour la caution](suretes-cautions.md) avant de payer |
+
+Votre rang de paiement dépend de votre créance : voir [les créanciers par catégorie](creanciers-categories.md) et [le paiement des dividendes](paiement-dividendes.md).
+
+!!! warning "Le délai court depuis le jugement, pas depuis le jour où vous l'apprenez"
+    Le délai de déclaration est fixé par le jugement et figure dans l'extrait publié au Moniteur belge. Si vous découvrez la faillite tard, déclarez quand même : une déclaration tardive reste possible, mais elle coûte plus cher et vous ne participez qu'aux répartitions faites sur l'actif non encore distribué.
+
+---
+
+## Faillite, liquidation, réorganisation : ne pas confondre { #confusions }
+
+| Situation | Ce que cela veut dire pour vous |
+|---|---|
+| **Faillite** | Un curateur réalise les biens et paie les créanciers selon leur rang. Déclarez votre créance. |
+| **Liquidation volontaire** | La société a décidé de fermer ; un liquidateur règle les dettes. Adressez-vous à lui. |
+| **Dissolution judiciaire** | Le tribunal dissout la société et désigne un liquidateur. |
+| **Réorganisation judiciaire (PRJ)** | L'entreprise continue, protégée de ses créanciers pendant un sursis, pour négocier un accord ou un plan. Voir [infoprj.be](https://infoprj.be). |
+
+Une entreprise en réorganisation judiciaire n'est pas en faillite, même si elle ne paie plus ses dettes pendant le sursis. Ses créanciers ont d'autres démarches à accomplir, dans d'autres délais.
+
+---
+
+## Questions fréquentes { #faq }
+
+**La recherche sur la BCE est-elle payante ?** Non. La Public Search de la Banque-Carrefour des Entreprises est libre et gratuite, sans inscription.
+
+**Combien de temps après le jugement la faillite est-elle publiée ?** Le curateur doit faire publier l'extrait au Moniteur belge dans les cinq jours du jugement (article XX.107 du Code de droit économique).
+
+**Puis-je consulter le dossier Regsol d'une entreprise sans être créancier ?** Pas directement. Les créanciers y ont accès ; un autre tiers doit justifier d'un intérêt et demander l'accès au juge-commissaire (article XX.18).
+
+**Un indépendant en faillite apparaît-il aussi à la BCE ?** Oui. Un indépendant en personne physique est une entreprise inscrite à la BCE, et sa faillite est publiée au Moniteur belge comme celle d'une société, sous son nom et son numéro d'entreprise.
+
+**L'entreprise a été déclarée en faillite il y a deux mois. Est-il trop tard pour réclamer ?** Le délai normal de déclaration est passé, mais une déclaration tardive reste possible. Faites-la sans attendre : voir [déclarer sa créance](declarer-creance.md).
+
+---
+
+## Pour aller plus loin
+
+- [Déclarer votre créance dans les trente jours](declarer-creance.md)
+- [Les créanciers par catégorie](creanciers-categories.md)
+- [Le curateur et le juge-commissaire](../comprendre/acteurs.md)
+- [La vue chronologique de la faillite](../comprendre/deroulement-chronologique.md)
+- [Les délais importants](../delais.md)

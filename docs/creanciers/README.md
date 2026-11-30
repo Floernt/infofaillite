@@ -3,7 +3,7 @@ description: Guide complet pour les créanciers d'une faillite en Belgique - Dé
   votre créance, comprendre la vérification, recevoir votre dividende
 keywords: créancier faillite belgique, déclarer créance faillite, délai 30 jours créance,
   dividende faillite, rang créanciers belgique
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # Je suis créancier d'une entreprise en faillite
 
@@ -19,6 +19,8 @@ Votre client, locataire ou partenaire commercial a été déclaré en faillite ?
 [**Contester une créance** Contester une créance admise d'un autre créancier.](contester-creance.md){ .ifa-subtile }
 [**Paiement des dividendes** Quand et combien vous serez payé, selon votre rang.](paiement-dividendes.md){ .ifa-subtile }
 [**Créanciers par catégorie** Travailleurs, fisc, ONSS, bailleur, fournisseurs.](creanciers-categories.md){ .ifa-subtile }
+[**Vérifier une faillite** BCE, Moniteur belge et Regsol : savoir si votre débiteur est en faillite.](savoir-si-une-entreprise-est-en-faillite.md){ .ifa-subtile }
+[**Fonds de fermeture** Ce que le FFE paie aux travailleurs, plafonds et démarches.](fonds-de-fermeture-des-entreprises.md){ .ifa-subtile }
 </div>
 
 ---

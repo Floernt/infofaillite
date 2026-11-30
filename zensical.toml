@@ -79,6 +79,8 @@ nav = [
     { "Paiement des dividendes" = "creanciers/paiement-dividendes.md" },
     { "Vos droits" = "creanciers/droits-specifiques.md" },
     { "Créanciers par catégorie" = "creanciers/creanciers-categories.md" },
+    { "Vérifier une faillite" = "creanciers/savoir-si-une-entreprise-est-en-faillite.md" },
+    { "Fonds de fermeture" = "creanciers/fonds-de-fermeture-des-entreprises.md" },
   ] },
   { "Comprendre la procédure" = [
     "comprendre/README.md",
@@ -94,6 +96,7 @@ nav = [
     { "Liquidation et responsabilités" = "comprendre/liquidation-actifs.md" },
     { "La clôture" = "comprendre/cloture.md" },
     { "Les alternatives à la faillite" = "comprendre/procedures-alternatives.md" },
+    { "Règlement collectif ou faillite" = "comprendre/reglement-collectif-de-dettes-ou-faillite.md" },
   ] },
   { "Guides" = [
     "guides/README.md",
