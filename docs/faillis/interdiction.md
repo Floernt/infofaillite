@@ -3,6 +3,7 @@ description: L'interdiction de gérer en Belgique - Causes, durée, conséquence
   l'éviter, registre JustBan
 keywords: interdiction de gérer belgique, interdiction gérer faillite, JustBan, fautes
   graves faillite, durée interdiction, contestation interdiction
+published: '2026-03-05'
 updated: '2026-10-29'
 public:
 - independant

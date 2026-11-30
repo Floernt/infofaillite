@@ -6,6 +6,7 @@ keywords: failli belgique, que faire faillite, société en faillite dirigeant, 
 public:
 - independant
 - dirigeant
+published: '2026-03-05'
 updated: '2026-11-12'
 ---
 # Je suis en faillite : par où commencer ?

@@ -3,6 +3,7 @@ description: 'Vos droits de créancier dans la faillite : information, contestat
   assemblée générale, recours et actions en responsabilité contre les dirigeants.'
 keywords: droits créanciers faillite, REGSOL consultation créancier, assemblée créanciers
   faillite, action responsabilité dirigeants, contester honoraires curateur belgique
+published: '2026-03-05'
 updated: '2026-11-30'
 ---
 # Vos droits dans la procédure de faillite

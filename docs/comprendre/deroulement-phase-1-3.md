@@ -3,6 +3,7 @@ description: Le déroulement de la faillite de A à Z - Jugement déclaratif, de
   de faillite, inventaire et déclarations de créances (phases 1 à 3)
 keywords: déroulement faillite belgique, jugement déclaratif faillite, descente faillite,
   inventaire faillite, déclarer créance délai, phases faillite
+published: '2026-03-06'
 updated: '2026-10-29'
 ---
 # Le déroulement de la faillite : du jugement à l'inventaire

@@ -4,6 +4,7 @@ description: 'Savoir si une entreprise belge est en faillite : BCE Public Search
 keywords: comment savoir si une entreprise est en faillite, faillite moniteur belge, liste
   des faillites, vérifier faillite entreprise belgique, BCE situation juridique faillite,
   Regsol consulter faillite, numéro d'entreprise faillite
+published: '2026-11-30'
 updated: '2026-11-30'
 ---
 # Comment savoir si une entreprise est en faillite en Belgique

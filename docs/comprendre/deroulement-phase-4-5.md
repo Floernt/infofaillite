@@ -3,6 +3,7 @@ description: Vérification des créances, liquidation des actifs et clôture de 
   - Phases 4 et 5 de la procédure de faillite en Belgique
 keywords: vérification créances faillite, liquidation actifs faillite, clôture faillite,
   procès-verbal créances, dividendes faillite belgique
+published: '2026-03-06'
 updated: '2026-11-06'
 ---
 # La vérification des créances, la liquidation et la clôture

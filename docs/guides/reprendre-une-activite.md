@@ -7,6 +7,7 @@ keywords: reprendre une activité après faillite, travailler pendant la faillit
 public:
 - independant
 - dirigeant
+published: '2026-11-12'
 updated: '2026-11-30'
 ---
 # Rebondir après la faillite : reprendre une activité en six étapes

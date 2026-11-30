@@ -4,6 +4,7 @@ description: 'Règlement collectif de dettes ou faillite ? Qui y a droit, l''ind
 keywords: règlement collectif de dettes, règlement collectif de dettes ou faillite, règlement
   collectif de dettes indépendant, médiation de dettes, médiateur de dettes, faillite
   personne physique, effacement des dettes
+published: '2026-11-30'
 updated: '2026-11-30'
 public:
 - independant

@@ -3,6 +3,7 @@ description: La vérification des créances dans la faillite - Les trois procès
   comment le curateur examine votre créance, admission et réserve
 keywords: vérification créance faillite, procès verbal créance faillite, admission
   créance faillite belgique, réserve créance faillite, REGSOL créances
+published: '2026-03-05'
 updated: '2026-10-29'
 ---
 # La vérification des créances et les procès-verbaux

@@ -3,6 +3,7 @@ description: L'effacement automatique des dettes après faillite - Conditions, p
   exceptions et refus
 keywords: effacement dettes belgique, faillite effacement, dettes post-faillite, fautes
   graves faillite, contestation effacement
+published: '2026-03-05'
 updated: '2026-11-27'
 public:
 - independant

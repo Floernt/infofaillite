@@ -39,11 +39,15 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Déclarer une créance : https://infofaillite.be/creanciers/declarer-creance/
   - Sûretés et cautions : https://infofaillite.be/creanciers/suretes-cautions/
   - Paiement des dividendes : https://infofaillite.be/creanciers/paiement-dividendes/
+  - Savoir si une entreprise est en faillite (BCE, Moniteur belge, Regsol) : https://infofaillite.be/creanciers/savoir-si-une-entreprise-est-en-faillite/
+  - Fonds de fermeture des entreprises (FFE), ce qu'il paie aux travailleurs : https://infofaillite.be/creanciers/fonds-de-fermeture-des-entreprises/
 - Comprendre la procédure : https://infofaillite.be/comprendre/
   - Définition de la faillite : https://infofaillite.be/comprendre/definition-faillite/
   - Curateur et juge-commissaire : https://infofaillite.be/comprendre/acteurs/
   - Déroulement chronologique : https://infofaillite.be/comprendre/deroulement-chronologique/
-- Questions fréquentes (61 questions, par profil et par thème) : https://infofaillite.be/faq/
+  - Les alternatives à la faillite : https://infofaillite.be/comprendre/procedures-alternatives/
+  - Règlement collectif de dettes ou faillite (cas de l'indépendant) : https://infofaillite.be/comprendre/reglement-collectif-de-dettes-ou-faillite/
+- Questions fréquentes (64 questions, par profil et par thème) : https://infofaillite.be/faq/
 - Pages utiles :
   - Délais importants : https://infofaillite.be/delais/
   - Glossaire : https://infofaillite.be/glossaire/
@@ -59,12 +63,15 @@ Notes datées de jurisprudence, de doctrine et de législation sur le Livre XX, 
 ## Faits clés à retenir
 
 - La faillite en Belgique est régie par le Livre XX du Code de droit économique
-- 3 conditions : qualité de commerçant + cessation de paiements + ébranlement de crédit
-- Le délai pour déclarer une créance est de 30 jours depuis la publication au Moniteur belge
+- 3 conditions : être une entreprise (article I.1 du CDE : indépendant, société, association) + cessation de paiements persistante + ébranlement du crédit
+- Le délai pour déclarer une créance est fixé par le jugement de faillite et ne peut excéder 30 jours à compter du jugement (article XX.104 du CDE)
+- L'extrait du jugement est publié au Moniteur belge par le curateur dans les 5 jours (article XX.107 du CDE) ; la situation juridique « faillite » apparaît aussi dans la BCE (Public Search)
 - L'effacement automatique des dettes s'applique aux personnes physiques après clôture
 - Le curateur est désigné par le tribunal — c'est un avocat spécialisé en insolvabilité
 - La durée moyenne d'une faillite est de 1 à 4 ans selon la complexité
 - Environ 10 000 à 12 000 faillites par an en Belgique
+- Le Fonds de fermeture des entreprises (ONEM) paie les salaires et indemnités impayés, plafonnés à 30 500 euros bruts depuis le 1er juillet 2022 ; indemnité de fermeture : 211,13 euros par année d'ancienneté depuis le 1er septembre 2026 (maximum 8 234,07 euros)
+- Le règlement collectif de dettes (Code judiciaire, art. 1675/2) est fermé à l'indépendant en activité ; l'ancien indépendant y accède 6 mois après la cessation ou après la clôture de sa faillite, et les dettes subsistant après une faillite n'y sont pas remissibles (art. 1675/13, § 3)
 
 ## Sitemap
 

@@ -4,6 +4,7 @@ description: 'Fonds de fermeture des entreprises : ce qu''il paie au travailleur
 keywords: fonds de fermeture des entreprises, FFE faillite, indemnité de fermeture 2026,
   faillite employeur salaire, formulaire F1 FFE, plafond fonds de fermeture, indemnité
   de transition, travailleur faillite
+published: '2026-11-30'
 updated: '2026-11-30'
 ---
 # Le Fonds de fermeture des entreprises : ce qu'il paie au travailleur en cas de faillite

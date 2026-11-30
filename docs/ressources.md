@@ -3,6 +3,7 @@ description: Ressources officielles et contacts utiles pour la faillite en Belgi
   - REGSOL, tribunaux, SPF Justice, organismes d'aide, textes légaux
 keywords: ressources faillite belgique, REGSOL, tribunaux entreprise belgique, SPF
   Justice faillite, aide faillite indépendant, Fonds Fermeture Entreprises
+published: '2026-03-05'
 updated: '2026-11-26'
 ---
 # Ressources et organismes utiles
