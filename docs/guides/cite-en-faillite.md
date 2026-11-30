@@ -1,7 +1,5 @@
 ---
-description: 'Cité en faillite, pas à pas : lire la citation, comprendre le rôle de
-  la chambre des entreprises en difficulté et du procureur du Roi, envisager une alternative,
-  préparer l''audience, le jugement et les recours.'
+description: 'Cité en faillite, pas à pas : lire la citation, chambre des entreprises en difficulté, procureur du Roi, alternatives, audience, jugement et recours.'
 keywords: cité en faillite que faire, citation en faillite étapes, assignation en
   faillite créancier, procureur du Roi citation faillite, se défendre contre une citation
   en faillite, appel jugement de faillite délai, opposition jugement de faillite

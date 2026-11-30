@@ -1,8 +1,5 @@
 ---
-description: Les alternatives à la faillite en Belgique - Réorganisation judiciaire
-  (mesures amiables, PRJ privée, PRJ publique, régime des grandes entreprises), liquidation
-  volontaire, dissolution judiciaire au lieu de la faillite - Comparaison et choix
-  après la réforme de 2023
+description: 'Les alternatives à la faillite en Belgique : réorganisation judiciaire (amiable, PRJ privée ou publique), liquidation volontaire, dissolution judiciaire.'
 keywords: éviter faillite belgique, réorganisation judiciaire vs faillite, PRJ privée,
   PRJ publique, mesures amiables insolvabilité, réforme PRJ 2023, liquidation volontaire
   belgique, alternatives faillite, prévention insolvabilité belgique
