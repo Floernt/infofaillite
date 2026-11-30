@@ -15,6 +15,11 @@
 {% extends "base.html" %}
 
 {% set _is_note = page and page.meta and page.meta.type and page.meta.resume %}
+{#- Page de fond (audit SEO du 30/11/2026) : ni accueil, ni note, ni À propos / Contact.
+    Elle porte l'auteur en clair dans le bandeau et un JSON-LD `Article`, comme les notes :
+    sujet YMYL, l'auteur doit être visible et lisible par les moteurs. -#}
+{% set _is_fond = page and page.meta and page.meta.updated and not _is_note and not page.is_homepage
+   and page.url not in ['a-propos/', 'contact/'] %}
 {% set _types = {
   'jurisprudence': 'Jurisprudence',
   'doctrine': 'Doctrine',
@@ -53,6 +58,13 @@
 {% set _content = (page.content | trim) if page and page.content else "" %}
 {% set _has_h1 = _content[:3] == "<h1" %}
 {% set _h1_parts = _content | split("</h1>") %}
+
+{#- Titre de la page suivi du nom court du site : avec « - {{ config.site_name }} » (35 à 45 signes),
+    9 titres sur 10 dépassaient 60 signes et étaient coupés dans Google (audit du 30/11/2026). -#}
+{% block htmltitle %}
+  {%- set _t = page.meta.title if (page and page.meta and page.meta.title) else ((page.title | striptags) if (page and page.title) else '') -%}
+  <title>{% if _t %}{{ _t }} · infofaillite{% else %}{{ config.site_name }}{% endif %}</title>
+{% endblock %}
 
 {% block extrahead %}
   {#- Icônes complémentaires au favicon SVG (zensical.toml) et aperçu de partage -#}
@@ -114,6 +126,22 @@
       }
     </script>
   {% endif %}
+  {% if _is_fond %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": {{ (page.meta.title if page.meta.title else (page.title | striptags))|tojson }},
+        {% if page.meta.description %}"description": {{ page.meta.description|tojson }},{% endif %}
+        "dateModified": {{ (page.meta.updated|string)|tojson }},
+        "inLanguage": "fr-BE",
+        "mainEntityOfPage": {{ page.canonical_url|tojson }},
+        "author": {"@type": "Person", "name": "Florian Ernotte", "jobTitle": "Avocat", "url": {{ (config.site_url ~ 'a-propos/') | tojson }}},
+        "image": {{ (config.site_url ~ 'assets/og-image.png') | tojson }},
+        "publisher": {"@type": "Organization", "name": "Info-Faillite", "url": "https://infofaillite.be", "logo": {"@type": "ImageObject", "url": {{ (config.site_url ~ 'assets/icon-512.png') | tojson }}}}
+      }
+    </script>
+  {% endif %}
 {% endblock %}
 
 {% block tabs %}{% endblock %}
@@ -151,7 +179,7 @@
         </div>
       {% endif %}
       {% if page.meta and page.meta.updated and not _is_note %}
-        <div class="ifa-pagehead__meta">Mise à jour le {{ format_fr(page.meta.updated) }}</div>
+        <div class="ifa-pagehead__meta">Mise à jour le {{ format_fr(page.meta.updated) }}{% if _is_fond %} · Par <a href="{{ 'a-propos/' | url }}">Florian Ernotte</a>, avocat{% endif %}</div>
       {% endif %}
     </div>
   </section>

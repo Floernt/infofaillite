@@ -3,6 +3,8 @@ description: Les questions fréquentes des faillis et des dirigeants sont regrou
   dans la FAQ générale d'infofaillite.be
 keywords: questions fréquentes faillite, FAQ faillite belgique, failli questions
 updated: '2026-10-29'
+# Simple renvoi vers la FAQ générale : hors sitemap et noindex (audit SEO du 30/11/2026)
+draft: true
 ---
 # Questions fréquentes : je suis en faillite
 
