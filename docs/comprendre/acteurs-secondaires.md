@@ -3,7 +3,8 @@ description: Le tribunal de l'entreprise, le procureur du Roi, le failli et les 
   dans la procédure de faillite - Rôles et droits
 keywords: tribunal entreprise faillite, procureur roi faillite, failli obligations
   droits, créanciers faillite catégories, fonds fermeture entreprises
-updated: '2026-10-29'
+published: '2026-03-06'
+updated: '2026-11-30'
 ---
 # Les autres acteurs de la faillite
 

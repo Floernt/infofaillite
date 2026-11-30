@@ -3,7 +3,8 @@ description: Droits du failli - Être entendu, secours alimentaire, contester cr
   travailler, ouvrir courrier
 keywords: droits failli, secours alimentaire, être entendu, contester créances, travailler
   faillite, effets personnels
-updated: '2026-10-29'
+published: '2026-03-05'
+updated: '2026-11-30'
 public:
 - independant
 - dirigeant

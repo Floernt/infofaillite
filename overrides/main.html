@@ -133,10 +133,11 @@
         "@type": "Article",
         "headline": {{ (page.meta.title if page.meta.title else (page.title | striptags))|tojson }},
         {% if page.meta.description %}"description": {{ page.meta.description|tojson }},{% endif %}
+        {% if page.meta.published %}"datePublished": {{ (page.meta.published|string)|tojson }},{% endif %}
         "dateModified": {{ (page.meta.updated|string)|tojson }},
         "inLanguage": "fr-BE",
         "mainEntityOfPage": {{ page.canonical_url|tojson }},
-        "author": {"@type": "Person", "name": "Florian Ernotte", "jobTitle": "Avocat", "url": {{ (config.site_url ~ 'a-propos/') | tojson }}},
+        "author": {"@type": "Person", "name": "Florian Ernotte", "jobTitle": "Avocat", "url": {{ (config.site_url ~ 'a-propos/') | tojson }}, "sameAs": ["https://florianernotte.be"]},
         "image": {{ (config.site_url ~ 'assets/og-image.png') | tojson }},
         "publisher": {"@type": "Organization", "name": "Info-Faillite", "url": "https://infofaillite.be", "logo": {"@type": "ImageObject", "url": {{ (config.site_url ~ 'assets/icon-512.png') | tojson }}}}
       }

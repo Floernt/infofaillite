@@ -4,30 +4,31 @@ description: 'Savoir si une entreprise belge est en faillite : BCE Public Search
 keywords: comment savoir si une entreprise est en faillite, faillite moniteur belge, liste
   des faillites, vérifier faillite entreprise belgique, BCE situation juridique faillite,
   Regsol consulter faillite, numéro d'entreprise faillite
+published: '2026-11-30'
 updated: '2026-11-30'
 ---
 # Comment savoir si une entreprise est en faillite en Belgique
 
-Pour savoir si une entreprise belge est en faillite, cherchez son numéro d'entreprise dans la **Public Search de la Banque-Carrefour des Entreprises (BCE)** : la rubrique « situation juridique » indique la faillite. Pour lire le jugement lui-même, consultez l'**extrait publié au Moniteur belge**, que le curateur doit faire paraître dans les cinq jours du jugement (article XX.107 du Code de droit économique). Le dossier complet de la faillite se trouve dans **Regsol**, le registre central de la solvabilité, dont l'accès est réservé aux créanciers et aux personnes qui justifient d'un intérêt.
+Pour savoir si une entreprise belge est en faillite, cherchez son numéro d'entreprise dans la **Public Search de la Banque-Carrefour des Entreprises (BCE)** : la rubrique « situation juridique » indique la faillite. Pour lire le jugement lui-même, consultez l'**extrait publié au Moniteur belge**, que le curateur doit faire paraître dans les cinq jours du jugement (article XX.107 du Code de droit économique). **Regsol**, le registre central de la solvabilité, donne aussi les informations de base du dossier (date du jugement, curateur, délai de déclaration) ; le dossier complet est réservé aux créanciers et aux personnes qui justifient d'un intérêt.
 
 !!! note "Information générale"
     Cette page explique où trouver l'information et ce qu'elle signifie. Elle ne remplace pas l'examen de votre situation par un avocat.
 
 ---
 
-## Les trois sources, en un coup d'œil { #sources }
+## Où vérifier si une entreprise est en faillite ? { #sources }
 
 | Source | Ce qu'elle vous dit | Accès | Délai |
 |---|---|---|---|
 | [BCE Public Search](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=fr) | La situation juridique de l'entreprise (faillite, liquidation, dissolution…) | Libre et gratuit | La base est reproduite avec un jour ouvrable de décalage |
 | [Moniteur belge](https://www.ejustice.just.fgov.be/cgi/welcome.pl?language=fr) | L'extrait du jugement : tribunal, date, curateur, délai pour déclarer les créances | Libre et gratuit | Publication dans les cinq jours du jugement |
-| [Regsol](https://www.regsol.be) | Le dossier de la faillite : déclarations de créance, procès-verbaux, rapports | Créanciers et intéressés, sur demande | Mis à jour au fil de la procédure |
+| [Regsol](https://www.regsol.be) | Les informations de base du dossier, puis le dossier complet : déclarations de créance, procès-verbaux, rapports | Informations de base : libres ; dossier complet : créanciers et intéressés | Mis à jour au fil de la procédure |
 
-Commencez toujours par la BCE : c'est la recherche la plus rapide, et elle vous donne le numéro d'entreprise dont vous aurez besoin ensuite.
+Commencez par la BCE pour obtenir le numéro d'entreprise exact, puis cherchez ce numéro sur Regsol : vous y lirez la date du jugement, le curateur et la date limite de déclaration des créances.
 
 ---
 
-## 1. La BCE : la situation juridique de l'entreprise { #bce }
+## Que montre la BCE sur une entreprise en faillite ? { #bce }
 
 La Banque-Carrefour des Entreprises enregistre toutes les entreprises actives en Belgique : sociétés, associations, mais aussi indépendants en personne physique. Sa [Public Search](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=fr) permet de chercher par numéro, par nom, par adresse ou par activité.
 
@@ -41,7 +42,7 @@ Trois précautions :
 
 ---
 
-## 2. Le Moniteur belge : le jugement de faillite { #moniteur }
+## Que contient la publication de la faillite au Moniteur belge ? { #moniteur }
 
 Le jugement qui déclare la faillite est publié par extrait au Moniteur belge, **par les soins du curateur et dans les cinq jours** de sa date (article XX.107, § 1er, du Code de droit économique). La même règle vaut pour le jugement qui fixe plus tard la date de cessation de paiement.
 
@@ -62,11 +63,13 @@ C'est aussi au Moniteur que se trouvent les **« listes des faillites »** que b
 
 ---
 
-## 3. Regsol : le dossier de la faillite { #regsol }
+## Que trouve-t-on sur Regsol ? { #regsol }
 
 Depuis 2017, chaque faillite a un dossier électronique dans le **registre central de la solvabilité**, Regsol. La loi lui donne la valeur de **source authentique** pour tous les actes et données qui y sont enregistrés (article XX.15). Le registre est tenu par les deux ordres d'avocats du pays (article XX.16).
 
-Regsol n'est pas un annuaire public. Y ont accès, pour leur mission, les magistrats, les curateurs, le failli et **les créanciers** (article XX.18). Tout autre **tiers intéressé** peut demander l'accès à tout ou partie du dossier au juge-commissaire. Le juge peut limiter l'accès à certaines pièces confidentielles.
+Regsol affiche les **informations de base** des dossiers d'insolvabilité : c'est la source la plus rapide pour connaître la date du jugement, le curateur désigné et la date limite de déclaration des créances.
+
+Le **dossier complet** est réservé : y ont accès, pour leur mission, les magistrats, les curateurs, le failli et **les créanciers** (article XX.18). Tout autre **tiers intéressé** peut demander l'accès à tout ou partie du dossier au juge-commissaire, qui peut limiter l'accès à certaines pièces confidentielles.
 
 En pratique, Regsol vous sert surtout pour :
 
@@ -95,7 +98,7 @@ Votre rang de paiement dépend de votre créance : voir [les créanciers par cat
 
 ---
 
-## Faillite, liquidation, réorganisation : ne pas confondre { #confusions }
+## Faillite, liquidation ou réorganisation : quelle différence ? { #confusions }
 
 | Situation | Ce que cela veut dire pour vous |
 |---|---|
@@ -114,7 +117,7 @@ Une entreprise en réorganisation judiciaire n'est pas en faillite, même si ell
 
 **Combien de temps après le jugement la faillite est-elle publiée ?** Le curateur doit faire publier l'extrait au Moniteur belge dans les cinq jours du jugement (article XX.107 du Code de droit économique).
 
-**Puis-je consulter le dossier Regsol d'une entreprise sans être créancier ?** Pas directement. Les créanciers y ont accès ; un autre tiers doit justifier d'un intérêt et demander l'accès au juge-commissaire (article XX.18).
+**Puis-je consulter le dossier Regsol d'une entreprise sans être créancier ?** Les informations de base, oui. Le dossier complet, non : les créanciers y ont accès, mais un autre tiers doit justifier d'un intérêt et demander l'accès au juge-commissaire (article XX.18).
 
 **Un indépendant en faillite apparaît-il aussi à la BCE ?** Oui. Un indépendant en personne physique est une entreprise inscrite à la BCE, et sa faillite est publiée au Moniteur belge comme celle d'une société, sous son nom et son numéro d'entreprise.
 

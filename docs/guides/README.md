@@ -7,7 +7,8 @@ public:
 - independant
 - dirigeant
 - creancier
-updated: '2026-11-12'
+published: '2026-11-12'
+updated: '2026-11-30'
 ---
 # Guides pas à pas
 

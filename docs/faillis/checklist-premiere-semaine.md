@@ -3,7 +3,8 @@ description: Checklist pratique après le jugement de faillite - Ce qu'il faut f
   dans les 7 premiers jours et dans les premières semaines
 keywords: que faire après jugement faillite, checklist faillite belgique, premières
   actions faillite, priorités failli, semaine faillite
-updated: '2026-11-27'
+published: '2026-03-06'
+updated: '2026-11-30'
 public:
 - independant
 - dirigeant

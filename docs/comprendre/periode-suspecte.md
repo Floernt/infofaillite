@@ -4,6 +4,7 @@ description: 'La période suspecte en Belgique : actes inopposables à la masse,
 keywords: période suspecte faillite belgique, nullité actes faillite, paiements préférentiels
   annulation, inopposabilité à la masse, actes suspects faillite, protection créanciers
   faillite
+published: '2026-03-06'
 updated: '2026-11-30'
 ---
 # La période suspecte et les nullités en faillite

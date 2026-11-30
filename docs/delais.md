@@ -3,7 +3,8 @@ description: Tableau récapitulatif de tous les délais de la procédure de fail
   en Belgique - Créanciers, faillis, curateur, recours judiciaires
 keywords: délais faillite belgique, 30 jours déclaration créance, délai appel jugement
   faillite, procès-verbaux vérification dates
-updated: '2026-11-27'
+published: '2026-03-05'
+updated: '2026-11-30'
 ---
 # Les délais importants à ne pas manquer
 

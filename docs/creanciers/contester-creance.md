@@ -3,7 +3,8 @@ description: Contester une créance dans la faillite - Défendre votre créance 
   par le curateur, former un contredit contre une créance admise, délais et procédure
 keywords: contester créance faillite belgique, contredit faillite, défense créance
   contestée, procédure contestation créancier, délai 1 mois contredit faillite
-updated: '2026-05-13'
+published: '2026-03-06'
+updated: '2026-11-30'
 ---
 # Contester une créance dans la faillite
 

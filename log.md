@@ -6,6 +6,14 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-11-30] seo | Passe SEO et GEO sur les trois pages du jour, FAQ, llms.txt, datePublished (François Hagege)
+
+- **FAQ** : `savoir-si-debiteur-en-faillite` (BCE, délai XX.107) et `salaires-impayes-ffe` (plafond 30 500 euros) enrichies et reliées aux nouvelles pages ; trois questions ajoutées : `indemnite-de-fermeture`, `reglement-collectif-ou-faillite`, `reglement-collectif-apres-faillite` (64 questions, JSON-LD régénéré).
+- **datePublished** : nouvelle clé `published` (date du premier commit de la page) sur les 41 pages de fond ; le gabarit l'émet dans le JSON-LD `Article`. À poser à la main sur toute nouvelle page de fond. Effet de bord : le commit fait passer « Mise à jour le » au 30/11 sur ces pages.
+- **Auteur** : `sameAs` florianernotte.be dans le `Person` des pages de fond.
+- **llms.txt** : les trois pages et les alternatives à la faillite ajoutées ; faits clés corrigés (« qualité de commerçant » remplacée par la notion d'entreprise ; délai de déclaration compté depuis le jugement, XX.104, et non depuis la publication) ; faits du FFE et du règlement collectif ajoutés.
+- **Pages du jour** : intertitres en questions ; Regsol corrigé (la page disait l'annuaire fermé : Regsol affiche les informations de base des dossiers, seul le dossier complet est réservé, comme le disait déjà la FAQ).
+
 ## [2026-11-30] ingest | Trois pages de fond sur des requêtes mesurées (François Hagege)
 
 Sujets choisis par recoupement Planificateur Google Ads (Belgique), Ubersuggest et Trends : demande de 100 à 1 000 recherches par mois chacun, difficulté faible (Ubersuggest 20, 5, 9), aucune page dédiée sur le site.

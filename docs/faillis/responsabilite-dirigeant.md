@@ -6,7 +6,8 @@ keywords: responsabilité dirigeant faillite, article XX.225, article XX.227, ar
   administrateur faillite, article 51 CRAF, prescription 2:143 CSA
 public:
 - dirigeant
-updated: '2026-11-27'
+published: '2026-10-29'
+updated: '2026-11-30'
 ---
 # Votre responsabilité personnelle de dirigeant
 

@@ -4,6 +4,7 @@ description: 'Droits des créanciers selon leur catégorie : salarié, bailleur,
 keywords: créancier salarié faillite, bailleur commercial faillite, banque hypothèque
   faillite, fournisseur chirographaire faillite, ONSS privilège faillite, administration
   fiscale faillite
+published: '2026-03-06'
 updated: '2026-11-30'
 ---
 # Les droits des créanciers selon leur catégorie

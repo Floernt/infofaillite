@@ -3,7 +3,8 @@ description: Les sûretés et cautions dans la faillite - Hypothèques, gages, p
   cautions personnelles et leur déclaration dans la procédure
 keywords: hypothèque faillite belgique, gage faillite, caution faillite, sûreté réelle
   faillite, privilège créancier faillite, déclaration créance
-updated: '2026-11-27'
+published: '2026-03-06'
+updated: '2026-11-30'
 ---
 # Les sûretés et cautions dans la faillite
 

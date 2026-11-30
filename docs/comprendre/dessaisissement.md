@@ -3,7 +3,8 @@ description: Le dessaisissement en faillite - Perte du droit de gérer ses biens
   de la masse faillie, biens insaisissables, revendications des tiers
 keywords: dessaisissement faillite belgique, masse faillie, biens insaisissables faillite,
   curateur gestion biens, revendication propriété faillite
-updated: '2026-10-29'
+published: '2026-03-05'
+updated: '2026-11-30'
 ---
 # Le dessaisissement
 

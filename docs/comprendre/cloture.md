@@ -3,7 +3,8 @@ description: La clôture de la faillite - Types de clôture, effacement automati
   des dettes pour personnes physiques, décharge de caution, fin du dessaisissement
 keywords: clôture faillite belgique, fin faillite, effacement dettes faillite, insuffisance
   actif, décharge caution faillite, jugement clôture
-updated: '2026-11-27'
+published: '2026-03-05'
+updated: '2026-11-30'
 ---
 # La clôture de la faillite
 
