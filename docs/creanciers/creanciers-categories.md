@@ -24,7 +24,7 @@ Pour le reste — arriérés de salaire antérieurs, pécule de vacances, indemn
 
 Le mécanisme le plus important pour les travailleurs est le Fonds de Fermeture des Entreprises. Le FFE paie rapidement les arriérés de salaire (jusqu'à trois mois), les indemnités de préavis, les pécules de vacances et les indemnités de licenciement — sans attendre la clôture de la faillite. Le délai de paiement est généralement de deux à quatre mois après la demande.
 
-Pour bénéficier de cette intervention, le travailleur doit introduire sa demande directement auprès du FFE ([www.fermeture.belgium.be](https://www.fermeture.belgium.be)), en parallèle de sa déclaration de créance auprès du curateur. Une fois qu'il a payé, le FFE se subroge dans les droits du travailleur et devient lui-même créancier de la masse pour les montants avancés.
+Pour bénéficier de cette intervention, le travailleur doit introduire sa demande directement auprès du FFE ([onem.be/ffe](https://www.onem.be/ffe) ; voir aussi [notre page sur le Fonds de fermeture](fonds-de-fermeture-des-entreprises.md)), en parallèle de sa déclaration de créance auprès du curateur. Une fois qu'il a payé, le FFE se subroge dans les droits du travailleur et devient lui-même créancier de la masse pour les montants avancés.
 
 !!! tip "Conseil pour les travailleurs"
     Introduisez votre demande auprès du FFE dès que possible après le jugement de faillite — n'attendez pas la clôture. Le FFE est votre principal filet de sécurité et son intervention est rapide par rapport aux délais habituels de la procédure de faillite.

@@ -106,6 +106,7 @@ Vous pouvez modifier votre déclaration après envoi, à condition de contacter 
 ## Pour aller plus loin
 
 - [Les sûretés et cautions dans la faillite](suretes-cautions.md)
+- [Comment savoir si une entreprise est en faillite](savoir-si-une-entreprise-est-en-faillite.md)
 - [La vérification des créances et les procès-verbaux](verification-contestation.md)
 - [Contester une créance admise dans la faillite](contester-creance.md)
 - [Le paiement des dividendes aux créanciers](paiement-dividendes.md)
