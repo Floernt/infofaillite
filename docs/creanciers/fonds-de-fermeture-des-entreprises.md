@@ -7,7 +7,7 @@ keywords: fonds de fermeture des entreprises, FFE faillite, indemnité de fermet
 published: '2026-11-30'
 updated: '2026-11-30'
 ---
-# Le Fonds de fermeture des entreprises : ce qu'il paie au travailleur en cas de faillite
+# Le Fonds de fermeture des entreprises : ce qu'il paie au travailleur en cas de faillite
 
 Le **Fonds de fermeture des entreprises** (FFE) paie aux travailleurs ce que leur employeur en faillite ne peut plus leur payer : salaires, pécule de vacances, prime de fin d'année, indemnité de rupture, dans la limite d'un **plafond global de 30 500 euros bruts** pour les fermetures depuis le 1er juillet 2022. Il verse aussi, sous conditions, une **indemnité de fermeture** forfaitaire de 211,13 euros par année d'ancienneté. Le Fonds est institué auprès de l'ONEM (article 27 de la loi du 26 juin 2002 relative aux fermetures d'entreprises) et paie sans attendre la fin de la faillite.
 

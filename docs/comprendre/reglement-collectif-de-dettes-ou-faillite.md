@@ -9,7 +9,7 @@ updated: '2026-11-30'
 public:
 - independant
 ---
-# Règlement collectif de dettes ou faillite : quelle procédure pour un indépendant ?
+# Règlement collectif de dettes ou faillite : quelle procédure pour un indépendant ?
 
 Le **règlement collectif de dettes** est réservé aux personnes physiques qui ne sont pas des entreprises : salariés, allocataires, pensionnés (article 1675/2 du Code judiciaire). Un **indépendant en activité** est une entreprise au sens du Code de droit économique : ses dettes relèvent de la **faillite** ou de la réorganisation judiciaire, pas du règlement collectif.
 
