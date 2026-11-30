@@ -6,6 +6,16 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-11-30] seo | Corrections de l'audit SEO et GEO (François Hagege)
+
+Audit du 30/11/2026 (site en ligne, Search Console, dépôt). Corrections sans changement de fond :
+- `overrides/main.html` : titre d'onglet et de résultat `Titre · infofaillite` au lieu de `Titre - Guide de la Faillite en Belgique` (35 signes de suffixe, 9 titres sur 10 coupés dans Google) ; pages de fond (`_is_fond` : ni accueil, ni note, ni À propos / Contact) signées dans le bandeau « Par Florian Ernotte, avocat » (lien vers À propos) et balisées en JSON-LD `Article` (auteur `Person`, `jobTitle`, `dateModified`), comme les notes.
+- `docs/robots.txt` créé (absent : 404) : `Allow: /` et déclaration du sitemap.
+- `faillis/faq.md` et `creanciers/faq.md` (renvois de 27 et 39 mots) en `draft: true` : hors sitemap, `noindex`, toujours accessibles par leur adresse.
+- 15 descriptions de pages de fond et de guides ramenées sous 160 signes (les notes d'actualité ne sont pas touchées).
+- Search Console : sitemap déclaré sur `sc-domain:infofaillite.be` (aucun ne l'était), lu le jour même, 53 pages.
+- Restent à décider (éditorial) : 20 titres de page de plus de 60 signes, version néerlandaise, page qui porte l'effacement face à florianernotte.be.
+
 ## [2026-11-27] edit | Cautions : régime transitoire de XX.176, dirigeant, recours
 
 Suite de l'entrée ci-dessous, sur deux arbitrages de Florian.

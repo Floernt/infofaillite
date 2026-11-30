@@ -1,5 +1,6 @@
 ---
-description: 'Faire aveu de faillite pas à pas : cessation de paiements, délai d''un mois, pièces, dépôt de l''aveu sur Regsol, jugement et premiers jours.'
+description: 'Faire aveu de faillite pas à pas : cessation de paiements, délai d''un
+  mois, pièces, dépôt de l''aveu sur Regsol, jugement et premiers jours.'
 keywords: aveu de faillite étapes, comment faire aveu de faillite, délai d'un mois
   aveu, déposer aveu Regsol, pièces aveu de faillite, jugement de faillite sur aveu,
   indépendant, dirigeant de société
@@ -7,7 +8,7 @@ public:
 - independant
 - dirigeant
 draft: true
-updated: '2026-11-26'
+updated: '2026-11-30'
 ---
 # Faire aveu de faillite en six étapes
 

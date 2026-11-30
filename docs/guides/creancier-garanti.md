@@ -1,12 +1,13 @@
 ---
-description: 'Créancier garanti dans une faillite, pas à pas : hypothèque, gage ou privilège, déclaration, suspension des poursuites, vente du bien, rang et cautions.'
+description: 'Créancier garanti dans une faillite, pas à pas : hypothèque, gage ou
+  privilège, déclaration, suspension des poursuites, vente du bien, rang et cautions.'
 keywords: créancier hypothécaire faillite, gage fonds de commerce faillite, privilège
   faillite, banque créancier faillite, vente immeuble hypothéqué faillite, rang créancier
   garanti, solde non couvert chirographaire, poursuivre la caution, guide créancier
 public:
 - creancier
 draft: true
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # Créancier garanti : hypothèque, gage, privilège, en six étapes
 

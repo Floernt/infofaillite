@@ -1,9 +1,10 @@
 ---
-description: 'Droits des créanciers selon leur catégorie : salarié, bailleur, banque, fournisseur, ONSS, administration fiscale. Ce que la loi prévoit pour chacun.'
+description: 'Droits des créanciers selon leur catégorie : salarié, bailleur, banque,
+  fournisseur, ONSS, administration fiscale. Ce que la loi prévoit pour chacun.'
 keywords: créancier salarié faillite, bailleur commercial faillite, banque hypothèque
   faillite, fournisseur chirographaire faillite, ONSS privilège faillite, administration
   fiscale faillite
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # Les droits des créanciers selon leur catégorie
 

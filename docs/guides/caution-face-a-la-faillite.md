@@ -1,5 +1,6 @@
 ---
-description: 'Caution d''un débiteur en faillite, pas à pas : votre engagement, ce que le créancier peut réclamer, la décharge, le conjoint ou cohabitant, la clôture.'
+description: 'Caution d''un débiteur en faillite, pas à pas : votre engagement, ce
+  que le créancier peut réclamer, la décharge, le conjoint ou cohabitant, la clôture.'
 keywords: caution faillite étapes, caution du failli que faire, décharge caution disproportion,
   caution consommateur faillite, conjoint caution faillite, cohabitant caution, caution
   dirigeant société faillie, effacement caution, guide caution
@@ -8,7 +9,7 @@ public:
 - dirigeant
 - independant
 draft: true
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # Caution : votre engagement face à la faillite, en six étapes
 

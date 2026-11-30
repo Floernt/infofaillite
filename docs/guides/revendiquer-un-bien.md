@@ -1,12 +1,13 @@
 ---
-description: 'Revendiquer un bien qui se trouve chez le failli, pas à pas : vérifier votre droit, réunir la preuve, agir auprès du curateur à temps, saisir le tribunal.'
+description: 'Revendiquer un bien qui se trouve chez le failli, pas à pas : vérifier
+  votre droit, réunir la preuve, agir auprès du curateur à temps, saisir le tribunal.'
 keywords: revendiquer un bien faillite, revendication curateur, réserve de propriété
   faillite, bien en leasing faillite, marchandises en dépôt faillite, consignation
   faillite, premier procès-verbal de vérification, guide créancier
 public:
 - creancier
 draft: true
-updated: '2026-11-12'
+updated: '2026-11-30'
 ---
 # Revendiquer un bien chez le failli en cinq étapes
 

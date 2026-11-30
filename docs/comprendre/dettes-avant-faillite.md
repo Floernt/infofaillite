@@ -1,9 +1,11 @@
 ---
-description: 'Dettes avant la faillite en Belgique : intérêts, frais de recouvrement, saisie sur salaire, quotités insaisissables et activité indépendante malgré les dettes.'
+description: 'Dettes avant la faillite en Belgique : intérêts, frais de recouvrement,
+  saisie sur salaire, quotités insaisissables et activité indépendante malgré les
+  dettes.'
 keywords: dettes qui augmentent belgique, intérêts de retard dette, frais de recouvrement
   belgique, saisie sur salaire belgique, quotité insaisissable, saisie-arrêt salaire,
   indépendant complémentaire dettes, huissier saisie belgique
-updated: '2026-11-26'
+updated: '2026-11-30'
 ---
 # Les dettes avant la faillite : intérêts, frais et saisies
 

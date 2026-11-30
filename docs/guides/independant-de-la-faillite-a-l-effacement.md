@@ -1,12 +1,13 @@
 ---
-description: 'Indépendant déclaré en faillite, pas à pas : jugement, dessaisissement, curateur, vérification des créances, vente des biens, clôture et effacement.'
+description: 'Indépendant déclaré en faillite, pas à pas : jugement, dessaisissement,
+  curateur, vérification des créances, vente des biens, clôture et effacement.'
 keywords: indépendant faillite étapes, faillite personne physique mode d'emploi, effacement
   des dettes faillite, dessaisissement indépendant, refus d'effacement, conjoint du
   failli, caution du failli, guide failli
 public:
 - independant
 draft: true
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # Indépendant en nom propre : de la faillite à l'effacement, en huit étapes
 

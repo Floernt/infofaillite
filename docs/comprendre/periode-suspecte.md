@@ -1,9 +1,10 @@
 ---
-description: 'La période suspecte en Belgique : actes inopposables à la masse, report de la date de cessation de paiement, actes frauduleux et conséquences pour les tiers.'
+description: 'La période suspecte en Belgique : actes inopposables à la masse, report
+  de la date de cessation de paiement, actes frauduleux et conséquences pour les tiers.'
 keywords: période suspecte faillite belgique, nullité actes faillite, paiements préférentiels
   annulation, inopposabilité à la masse, actes suspects faillite, protection créanciers
   faillite
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # La période suspecte et les nullités en faillite
 

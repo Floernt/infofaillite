@@ -1,5 +1,6 @@
 ---
-description: 'Dirigeant d''une société en faillite, pas à pas : jugement, documents à remettre, cautions, compte courant, responsabilité, clôture, interdiction de gérer.'
+description: 'Dirigeant d''une société en faillite, pas à pas : jugement, documents
+  à remettre, cautions, compte courant, responsabilité, clôture, interdiction de gérer.'
 keywords: dirigeant société faillite étapes, gérant SRL faillite que faire, administrateur
   faillite mode d'emploi, caution dirigeant faillite, compte courant administrateur,
   responsabilité dirigeant faillite, période suspecte dirigeant, interdiction de gérer,
@@ -7,7 +8,7 @@ keywords: dirigeant société faillite étapes, gérant SRL faillite que faire, 
 public:
 - dirigeant
 draft: true
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # Dirigeant : la faillite de votre société en sept étapes
 
