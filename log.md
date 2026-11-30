@@ -6,6 +6,12 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-11-30] edit | Vérifier une faillite enrichie d'après la première page de Google ; correction sur Regsol (François Hagege)
+
+- Analyse de la première page de Google Belgique (« comment savoir si une entreprise est en faillite ») : BCE, droitbelge.be, Bizzy, guideimmo.be, Test-Achats ; questions affichées : santé financière, endettement, liste des entreprises en difficulté.
+- `creanciers/savoir-si-une-entreprise-est-en-faillite.md` : statut et situation juridique de la BCE ; les deux recherches du Moniteur belge ; nouvelle section « signes avant-coureurs » (comptes annuels à la Centrale des bilans de la BNB, liens vers infoprj) ; trois questions ajoutées.
+- ⚠️ **Correction factuelle sur Regsol** : Regsol ne se consulte qu'avec un compte (eID ou itsme) ; sans compte, seules les listes de curateurs sont publiques ; le dossier est réservé aux créanciers et intéressés. La FAQ (`savoir-si-debiteur-en-faillite`) présentait Regsol comme une recherche libre par nom ou numéro : rectifiée (BCE puis Moniteur). À valider par Florian.
+
 ## [2026-11-30] seo | Passe SEO et GEO sur les trois pages du jour, FAQ, llms.txt, datePublished (François Hagege)
 
 - **FAQ** : `savoir-si-debiteur-en-faillite` (BCE, délai XX.107) et `salaires-impayes-ffe` (plafond 30 500 euros) enrichies et reliées aux nouvelles pages ; trois questions ajoutées : `indemnite-de-fermeture`, `reglement-collectif-ou-faillite`, `reglement-collectif-apres-faillite` (64 questions, JSON-LD régénéré).
