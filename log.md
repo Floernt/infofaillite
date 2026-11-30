@@ -6,6 +6,15 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-11-30] ingest | Trois pages de fond sur des requêtes mesurées (François Hagege)
+
+Sujets choisis par recoupement Planificateur Google Ads (Belgique), Ubersuggest et Trends : demande de 100 à 1 000 recherches par mois chacun, difficulté faible (Ubersuggest 20, 5, 9), aucune page dédiée sur le site.
+- `creanciers/savoir-si-une-entreprise-est-en-faillite.md` : BCE Public Search, extrait au Moniteur belge (XX.107, contenu de l'extrait), Regsol (XX.15, XX.16, XX.18), que faire selon son profil, confusions avec liquidation et PRJ.
+- `creanciers/fonds-de-fermeture-des-entreprises.md` : loi du 26 juin 2002 (art. 3, 18, 27, 35, 36, 39, 41, 42) et barèmes de l'ONEM relevés le 30/11/2026 (indemnité de fermeture 211,13 euros par an depuis le 01/09/2026, plafond 8 234,07 ; indemnités contractuelles plafonnées à 30 500 euros bruts depuis le 01/07/2022) ; démarches et formulaire F1.
+- `comprendre/reglement-collectif-de-dettes-ou-faillite.md` : C. jud. art. 1675/2, 1675/7, 1675/13, 1675/13bis, 1675/14 ; loi du 15 avril 2018, art. 254 (« commerçant » lu comme « entreprise ») ; l'indépendant exclu, délai de six mois, dettes du failli non remissibles après clôture.
+- Menu, grilles de rubrique, liens depuis `declarer-creance` et `procedures-alternatives`.
+- `creanciers-categories.md` : lien mort `fermeture.belgium.be` remplacé par onem.be/ffe et la nouvelle page. ⚠️ À relire par Florian dans ce même encadré : « jusqu'à trois mois » d'arriérés et « délai de deux à quatre mois », non retrouvés sur le site de l'ONEM ; et la demande au FFE se fait après acceptation de la créance par le curateur (formulaire F1), pas « en parallèle ». Même lien mort dans le guide brouillon `travailleur-entreprise-en-faillite.md`.
+
 ## [2026-11-30] seo | Corrections de l'audit SEO et GEO (François Hagege)
 
 Audit du 30/11/2026 (site en ligne, Search Console, dépôt). Corrections sans changement de fond :
