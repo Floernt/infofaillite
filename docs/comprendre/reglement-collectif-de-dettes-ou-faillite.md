@@ -11,14 +11,16 @@ public:
 ---
 # Règlement collectif de dettes ou faillite : quelle procédure pour un indépendant ?
 
-Le **règlement collectif de dettes** est réservé aux personnes physiques qui ne sont pas des entreprises : salariés, allocataires, pensionnés (article 1675/2 du Code judiciaire). Un **indépendant en activité** est une entreprise au sens du Code de droit économique : ses dettes relèvent de la **faillite** ou de la réorganisation judiciaire, pas du règlement collectif. Un **ancien indépendant** peut demander un règlement collectif six mois après avoir cessé son activité ou, s'il a été déclaré en faillite, après la clôture de la faillite. Mais les dettes qui subsistent après une faillite ne peuvent pas être remises dans un règlement collectif : c'est l'**effacement**, propre à la faillite, qui les éteint.
+Le **règlement collectif de dettes** est réservé aux personnes physiques qui ne sont pas des entreprises : salariés, allocataires, pensionnés (article 1675/2 du Code judiciaire). Un **indépendant en activité** est une entreprise au sens du Code de droit économique : ses dettes relèvent de la **faillite** ou de la réorganisation judiciaire, pas du règlement collectif.
+
+Un **ancien indépendant** peut demander un règlement collectif six mois après avoir cessé son activité ou, s'il a été déclaré en faillite, après la clôture de la faillite. Mais les dettes qui subsistent après une faillite ne peuvent pas être remises dans un règlement collectif : c'est l'**effacement**, propre à la faillite, qui les éteint.
 
 !!! note "Information générale"
     Cette page compare deux procédures. Le choix dépend de votre situation exacte (activité en cours ou arrêtée, faillite ou non, nature des dettes) : faites-la examiner avant d'agir.
 
 ---
 
-## Les deux procédures en un tableau { #comparaison }
+## Règlement collectif de dettes ou faillite : quelles différences ? { #comparaison }
 
 | | Règlement collectif de dettes | Faillite |
 |---|---|---|
@@ -33,7 +35,7 @@ Le **règlement collectif de dettes** est réservé aux personnes physiques qui 
 
 ---
 
-## Pourquoi un indépendant ne peut pas demander un règlement collectif { #independant }
+## Un indépendant peut-il demander un règlement collectif de dettes ? { #independant }
 
 L'article 1675/2 du Code judiciaire ouvre le règlement collectif à « toute personne physique qui n'a pas la qualité de commerçant ». Le texte n'a pas été réécrit depuis la réforme de 2018, mais une règle générale en change la lecture : depuis la loi du 15 avril 2018 portant réforme du droit des entreprises, la notion de « commerçant » doit être comprise, dans toutes les lois, comme « entreprise » au sens de l'article I.1 du Code de droit économique (article 254 de cette loi).
 
@@ -44,7 +46,7 @@ Or l'article I.1 range parmi les entreprises **toute personne physique qui exerc
 
 ---
 
-## L'ancien indépendant : le délai de six mois et la clôture { #ancien-independant }
+## Quand un ancien indépendant peut-il demander un règlement collectif ? { #ancien-independant }
 
 Le même article prévoit le cas de celui qui a été indépendant autrefois. Il ne peut introduire une requête en règlement collectif que :
 
@@ -60,7 +62,7 @@ Le choix n'est pas libre de toute contrainte : un indépendant en cessation de p
 
 ---
 
-## Après une faillite, le règlement collectif ne remet pas les anciennes dettes { #apres-faillite }
+## Le règlement collectif efface-t-il les dettes restées après une faillite ? { #apres-faillite }
 
 C'est le point que la plupart des explications oublient. Dans un plan de règlement judiciaire, le juge **ne peut pas accorder de remise** pour « les dettes d'un failli subsistant après la clôture de la faillite » (article 1675/13, § 3, du Code judiciaire). La seule exception vise les faillites clôturées sous l'ancienne loi du 18 avril 1851, hors condamnation pour banqueroute (§ 4).
 
@@ -74,13 +76,15 @@ C'est pourquoi l'effacement se défend pendant la faillite, et non après. Voir 
 
 ---
 
-## Comment se déroule un règlement collectif de dettes { #deroulement }
+## Comment se déroule un règlement collectif de dettes ? { #deroulement }
 
 **La requête.** Elle est introduite devant le juge du domicile du débiteur. La personne qui « n'est pas en état, de manière durable, de payer ses dettes exigibles ou encore à échoir » peut la déposer, à condition de ne pas avoir « manifestement organisé son insolvabilité » (article 1675/2).
 
 **La décision d'admissibilité.** Elle fait naître une situation de concours entre les créanciers : le cours des intérêts est suspendu, le patrimoine devient indisponible, et les voies d'exécution sont suspendues (article 1675/7). Un médiateur de dettes est désigné.
 
-**Le plan.** Le médiateur cherche d'abord un plan amiable avec les créanciers. À défaut, le juge peut imposer un **plan de règlement judiciaire**, d'une durée de **trois à cinq ans**, avec, au besoin, une remise partielle des dettes, même en capital, après réalisation des biens saisissables (article 1675/13). Même lorsque le juge s'écarte des quotités insaisissables, vos revenus ne peuvent descendre sous le montant du revenu d'intégration sociale (article 1675/13, § 5). Si aucun plan n'est possible faute de ressources, le juge peut accorder une **remise totale** des dettes (article 1675/13bis).
+**Le plan.** Le médiateur cherche d'abord un plan amiable avec les créanciers. À défaut, le juge peut imposer un **plan de règlement judiciaire**, d'une durée de **trois à cinq ans**, avec, au besoin, une remise partielle des dettes, même en capital, après réalisation des biens saisissables (article 1675/13).
+
+Même lorsque le juge s'écarte des quotités insaisissables, vos revenus ne peuvent descendre sous le montant du revenu d'intégration sociale (article 1675/13, § 5). Si aucun plan n'est possible faute de ressources, le juge peut accorder une **remise totale** des dettes (article 1675/13bis).
 
 **Le suivi.** Le médiateur contrôle l'exécution du plan, et vous devez lui signaler sans délai tout changement de votre situation (article 1675/14). En cas de manquement, le plan peut être révoqué ; une nouvelle requête est alors impossible pendant cinq ans (article 1675/2, alinéa 3).
 
@@ -88,7 +92,7 @@ C'est pourquoi l'effacement se défend pendant la faillite, et non après. Voir 
 
 ---
 
-## Médiation de dettes et règlement collectif : la différence { #mediation-de-dettes }
+## Médiation de dettes ou règlement collectif : quelle différence ? { #mediation-de-dettes }
 
 On parle de « médiation de dettes » pour deux choses distinctes :
 

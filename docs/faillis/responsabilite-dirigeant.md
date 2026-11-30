@@ -7,7 +7,7 @@ keywords: responsabilité dirigeant faillite, article XX.225, article XX.227, ar
 public:
 - dirigeant
 published: '2026-10-29'
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # Votre responsabilité personnelle de dirigeant
 

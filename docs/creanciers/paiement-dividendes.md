@@ -4,7 +4,7 @@ description: Le paiement des dividendes aux créanciers dans la faillite - Ordre
 keywords: dividende faillite belgique, paiement créanciers faillite, ordre paiement
   faillite, CDC caisse dépôts faillite, chirographaire privilégié dividende
 published: '2026-03-05'
-updated: '2026-10-29'
+updated: '2026-11-30'
 ---
 # Le paiement des dividendes aux créanciers
 

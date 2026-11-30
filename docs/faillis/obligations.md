@@ -4,7 +4,7 @@ description: Obligations légales du failli - Documents à fournir, convocations
 keywords: obligations failli, documents faillite, inventaire, descente faillite, collaboration
   curateur, banqueroute
 published: '2026-03-05'
-updated: '2026-11-27'
+updated: '2026-11-30'
 public:
 - independant
 - dirigeant

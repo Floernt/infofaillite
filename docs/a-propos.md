@@ -4,7 +4,7 @@ description: À propos d'Info-Faillite - Guide de référence sur la faillite en
 keywords: à propos infofaillite, Florian Ernotte, vademecum tribunal entreprise liège,
   guide faillite belgique, sources légales faillite
 published: '2026-03-05'
-updated: '2026-09-02'
+updated: '2026-11-30'
 ---
 # À propos
 

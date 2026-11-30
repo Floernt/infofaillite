@@ -16,7 +16,7 @@ Pour savoir si une entreprise belge est en faillite, cherchez son numéro d'entr
 
 ---
 
-## Les trois sources, en un coup d'œil { #sources }
+## Où vérifier si une entreprise est en faillite ? { #sources }
 
 | Source | Ce qu'elle vous dit | Accès | Délai |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Commencez par la BCE pour obtenir le numéro d'entreprise exact, puis cherchez c
 
 ---
 
-## 1. La BCE : la situation juridique de l'entreprise { #bce }
+## Que montre la BCE sur une entreprise en faillite ? { #bce }
 
 La Banque-Carrefour des Entreprises enregistre toutes les entreprises actives en Belgique : sociétés, associations, mais aussi indépendants en personne physique. Sa [Public Search](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=fr) permet de chercher par numéro, par nom, par adresse ou par activité.
 
@@ -42,7 +42,7 @@ Trois précautions :
 
 ---
 
-## 2. Le Moniteur belge : le jugement de faillite { #moniteur }
+## Que contient la publication de la faillite au Moniteur belge ? { #moniteur }
 
 Le jugement qui déclare la faillite est publié par extrait au Moniteur belge, **par les soins du curateur et dans les cinq jours** de sa date (article XX.107, § 1er, du Code de droit économique). La même règle vaut pour le jugement qui fixe plus tard la date de cessation de paiement.
 
@@ -63,7 +63,7 @@ C'est aussi au Moniteur que se trouvent les **« listes des faillites »** que b
 
 ---
 
-## 3. Regsol : le dossier de la faillite { #regsol }
+## Que trouve-t-on sur Regsol ? { #regsol }
 
 Depuis 2017, chaque faillite a un dossier électronique dans le **registre central de la solvabilité**, Regsol. La loi lui donne la valeur de **source authentique** pour tous les actes et données qui y sont enregistrés (article XX.15). Le registre est tenu par les deux ordres d'avocats du pays (article XX.16).
 
@@ -98,7 +98,7 @@ Votre rang de paiement dépend de votre créance : voir [les créanciers par cat
 
 ---
 
-## Faillite, liquidation, réorganisation : ne pas confondre { #confusions }
+## Faillite, liquidation ou réorganisation : quelle différence ? { #confusions }
 
 | Situation | Ce que cela veut dire pour vous |
 |---|---|

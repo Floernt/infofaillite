@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 # Questions fréquentes sur la faillite
 
@@ -1023,7 +1023,7 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "name": "Comment savoir qu'un client ou un fournisseur est en faillite ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le registre Regsol est la source la plus rapide : une recherche par nom ou par numéro d'entreprise donne la date du jugement, le curateur désigné et la date limite de déclaration des créances. Le jugement est aussi publié par extrait au Moniteur belge. Le curateur écrit aux créanciers qu'il connaît, mais ce courrier n'est pas une condition pour agir. Le délai de déclaration court même si vous n'avez reçu aucune notification, et l'ignorance de la faillite ne le suspend pas. Pour les clients qui montrent des signes de fragilité (retards répétés, procédure de réorganisation en cours), une consultation régulière de Regsol évite les mauvaises surprises."
+        "text": "Le registre Regsol est la source la plus rapide : une recherche par nom ou par numéro d'entreprise donne la date du jugement, le curateur désigné et la date limite de déclaration des créances. Le jugement est aussi publié par extrait au Moniteur belge, dans les cinq jours (article XX.107 du CDE). Pour être sûr de viser la bonne entreprise, relevez d'abord son numéro d'entreprise dans la Public Search de la Banque-Carrefour des Entreprises (BCE), dont la rubrique « situation juridique » indique aussi la faillite. Le curateur écrit aux créanciers qu'il connaît, mais ce courrier n'est pas une condition pour agir. Le délai de déclaration court même si vous n'avez reçu aucune notification, et l'ignorance de la faillite ne le suspend pas. Pour les clients qui montrent des signes de fragilité (retards répétés, procédure de réorganisation en cours), une consultation régulière de Regsol évite les mauvaises surprises."
       }
     },
     {
@@ -1113,7 +1113,16 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "name": "Qui paie les salaires impayés ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le travailleur est un créancier privilégié : une partie de sa créance est payée avant les autres créanciers. Comme l'actif est souvent insuffisant, le Fonds de fermeture des entreprises (FFE), géré par l'ONEM, intervient lorsque l'employeur ne peut plus payer. Il prend en charge, dans certaines limites, les arriérés de salaire, la prime de fin d'année, le pécule de vacances et les indemnités de rupture. Il verse aussi, sous conditions d'âge et d'ancienneté, une indemnité de fermeture. Pour la plupart de ces montants, le FFE n'intervient qu'après l'acceptation de la créance par le curateur. Il devient ensuite lui-même créancier dans la faillite pour les sommes avancées. Les plafonds et conditions exacts se vérifient auprès du FFE."
+        "text": "Le travailleur est un créancier privilégié : une partie de sa créance est payée avant les autres créanciers. Comme l'actif est souvent insuffisant, le Fonds de fermeture des entreprises (FFE), géré par l'ONEM, intervient lorsque l'employeur ne peut plus payer. Il prend en charge, dans certaines limites, les arriérés de salaire, la prime de fin d'année, le pécule de vacances et les indemnités de rupture. Il verse aussi, sous conditions d'âge et d'ancienneté, une indemnité de fermeture. Pour la plupart de ces montants, le FFE n'intervient qu'après l'acceptation de la créance par le curateur. Il devient ensuite lui-même créancier dans la faillite pour les sommes avancées. Pour une fermeture depuis le 1er juillet 2022, son intervention dans ces montants est plafonnée à 30 500 euros bruts au total (barème de l'ONEM)."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#indemnite-de-fermeture",
+      "name": "Ai-je droit à une indemnité de fermeture, et de combien ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'indemnité de fermeture est un forfait que le Fonds de fermeture des entreprises paie quand l'employeur ne le fait pas. Il faut avoir été engagé pour une durée indéterminée, avoir au moins un an d'ancienneté, et que le contrat ait été rompu par l'employeur ou pour un motif grave imputable à celui-ci (article 18 de la loi du 26 juin 2002). L'entreprise doit avoir occupé au moins vingt travailleurs en moyenne ; entre cinq et dix-neuf, l'indemnité n'est due qu'en cas de faillite. Pour une fermeture à partir du 1er septembre 2026, elle s'élève à 211,13 euros par année d'ancienneté (vingt au maximum), plus 211,13 euros par année d'âge au-delà de 45 ans passée dans l'entreprise (dix-neuf au maximum), soit 8 234,07 euros au plus. Elle est versée automatiquement, sans formulaire."
       }
     },
     {
@@ -1303,6 +1312,24 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Oui. C'est même la seule voie régulière pour poursuivre une activité avec ses éléments existants : fonds de commerce, clientèle, enseigne, matériel. Le failli ou l'ancien dirigeant participe à la vente comme n'importe quel acquéreur, paie un prix conforme au marché et doit pouvoir justifier l'origine des fonds. Le curateur et le juge-commissaire examinent ces opérations de près, pour éviter qu'un montage permette de récupérer les actifs à vil prix. En contrepartie, un rachat régulier offre la sécurité juridique d'un transfert en bonne et due forme."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#reglement-collectif-ou-faillite",
+      "name": "Un indépendant peut-il demander un règlement collectif de dettes plutôt que la faillite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pas tant qu'il exerce. Le règlement collectif de dettes est réservé aux personnes physiques qui ne sont pas des entreprises (article 1675/2 du Code judiciaire, lu avec l'article 254 de la loi du 15 avril 2018). L'indépendant en activité, y compris en profession libérale, relève de la réorganisation judiciaire ou de la faillite. L'ancien indépendant peut introduire une requête six mois après la cessation de son activité ou, s'il a été déclaré en faillite, après la clôture de la faillite."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#reglement-collectif-apres-faillite",
+      "name": "Après ma faillite, un règlement collectif peut-il effacer les dettes qui restent ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Dans un plan de règlement collectif, le juge ne peut pas accorder de remise pour les dettes d'un failli qui subsistent après la clôture de la faillite (article 1675/13, § 3, du Code judiciaire). Ces dettes-là s'éteignent par l'effacement, propre à la faillite : c'est pendant la faillite qu'il se défend. Le règlement collectif peut en revanche traiter les dettes nées après la faillite."
       }
     },
     {

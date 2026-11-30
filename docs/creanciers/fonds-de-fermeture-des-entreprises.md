@@ -16,7 +16,7 @@ Le **Fonds de fermeture des entreprises** (FFE) paie aux travailleurs ce que leu
 
 ---
 
-## Ce que le Fonds peut vous payer { #interventions }
+## Que paie le Fonds de fermeture des entreprises ? { #interventions }
 
 | Intervention | Ce qu'elle couvre | Faut-il la demander ? |
 |---|---|---|
@@ -29,7 +29,7 @@ Le Fonds intervient parce que l'employeur ne s'acquitte pas de ses obligations e
 
 ---
 
-## 1. Les indemnités contractuelles : salaires, pécule, préavis { #indemnites-contractuelles }
+## Le FFE paie-t-il les salaires impayés, le pécule et le préavis ? { #indemnites-contractuelles }
 
 C'est l'intervention la plus importante. Le Fonds paie **les rémunérations** dues en vertu de votre contrat ou des conventions collectives, ainsi que **les indemnités et avantages** dus en vertu de la loi ou de ces conventions (article 35, § 1er).
 
@@ -48,7 +48,7 @@ Ce qui dépasse le plafond reste une créance sur la faillite : vous la récupé
 
 ---
 
-## 2. L'indemnité de fermeture { #indemnite-de-fermeture }
+## Quel est le montant de l'indemnité de fermeture en 2026 ? { #indemnite-de-fermeture }
 
 L'indemnité de fermeture est un **forfait**, indépendant de votre salaire. Elle est due par l'employeur, et le Fonds la paie quand il ne le fait pas.
 
@@ -74,13 +74,13 @@ Le maximum total est donc de **8 234,07 euros**. Pour une fermeture entre le 1er
 
 ---
 
-## 3. L'indemnité de transition, si un repreneur vous réengage { #indemnite-de-transition }
+## Qu'est-ce que l'indemnité de transition ? { #indemnite-de-transition }
 
 Quand l'activité est reprise après la faillite et que le repreneur vous réengage, le Fonds vous paie une **indemnité de transition** pour la période sans travail : de l'interruption de votre activité jusqu'au jour de votre engagement par le nouvel employeur (article 41). Il faut, en principe, avoir été sous contrat à la date de la faillite, ou avoir été licencié dans le mois qui la précède sans avoir reçu toute l'indemnité de rupture, puis avoir signé un contrat avec le repreneur (article 42).
 
 ---
 
-## Les démarches, dans l'ordre { #demarches }
+## Comment obtenir l'intervention du Fonds de fermeture ? { #demarches }
 
 1. **Inscrivez-vous comme demandeur d'emploi**, auprès du Forem en Wallonie, d'Actiris à Bruxelles ou du VDAB en Flandre.
 2. **Déclarez votre créance** dans le délai fixé par le jugement de faillite, sur [Regsol](https://www.regsol.be) ou par l'intermédiaire du curateur. Votre syndicat peut le faire pour vous. Voir [déclarer sa créance](declarer-creance.md).

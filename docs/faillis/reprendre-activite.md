@@ -4,7 +4,7 @@ description: Reprendre une activité après faillite - Droits, restrictions, dro
 keywords: travailler après faillite, reprendre activité faillite, droit passerelle
   belgique, créer entreprise après faillite, salarié failli
 published: '2026-03-05'
-updated: '2026-10-29'
+updated: '2026-11-30'
 public:
 - independant
 - dirigeant

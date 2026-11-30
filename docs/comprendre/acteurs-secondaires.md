@@ -4,7 +4,7 @@ description: Le tribunal de l'entreprise, le procureur du Roi, le failli et les 
 keywords: tribunal entreprise faillite, procureur roi faillite, failli obligations
   droits, créanciers faillite catégories, fonds fermeture entreprises
 published: '2026-03-06'
-updated: '2026-10-29'
+updated: '2026-11-30'
 ---
 # Les autres acteurs de la faillite
 
