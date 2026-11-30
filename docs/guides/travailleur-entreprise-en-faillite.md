@@ -1,14 +1,13 @@
 ---
-description: 'Travailleur dont l''employeur est en faillite, pas à pas : la fin du
-  contrat, le C4 et le chômage, la déclaration de créance, le Fonds de fermeture des
-  entreprises, le privilège et le dividende, la reprise par un repreneur.'
+description: 'Employeur en faillite, pas à pas : fin du contrat, C4 et chômage, déclaration
+  de créance, Fonds de fermeture des entreprises, dividende et reprise.'
 keywords: employeur en faillite que faire, travailleur faillite étapes, salaire impayé
   faillite, Fonds de fermeture des entreprises, C4 faillite, déclarer créance salariale,
   super-privilège travailleur, reprise going concern travailleurs
 public:
 - travailleur
 draft: true
-updated: '2026-11-12'
+updated: '2026-11-30'
 ---
 # Travailleur : la faillite de votre employeur en six étapes
 

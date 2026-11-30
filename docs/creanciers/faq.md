@@ -3,7 +3,8 @@ description: Les questions fréquentes des créanciers sont regroupées dans la 
   d'infofaillite.be
 keywords: questions fréquentes créancier faillite, FAQ créancier, déclaration de créance
   questions
-updated: '2026-10-29'
+updated: '2026-11-30'
+draft: true
 ---
 # Questions fréquentes : je suis créancier
 
