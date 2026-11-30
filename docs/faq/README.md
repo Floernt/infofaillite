@@ -327,11 +327,11 @@ Les rapports du curateur, déposés dans le registre, permettent aussi de vérif
 <details class="ifa-faq" id="savoir-si-debiteur-en-faillite" data-profils="creancier travailleur" markdown>
 <summary>Comment savoir qu'un client ou un fournisseur est en faillite ?</summary>
 
-Le registre Regsol est la source la plus rapide : une recherche par nom ou par numéro d'entreprise donne la date du jugement, le curateur désigné et la date limite de déclaration des créances. Le jugement est aussi publié par extrait au Moniteur belge.
+Le registre Regsol est la source la plus rapide : une recherche par nom ou par numéro d'entreprise donne la date du jugement, le curateur désigné et la date limite de déclaration des créances. Le jugement est aussi publié par extrait au Moniteur belge, dans les cinq jours (article XX.107 du CDE). Pour être sûr de viser la bonne entreprise, relevez d'abord son numéro d'entreprise dans la Public Search de la Banque-Carrefour des Entreprises (BCE), dont la rubrique « situation juridique » indique aussi la faillite.
 
 Le curateur écrit aux créanciers qu'il connaît, mais ce courrier n'est pas une condition pour agir. Le délai de déclaration court même si vous n'avez reçu aucune notification, et l'ignorance de la faillite ne le suspend pas. Pour les clients qui montrent des signes de fragilité (retards répétés, [procédure de réorganisation en cours](https://infoprj.be/creanciers/debiteur-en-prj/)), une consultation régulière de Regsol évite les mauvaises surprises.
 
-[Pour aller plus loin : déclarer votre créance](../creanciers/declarer-creance.md){ .ifa-more }
+[Pour aller plus loin : comment savoir si une entreprise est en faillite](../creanciers/savoir-si-une-entreprise-est-en-faillite.md){ .ifa-more }
 
 </details>
 
@@ -441,9 +441,20 @@ Si l'activité est provisoirement poursuivie, certains contrats peuvent être ma
 
 Le travailleur est un créancier privilégié : une partie de sa créance est payée avant les autres créanciers. Comme l'actif est souvent insuffisant, le Fonds de fermeture des entreprises (FFE), géré par l'ONEM, intervient lorsque l'employeur ne peut plus payer. Il prend en charge, dans certaines limites, les arriérés de salaire, la prime de fin d'année, le pécule de vacances et les indemnités de rupture. Il verse aussi, sous conditions d'âge et d'ancienneté, une indemnité de fermeture.
 
-Pour la plupart de ces montants, le FFE n'intervient qu'après l'acceptation de la créance par le curateur. Il devient ensuite lui-même créancier dans la faillite pour les sommes avancées. Les plafonds et conditions exacts se vérifient auprès du FFE.
+Pour la plupart de ces montants, le FFE n'intervient qu'après l'acceptation de la créance par le curateur. Il devient ensuite lui-même créancier dans la faillite pour les sommes avancées. Pour une fermeture depuis le 1er juillet 2022, son intervention dans ces montants est plafonnée à 30 500 euros bruts au total (barème de l'ONEM).
 
-[Pour aller plus loin : le Fonds de fermeture des entreprises](../creanciers/creanciers-categories.md#le-fonds-de-fermeture-des-entreprises-ffe){ .ifa-more }
+[Pour aller plus loin : le Fonds de fermeture des entreprises](../creanciers/fonds-de-fermeture-des-entreprises.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="indemnite-de-fermeture" data-profils="travailleur" markdown>
+<summary>Ai-je droit à une indemnité de fermeture, et de combien ?</summary>
+
+L'indemnité de fermeture est un forfait que le Fonds de fermeture des entreprises paie quand l'employeur ne le fait pas. Il faut avoir été engagé pour une durée indéterminée, avoir au moins un an d'ancienneté, et que le contrat ait été rompu par l'employeur ou pour un motif grave imputable à celui-ci (article 18 de la loi du 26 juin 2002). L'entreprise doit avoir occupé au moins vingt travailleurs en moyenne ; entre cinq et dix-neuf, l'indemnité n'est due qu'en cas de faillite.
+
+Pour une fermeture à partir du 1er septembre 2026, elle s'élève à 211,13 euros par année d'ancienneté (vingt au maximum), plus 211,13 euros par année d'âge au-delà de 45 ans passée dans l'entreprise (dix-neuf au maximum), soit 8 234,07 euros au plus. Elle est versée automatiquement, sans formulaire.
+
+[Pour aller plus loin : l'indemnité de fermeture](../creanciers/fonds-de-fermeture-des-entreprises.md#indemnite-de-fermeture){ .ifa-more }
 
 </details>
 
@@ -703,6 +714,26 @@ Oui. C'est même la seule voie régulière pour poursuivre une activité avec se
 Le curateur et le juge-commissaire examinent ces opérations de près, pour éviter qu'un montage permette de récupérer les actifs à vil prix. En contrepartie, un rachat régulier offre la sécurité juridique d'un transfert en bonne et due forme.
 
 [Pour aller plus loin : reprendre une activité après la faillite](../faillis/reprendre-activite.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="reglement-collectif-ou-faillite" data-profils="independant" markdown>
+<summary>Un indépendant peut-il demander un règlement collectif de dettes plutôt que la faillite ?</summary>
+
+Pas tant qu'il exerce. Le règlement collectif de dettes est réservé aux personnes physiques qui ne sont pas des entreprises (article 1675/2 du Code judiciaire, lu avec l'article 254 de la loi du 15 avril 2018). L'indépendant en activité, y compris en profession libérale, relève de la réorganisation judiciaire ou de la faillite.
+
+L'ancien indépendant peut introduire une requête six mois après la cessation de son activité ou, s'il a été déclaré en faillite, après la clôture de la faillite.
+
+[Pour aller plus loin : règlement collectif de dettes ou faillite](../comprendre/reglement-collectif-de-dettes-ou-faillite.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="reglement-collectif-apres-faillite" data-profils="independant" markdown>
+<summary>Après ma faillite, un règlement collectif peut-il effacer les dettes qui restent ?</summary>
+
+Non. Dans un plan de règlement collectif, le juge ne peut pas accorder de remise pour les dettes d'un failli qui subsistent après la clôture de la faillite (article 1675/13, § 3, du Code judiciaire). Ces dettes-là s'éteignent par l'effacement, propre à la faillite : c'est pendant la faillite qu'il se défend. Le règlement collectif peut en revanche traiter les dettes nées après la faillite.
+
+[Pour aller plus loin : les dettes après la faillite](../comprendre/reglement-collectif-de-dettes-ou-faillite.md#apres-faillite){ .ifa-more }
 
 </details>
 
