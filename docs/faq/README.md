@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-11-30'
+updated: '2026-12-01'
 ---
 # Questions fréquentes sur la faillite
 
@@ -102,6 +102,17 @@ Le tribunal désigne un « curateur potentiel » et un « juge-commissaire poten
 Une logique comparable existe dans la PRJ privée, pour préparer un accord ou un plan avant toute publicité.
 
 [Pour aller plus loin : les procédures alternatives à la faillite](../comprendre/procedures-alternatives.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="liquidation-deficitaire" data-profils="dirigeant creancier" markdown>
+<summary>Peut-on liquider une société qui a des dettes sans passer par la faillite ?</summary>
+
+Oui, par une liquidation volontaire déficitaire, tant que la société n'est pas en état de faillite. Lorsque l'état actif-passif montre que tous les créanciers ne seront pas payés, le liquidateur nommé par l'assemblée doit être confirmé par le président du tribunal de l'entreprise (article 2:84 du Code des sociétés et des associations), et le plan de répartition de l'actif doit être approuvé par le tribunal avant la clôture (article 2:97).
+
+Ce n'est pas un raccourci : la faillite d'une société dissoute peut encore être déclarée jusqu'à six mois après la clôture de la liquidation (article XX.99 du CDE).
+
+[Pour aller plus loin : la liquidation déficitaire](../comprendre/liquidation-deficitaire.md){ .ifa-more }
 
 </details>
 
@@ -853,6 +864,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "La loi du 7 juin 2023 a introduit une procédure de préparation privée de la faillite (articles XX.97/1 à XX.97/6 du CDE). Le débiteur qui estime être en état de faillite demande au tribunal, de manière confidentielle, de préparer la cession de tout ou partie de ses actifs et activités avant le prononcé de la faillite. Il doit montrer que cette préparation facilite la liquidation, maximise le paiement des créanciers et préserve l'emploi autant que possible. Le tribunal désigne un « curateur potentiel » et un « juge-commissaire potentiel », pour trente jours au plus, prorogeables une fois de trente jours. Le curateur potentiel représente les intérêts des créanciers. Si la faillite est ensuite prononcée, il devient en principe le curateur, ce qui permet une cession rapide. Une logique comparable existe dans la PRJ privée, pour préparer un accord ou un plan avant toute publicité."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#liquidation-deficitaire",
+      "name": "Peut-on liquider une société qui a des dettes sans passer par la faillite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, par une liquidation volontaire déficitaire, tant que la société n'est pas en état de faillite. Lorsque l'état actif-passif montre que tous les créanciers ne seront pas payés, le liquidateur nommé par l'assemblée doit être confirmé par le président du tribunal de l'entreprise (article 2:84 du Code des sociétés et des associations), et le plan de répartition de l'actif doit être approuvé par le tribunal avant la clôture (article 2:97). Ce n'est pas un raccourci : la faillite d'une société dissoute peut encore être déclarée jusqu'à six mois après la clôture de la liquidation (article XX.99 du CDE)."
       }
     },
     {

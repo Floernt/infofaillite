@@ -97,6 +97,7 @@ nav = [
     { "La clôture" = "comprendre/cloture.md" },
     { "Les alternatives à la faillite" = "comprendre/procedures-alternatives.md" },
     { "Règlement collectif ou faillite" = "comprendre/reglement-collectif-de-dettes-ou-faillite.md" },
+    { "Liquidation déficitaire" = "comprendre/liquidation-deficitaire.md" },
   ] },
   { "Guides" = [
     "guides/README.md",

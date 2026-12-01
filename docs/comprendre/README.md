@@ -4,7 +4,7 @@ description: Comprendre la procédure de faillite en Belgique - Définition, act
 keywords: procédure de faillite belgique, déroulement faillite, curateur, juge-commissaire,
   période suspecte, clôture faillite, Livre XX Code de droit économique
 published: '2026-10-28'
-updated: '2026-11-30'
+updated: '2026-12-01'
 ---
 # Comprendre la procédure de faillite
 
@@ -36,3 +36,4 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 
 - [Les procédures alternatives à la faillite](procedures-alternatives.md) — réorganisation judiciaire, accords amiables et dissolution judiciaire.
 - [Règlement collectif de dettes ou faillite](reglement-collectif-de-dettes-ou-faillite.md) : qui y a droit, le cas de l'indépendant, les dettes après la faillite.
+- [Liquidation déficitaire ou faillite](liquidation-deficitaire.md) : fermer une société endettée sans faillite, contrôles du tribunal et risques du dirigeant.
