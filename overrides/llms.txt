@@ -47,6 +47,7 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Déroulement chronologique : https://infofaillite.be/comprendre/deroulement-chronologique/
   - Les alternatives à la faillite : https://infofaillite.be/comprendre/procedures-alternatives/
   - Règlement collectif de dettes ou faillite (cas de l'indépendant) : https://infofaillite.be/comprendre/reglement-collectif-de-dettes-ou-faillite/
+  - Liquidation déficitaire ou faillite (fermer une société endettée) : https://infofaillite.be/comprendre/liquidation-deficitaire/
 - Questions fréquentes (64 questions, par profil et par thème) : https://infofaillite.be/faq/
 - Pages utiles :
   - Délais importants : https://infofaillite.be/delais/

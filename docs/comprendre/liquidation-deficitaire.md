@@ -1,12 +1,14 @@
 ---
 title: 'Liquidation déficitaire : fermer une société endettée'
-description: 'Liquidation déficitaire en Belgique : liquidateur confirmé par le tribunal, plan de répartition, faillite possible six mois après, risques du dirigeant.'
+description: 'Liquidation déficitaire en Belgique : liquidateur confirmé par le tribunal,
+  plan de répartition, faillite possible six mois après, risques du dirigeant.'
 keywords: liquidation déficitaire, liquidation déficitaire belgique, liquidation judiciaire
   belgique, liquidation volontaire, dissolution société, fermer sa société, dissolution
   et liquidation en un seul acte, liquidation ou faillite
 published: '2026-12-01'
 public:
 - dirigeant
+updated: '2026-12-01'
 ---
 # Liquidation déficitaire ou faillite : comment fermer une société endettée ?
 

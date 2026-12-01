@@ -6,6 +6,12 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-12-01] seo | Page de fond : liquidation déficitaire ou faillite (François Hagege)
+
+- Sujet choisi sur données (01/12, Belgique) : Planificateur Google Ads (compte à dépense active, volumes exacts) « liquidation judiciaire belgique » 50, « dissolution société » 20, « liquidation volontaire » 10, « liquidation déficitaire » 10, « fermer sa société » 10 ; Search Console : « liquidation judiciaire belgique » 33 impressions en position 51, « liquidation déficitaire » 33 en position 69, sans page dédiée. Première page de Google : billets de cabinets, droitbelge, notaire.be, TaxWin ; aucun ne réunit le choix des voies, les contrôles du tribunal et le risque de faillite après clôture.
+- `comprendre/liquidation-deficitaire.md` : CSA 2:71 (rapport et état actif-passif, nullité, notaire), 2:74/1, 2:80 (clôture en un seul acte), 2:84 (confirmation du liquidateur, incompatibilités), 2:97 (paiement proportionnel, plan de répartition), 2:105, 2:106-2:107 ; CDE XX.99 (faillite jusqu'à six mois après la clôture) et XX.105 (date de cessation au jour de la dissolution en cas d'intention de nuire). Textes lus dans Justel le 01/12/2026.
+- Maillage : nav (Comprendre la procédure), liste de la rubrique, FAQ `liquidation-deficitaire` (65 questions), deux liens depuis `procedures-alternatives` (qui annonçait « des règles plus strictes » sans les détailler), llms.txt.
+
 ## [2026-11-30] edit | Vérifier une faillite enrichie d'après la première page de Google ; correction sur Regsol (François Hagege)
 
 - Analyse de la première page de Google Belgique (« comment savoir si une entreprise est en faillite ») : BCE, droitbelge.be, Bizzy, guideimmo.be, Test-Achats ; questions affichées : santé financière, endettement, liste des entreprises en difficulté.
