@@ -72,7 +72,7 @@ La réorganisation judiciaire n'a de sens que si l'activité est économiquement
 
 ### Principe
 
-Une société dont les associés décident de mettre fin à son existence peut se dissoudre volontairement, sans passer par la faillite, à condition que la situation financière soit saine ou du moins que l'actif soit suffisant pour couvrir le passif. Il est possible de liquider volontairement une entreprise dont la liquidation semble déficitaire mais dans ce cadre, des règles plus strictes sont à respecter.
+Une société dont les associés décident de mettre fin à son existence peut se dissoudre volontairement, sans passer par la faillite, à condition que la situation financière soit saine ou du moins que l'actif soit suffisant pour couvrir le passif. Il est possible de liquider volontairement une entreprise dont la liquidation semble déficitaire mais dans ce cadre, des règles plus strictes sont à respecter : confirmation du liquidateur par le président du tribunal, plan de répartition approuvé par le tribunal, faillite encore possible six mois après la clôture (voir [la liquidation déficitaire](liquidation-deficitaire.md)).
 
 La dissolution est décidée en assemblée générale à la majorité requise par les statuts (généralement les trois quarts). Les associés désignent un liquidateur — qui peut être l'un d'eux ou un tiers —, qui inventorie les actifs, vend les biens, rembourse les créanciers et distribue le solde éventuel entre les associés.
 
@@ -112,7 +112,7 @@ Le choix dépend d'abord de votre situation concrète :
 
 **Vous avez cessé de payer vos dettes de façon durable et le crédit est rompu.** Vous êtes en état de faillite. La réorganisation judiciaire n'est plus accessible. Déposez l'aveu au plus vite, dans le mois de la cessation de paiements : pour un indépendant, c'est aussi préserver son droit à l'effacement des dettes ; pour le dirigeant d'une société, c'est limiter le risque de responsabilité personnelle et d'interdiction de gérer.
 
-**Vous souhaitez fermer votre société de manière ordonnée alors que la situation est équilibrée.** La liquidation volontaire est la voie appropriée sans intervention judiciaire lourde.
+**Vous souhaitez fermer votre société de manière ordonnée alors que la situation est équilibrée.** La liquidation volontaire est la voie appropriée sans intervention judiciaire lourde. Si l'actif ne couvre pas toutes les dettes sans que la société soit en faillite, voyez [la liquidation déficitaire](liquidation-deficitaire.md).
 
 **Vous êtes indépendant avec des dettes ingérables.** La faillite vous donnera accès à l'effacement automatique de vos dettes à la clôture, vous permettant un véritable nouveau départ.
 

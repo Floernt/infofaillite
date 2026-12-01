@@ -105,6 +105,17 @@ Une logique comparable existe dans la PRJ privée, pour préparer un accord ou u
 
 </details>
 
+<details class="ifa-faq" id="liquidation-deficitaire" data-profils="dirigeant creancier" markdown>
+<summary>Peut-on liquider une société qui a des dettes sans passer par la faillite ?</summary>
+
+Oui, par une liquidation volontaire déficitaire, tant que la société n'est pas en état de faillite. Lorsque l'état actif-passif montre que tous les créanciers ne seront pas payés, le liquidateur nommé par l'assemblée doit être confirmé par le président du tribunal de l'entreprise (article 2:84 du Code des sociétés et des associations), et le plan de répartition de l'actif doit être approuvé par le tribunal avant la clôture (article 2:97).
+
+Ce n'est pas un raccourci : la faillite d'une société dissoute peut encore être déclarée jusqu'à six mois après la clôture de la liquidation (article XX.99 du CDE).
+
+[Pour aller plus loin : la liquidation déficitaire](../comprendre/liquidation-deficitaire.md){ .ifa-more }
+
+</details>
+
 ## L'ouverture de la faillite { #ouverture }
 
 <details class="ifa-faq" id="conditions-etat-de-faillite" data-profils="independant dirigeant creancier" markdown>
