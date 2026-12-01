@@ -7,7 +7,7 @@ public:
 - independant
 - dirigeant
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-01'
 ---
 # Je suis en faillite : par où commencer ?
 

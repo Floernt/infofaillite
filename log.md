@@ -6,6 +6,13 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-12-01] seo | Guide « Faire aveu de faillite » publié (François Hagege)
+
+- Requête la plus transactionnelle du site : « aveu de faillite », « déclarer faillite », « comment faire faillite » (Search Console : environ 230 impressions par trimestre en position 41 à 60 ; Planificateur Belgique 20 + 20 + 10). Le guide était en brouillon depuis le 12/11.
+- Points ouverts tranchés dans Justel le 01/12/2026 : pièces de l'aveu selon l'article XX.103 (la liste des créanciers et l'exposé des causes ne sont pas exigés par la loi, présentés comme conseillés) ; l'état de faillite ne fait pas obstacle en soi à la réorganisation judiciaire (XX.45, § 3) et la requête suspend l'obligation d'aveu (XX.102), d'où la suppression de « la fenêtre se referme » ; banqueroute simple pour aveu omis afin de retarder la faillite : article 490 du nouveau Code pénal (note du 26/11), formulation du guide conforme.
+- Brouillon levé : nav (Guides), grille des guides, tuile en tête de la rubrique faillis, FAQ `obligation-aveu-faillite`, liens depuis `definition-faillite` et `societe-en-faillite`. Titre SEO « Aveu de faillite : déclarer la faillite en six étapes ».
+- Reste : `comprendre/procedures-alternatives.md` dit encore que la PRJ « n'est plus accessible » en état de faillite (contraire à XX.45, § 3), corrigé dans le commit suivant.
+
 ## [2026-12-01] seo | Page de fond : liquidation déficitaire ou faillite (François Hagege)
 
 - Sujet choisi sur données (01/12, Belgique) : Planificateur Google Ads (compte à dépense active, volumes exacts) « liquidation judiciaire belgique » 50, « dissolution société » 20, « liquidation volontaire » 10, « liquidation déficitaire » 10, « fermer sa société » 10 ; Search Console : « liquidation judiciaire belgique » 33 impressions en position 51, « liquidation déficitaire » 33 en position 69, sans page dédiée. Première page de Google : billets de cabinets, droitbelge, notaire.be, TaxWin ; aucun ne réunit le choix des voies, les contrôles du tribunal et le risque de faillite après clôture.
