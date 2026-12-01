@@ -8,13 +8,14 @@ public:
 - dirigeant
 - creancier
 published: '2026-11-12'
-updated: '2026-11-30'
+updated: '2026-12-01'
 ---
 # Guides pas à pas
 
 Les rubriques consacrées aux [faillis](../faillis/README.md) et aux [créanciers](../creanciers/README.md) partent de votre situation ; la rubrique [Comprendre la procédure](../comprendre/README.md) expose les règles. Les guides font autre chose : ils prennent une procédure et la déroulent dans l'ordre où vous la vivrez, de la première démarche à la dernière décision du tribunal. Pour chaque étape, vous trouverez ce qui se passe, ce que vous devez préparer et ce qui vous attend ensuite.
 
 <div class="ifa-subtiles" markdown>
+[**Faire aveu de faillite en six étapes** De la cessation de paiements au dépôt de l'aveu et aux premiers jours après le jugement.](aveu-de-faillite.md){ .ifa-subtile }
 [**Rebondir après la faillite : reprendre une activité en six étapes** Travailler, demander le droit passerelle, entreprendre à nouveau sans reprendre l'activité faillie.](reprendre-une-activite.md){ .ifa-subtile }
 </div>
 
