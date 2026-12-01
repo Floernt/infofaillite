@@ -1,4 +1,5 @@
 ---
+title: 'Aveu de faillite : déclarer la faillite en six étapes'
 description: 'Faire aveu de faillite pas à pas : cessation de paiements, délai d''un
   mois, pièces, dépôt de l''aveu sur Regsol, jugement et premiers jours.'
 keywords: aveu de faillite étapes, comment faire aveu de faillite, délai d'un mois
@@ -7,7 +8,6 @@ keywords: aveu de faillite étapes, comment faire aveu de faillite, délai d'un 
 public:
 - independant
 - dirigeant
-draft: true
 updated: '2026-11-30'
 ---
 # Faire aveu de faillite en six étapes
@@ -51,7 +51,7 @@ Un exemple simplifié et fictif accompagne le guide. Un menuisier indépendant e
 
 **Les alternatives, tant qu'elles ont un sens.** Le délai ne dispense pas de vérifier qu'une autre voie n'est pas encore ouverte :
 
-- **la réorganisation judiciaire** s'adresse aux entreprises dont la continuité est menacée et dont l'activité reste viable. Une fois l'état de faillite avéré, la fenêtre se referme. Pendant une réorganisation judiciaire, l'obligation d'aveu est suspendue. Le site infoprj.be aide à [choisir la voie adaptée](https://infoprj.be/dirigeants/choisir-sa-voie/) ;
+- **la réorganisation judiciaire** s'adresse aux entreprises dont la continuité est menacée et dont l'activité reste viable. L'état de faillite n'y fait pas obstacle en soi, mais plus le passif s'est creusé, moins un plan est crédible. Le dépôt d'une requête en réorganisation suspend l'obligation d'aveu, et cette suspension dure aussi longtemps que le sursis. Le site infoprj.be aide à [choisir la voie adaptée](https://infoprj.be/dirigeants/choisir-sa-voie/) ;
 - **la négociation directe** avec quelques créanciers (délais, plan de paiement) convient à des difficultés temporaires et explicables ;
 - **la préparation privée de la faillite** (le « pre-pack ») permet au débiteur qui s'estime en état de faillite de demander au tribunal, de manière confidentielle, de préparer la cession de tout ou partie de ses actifs avant le prononcé ;
 - **la liquidation volontaire** d'une société suppose en principe une situation financière équilibrée.
@@ -64,15 +64,17 @@ Pour comparer ces voies, voyez [comment choisir la bonne procédure](../comprend
 
 **Ce que la loi exige.** L'aveu est accompagné notamment :
 
-- d'un bilan ou d'un état de l'actif et du passif, certifié, daté et signé ;
+- du bilan de vos affaires, ou d'une note qui explique pourquoi vous ne pouvez pas le déposer ;
+- d'un état de l'actif et du passif, avec l'énumération et l'évaluation de vos biens, l'état de vos créances et de vos dettes, le dernier compte de résultats et le tableau des dépenses, certifié véritable, daté et signé ;
 - de l'indication de l'endroit où se trouve la comptabilité ;
 - des données relatives au personnel occupé au cours des dix-huit derniers mois ;
 - de la liste des clients et des fournisseurs ;
-- de la liste des consommateurs qui se sont portés garants de l'entreprise.
+- de la liste des consommateurs qui se sont portés garants de l'entreprise ;
+- pour une société dont les associés répondent de manière illimitée, de la liste des associés et de la preuve qu'ils ont été informés.
 
-Pour une société, vous prouvez aussi votre pouvoir de la représenter. Joignez enfin la liste de vos créanciers avec les montants dus et un exposé des causes de la faillite.
+Pour une société, vous prouvez aussi votre pouvoir de la représenter. Vos dettes figurent déjà dans l'état de l'actif et du passif ; une liste séparée des créanciers, avec les montants dus, facilite toutefois le travail du curateur. La loi n'impose pas d'exposé des causes, mais il est vivement conseillé de le joindre.
 
-**L'exposé des causes.** C'est la pièce qui demande le plus de soin. Elle pèsera ensuite sur l'appréciation de votre bonne foi et, pour l'indépendant, sur l'effacement des dettes. Expliquez les difficultés telles qu'elles se sont produites, y compris vos erreurs de gestion. Des renseignements sciemment inexacts lors de l'aveu sont un motif de refus de l'effacement et un cas de banqueroute simple.
+**L'exposé des causes.** Facultatif, c'est pourtant la pièce qui demande le plus de soin. Elle pèsera ensuite sur l'appréciation de votre bonne foi et, pour l'indépendant, sur l'effacement des dettes. Expliquez les difficultés telles qu'elles se sont produites, y compris vos erreurs de gestion. Des renseignements sciemment inexacts lors de l'aveu sont un motif de refus de l'effacement et un cas de banqueroute simple.
 
 !!! tip "À préparer dès cette étape"
     Rassemblez aussi ce que le curateur vous réclamera dans les premiers jours : comptabilité, comptes annuels et déclarations des trois dernières années, relevés bancaires, contrats (bail, leasing, emprunts), titres de propriété. Pour une société, ajoutez statuts, procès-verbaux et une chronologie des difficultés et des décisions prises.
