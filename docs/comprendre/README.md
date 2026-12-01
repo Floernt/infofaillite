@@ -36,3 +36,4 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 
 - [Les procédures alternatives à la faillite](procedures-alternatives.md) — réorganisation judiciaire, accords amiables et dissolution judiciaire.
 - [Règlement collectif de dettes ou faillite](reglement-collectif-de-dettes-ou-faillite.md) : qui y a droit, le cas de l'indépendant, les dettes après la faillite.
+- [Liquidation déficitaire ou faillite](liquidation-deficitaire.md) : fermer une société endettée sans faillite, contrôles du tribunal et risques du dirigeant.
