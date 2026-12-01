@@ -40,7 +40,7 @@ L'effacement des dettes prévu par l'article XX.173 ne profite qu'au failli pers
 
 ### Avant le jugement : l'aveu dans le mois
 
-L'article XX.102 impose au débiteur d'en faire l'aveu au greffe dans le mois de la cessation de ses paiements. Pour une société, cette obligation pèse sur son organe d'administration. L'aveu se dépose dans le registre (REGSOL) avec les documents énumérés à l'article XX.103 : bilan, état des actifs et des passifs, lieu où se trouve la comptabilité, liste des clients et fournisseurs. Les délais sont rappelés dans [les délais importants](../delais.md).
+L'article XX.102 impose au débiteur d'en faire l'aveu au greffe dans le mois de la cessation de ses paiements. Pour une société, cette obligation pèse sur son organe d'administration. L'aveu se dépose dans le registre (REGSOL) avec les documents énumérés à l'article XX.103 : bilan, état des actifs et des passifs, lieu où se trouve la comptabilité, liste des clients et fournisseurs. Les délais sont rappelés dans [les délais importants](../delais.md), et la démarche est détaillée dans le guide [faire aveu de faillite en six étapes](../guides/aveu-de-faillite.md).
 
 ### Pendant la faillite : collaborer avec le curateur
 

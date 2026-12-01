@@ -101,6 +101,7 @@ nav = [
   ] },
   { "Guides" = [
     "guides/README.md",
+    { "Faire aveu de faillite" = "guides/aveu-de-faillite.md" },
     { "Reprendre une activité" = "guides/reprendre-une-activite.md" },
   ] },
   { "Actualités" = [

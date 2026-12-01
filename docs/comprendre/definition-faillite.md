@@ -45,7 +45,7 @@ Le débiteur lui-même peut se déclarer en faillite en déposant un aveu auprè
 !!! danger "Délai d'un mois pour l'aveu"
     La loi impose de déposer l'aveu de faillite dans le mois qui suit la cessation de paiements. Un retard peut être retenu comme faute grave et caractérisée ayant contribué à la faillite : il expose l'indépendant à un refus d'effacement de ses dettes et, indépendant comme dirigeant de société, à une interdiction de gérer ou à une action en responsabilité. Omettre l'aveu pour retarder la faillite est en outre une banqueroute simple (article 490 du nouveau Code pénal). Agir dans les délais démontre votre bonne foi.
 
-Effectuer l'aveu dans les délais démontre la bonne foi du débiteur, limite l'aggravation du passif et réduit le risque d'interdiction de gérer. Pour les obligations qui s'ensuivent, consultez [vos obligations légales envers le curateur](../faillis/obligations.md).
+Effectuer l'aveu dans les délais démontre la bonne foi du débiteur, limite l'aggravation du passif et réduit le risque d'interdiction de gérer. La démarche est déroulée pas à pas dans le guide [faire aveu de faillite en six étapes](../guides/aveu-de-faillite.md). Pour les obligations qui s'ensuivent, consultez [vos obligations légales envers le curateur](../faillis/obligations.md).
 
 ### La citation par un créancier
 

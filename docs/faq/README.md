@@ -147,6 +147,8 @@ Oui. Le débiteur doit faire aveu de faillite au greffe du tribunal compétent d
 
 Omettre l'aveu dans ce délai pour retarder la faillite constitue une banqueroute simple (article 490 du nouveau Code pénal). Le retard peut aussi engager la responsabilité personnelle du dirigeant lorsqu'il a aggravé le passif, notamment sur la base de la poursuite déraisonnable de l'activité (article XX.227) ou de la faute grave et caractérisée (article XX.225). Il peut enfin peser sur une demande d'interdiction de gérer ou de refus d'effacement.
 
+[Guide : faire aveu de faillite en six étapes](../guides/aveu-de-faillite.md){ .ifa-more }
+
 [Pour aller plus loin : l'aveu de faillite](../comprendre/definition-faillite.md){ .ifa-more }
 
 </details>
