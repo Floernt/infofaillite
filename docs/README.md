@@ -1,7 +1,7 @@
 ---
-description: Guide complet et accessible sur la faillite en Belgique - Information
-  pratique pour faillis, dirigeants et créanciers - Livre XX Code de droit économique
-keywords: faillite belgique, insolvabilité belgique, faillis droits obligations, créanciers
+title: 'Info faillites : la faillite en Belgique expliquée'
+description: 'Info faillites en Belgique : le guide clair de la faillite pour faillis, dirigeants et créanciers. Délais, droits, curateur, effacement des dettes (Livre XX).'
+keywords: info faillites, faillites info, faillite belgique, faillites belgique, insolvabilité belgique, faillis droits obligations, créanciers
   faillite, curateur faillite, dessaisissement, effacement dettes, déclaration créance,
   tribunal entreprise
 updated: '2026-12-02'
@@ -14,9 +14,9 @@ hide:
 <div markdown>
 <span class="ifa-kicker">Livre XX du Code de droit économique</span>
 
-# La faillite en Belgique, <em>expliquée clairement.</em>
+# Info faillites : la faillite en Belgique, <em>expliquée clairement.</em>
 
-Un guide pratique pour les faillis, les dirigeants et les créanciers : vos obligations, vos droits, les délais et le déroulement de la procédure, article par article.
+Info faillites est un guide gratuit sur la faillite en Belgique, pour les faillis, les dirigeants et les créanciers : vos obligations, vos droits, les délais et le déroulement de la procédure, article par article, selon les règles du Livre XX du Code de droit économique.
 {: .ifa-lead }
 
 [Je suis en faillite](faillis/README.md){ .ifa-arrow } [Je suis créancier](creanciers/README.md){ .ifa-arrow } [Questions fréquentes](faq/README.md){ .ifa-arrow }
