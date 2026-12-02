@@ -4,7 +4,7 @@ description: La liquidation des actifs en faillite - Vente du mobilier et des im
 keywords: liquidation actifs faillite, vente actifs faillite belgique, going concern
   faillite, comblement passif, période suspecte nullité, revendication tiers faillite
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 # La liquidation des actifs et la réalisation du patrimoine
 
@@ -18,7 +18,7 @@ Pour les biens mobiliers — matériel, stocks, véhicules, équipements informa
 
 La vente publique aux enchères, organisée par un commissaire-priseur, offre la plus grande transparence et met les acheteurs en concurrence, mais implique des délais et des frais de commission. La vente de gré à gré — directement à un acheteur identifié — est plus rapide mais exige que le curateur justifie le prix obtenu. La vente en bloc permet de céder un ensemble complet (tout le stock d'un magasin, par exemple) en une seule transaction, au prix d'un montant global souvent inférieur à la somme des ventes unitaires. La vente à l'unité maximise le prix mais allonge la procédure.
 
-Le curateur arbitre entre ces options en fonction d'un seul critère : l'intérêt collectif des créanciers. Un acheteur qui se présente spontanément avec une offre sérieuse et justifiée sera souvent préféré à une vente publique longue et coûteuse.
+Le curateur arbitre entre ces options en fonction d'un seul critère : l'intérêt collectif des créanciers. Un acheteur qui se présente spontanément avec une offre sérieuse et justifiée sera souvent préféré à une vente publique longue et coûteuse. Côté acheteur (plateformes, frais, garanties, enlèvement), voir [les ventes de faillite](vente-de-faillite.md).
 
 ---
 
@@ -115,6 +115,11 @@ Tous les fonds encaissés doivent être déposés à la Caisse des Dépôts et C
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
+
+[Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](../actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">29.02.2024 · Loi du 29 février 2024 introduisant le livre II du Code pénal</span>
 

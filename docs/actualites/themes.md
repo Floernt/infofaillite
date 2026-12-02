@@ -3,7 +3,7 @@ description: Les actualités du droit belge de la faillite classées par thème 
   créances, curateur, interdiction de gérer, période suspecte
 keywords: faillite belgique thèmes, jurisprudence effacement dettes, actualité déclaration
   de créance, interdiction de gérer jurisprudence
-updated: '2026-11-26'
+updated: '2026-12-02'
 ---
 # Les actualités par thème
 
@@ -20,11 +20,12 @@ Dans le guide : [Qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.
 
 Dans le guide : [Qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.md) · [Vos obligations légales en tant que failli](../faillis/obligations.md)
 
+- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 
 ## Le curateur { #curateur }
 
-Dans le guide : [Le curateur et le juge-commissaire](../comprendre/acteurs.md)
+Dans le guide : [Le curateur de faillite et le juge-commissaire](../comprendre/acteurs.md)
 
 - [Faillite : l'ancien administrateur doit rembourser l'intégralité de son compte courant, même si celui-ci dépasse le passif](2026-10-28-compte-courant-administrateur-integralite-passif.md) — jurisprudence, 28 octobre 2026
 
@@ -70,6 +71,7 @@ Dans le guide : [La liquidation des actifs et la réalisation du patrimoine](../
 
 Dans le guide : [Votre responsabilité personnelle de dirigeant](../faillis/responsabilite-dirigeant.md) · [La liquidation des actifs et la réalisation du patrimoine](../comprendre/liquidation-actifs.md)
 
+- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 - [Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md) — jurisprudence, 28 octobre 2026
 - [La Cour de cassation confirme qu'un dirigeant démissionnaire reste « impliqué » dans la faillite de la société qu'il a quittée](2026-10-28-cassation-dirigeant-demissionnaire-faillites-successives.md) — jurisprudence, 28 octobre 2026
@@ -91,12 +93,14 @@ Dans le guide : [L'effacement des dettes](../faillis/effacement.md) · [La clôt
 
 Dans le guide : [Vos obligations légales en tant que failli](../faillis/obligations.md) · [La checklist pratique pour la première semaine](../faillis/checklist-premiere-semaine.md) · [Votre société est en faillite : ce qui change pour vous](../faillis/societe-en-faillite.md)
 
+- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 
 ## Interdiction de gérer { #interdiction-gerer }
 
 Dans le guide : [L'interdiction de gérer](../faillis/interdiction.md)
 
+- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [Interdiction professionnelle après faillite : une condamnation pénale antérieure n'empêche pas le tribunal de l'entreprise de sanctionner le dirigeant](2026-10-28-interdiction-non-bis-in-idem-condamnation-penale.md) — jurisprudence, 28 octobre 2026
 
 ## Réorganisation judiciaire, pre-pack et dissolution judiciaire { #reorganisation-judiciaire }

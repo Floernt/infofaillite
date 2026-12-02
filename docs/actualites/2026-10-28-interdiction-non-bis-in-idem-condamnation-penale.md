@@ -21,7 +21,7 @@ description: Entr. Hainaut (div. Mons), 28 juillet 2026 - Interdiction professio
 keywords: interdiction de gérer, article XX.229, non bis in idem, interdiction professionnelle
   faillite, sursis interdiction, délai raisonnable, dirigeant failli condamnation
   pénale
-updated: '2026-10-28'
+updated: '2026-12-02'
 ---
 Par un jugement du 28 juillet 2026, le tribunal de l'entreprise du Hainaut, division Mons, interdit pour sept ans à l'ancien administrateur d'un garage failli d'exploiter une entreprise et d'exercer toute fonction permettant d'engager une société, avec un sursis de trois ans. Le dirigeant invoquait le principe « non bis in idem » parce qu'il avait déjà été condamné au pénal pour une partie des mêmes faits. Le tribunal écarte cet argument.
 
@@ -57,4 +57,8 @@ Une condamnation pénale ne protège donc pas un dirigeant d'une procédure d'in
 ## Pour approfondir sur infofaillite.be
 
 - [L'interdiction de gérer](../faillis/interdiction.md)
+
+## Sur le même thème
+
+- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 <!-- actualites:auto:end -->

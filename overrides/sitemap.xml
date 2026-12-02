@@ -6,7 +6,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://infofaillite.be/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/a-propos/</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/2026-10-28-cassation-dirigeant-demissionnaire-faillites-successives/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/2026-10-28-caution-consommateur-loi-5-juin-2025/</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/2026-10-28-compte-courant-administrateur-integralite-passif/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/2026-10-28-effacement-decharge-caution-conjoint-partenaire/</loc>
@@ -30,11 +30,11 @@
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/2026-10-28-fraude-intragroupe-inopposabilite-dirigeant/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/2026-10-28-interdiction-non-bis-in-idem-condamnation-penale/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/2026-11-05-cour-constitutionnelle-effacement-avant-cloture/</loc>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/2026-11-26-nouveau-code-penal-banqueroute/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/2026-11-30-guide-aveu-faillite-dirigeant/</loc>
@@ -58,15 +58,15 @@
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/themes/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/acteurs-secondaires/</loc>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/acteurs/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/cloture/</loc>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/definition-faillite/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/deroulement-chronologique/</loc>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/deroulement-phase-4-5/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/dessaisissement/</loc>
@@ -106,7 +106,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/liquidation-actifs/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/liquidation-deficitaire/</loc>
@@ -123,6 +123,10 @@
   <url>
     <loc>https://infofaillite.be/comprendre/reglement-collectif-de-dettes-ou-faillite/</loc>
     <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://infofaillite.be/comprendre/vente-de-faillite/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/contact/</loc>
@@ -178,7 +182,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/checklist-premiere-semaine/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/droits/</loc>
@@ -190,11 +194,11 @@
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/interdiction/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/obligations/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/reprendre-activite/</loc>
@@ -202,19 +206,19 @@
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/responsabilite-dirigeant/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/societe-en-faillite/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/faq/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/glossaire/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/guides/</loc>

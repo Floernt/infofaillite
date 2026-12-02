@@ -7,7 +7,7 @@ keywords: responsabilité dirigeant faillite, article XX.225, article XX.227, ar
 public:
 - dirigeant
 published: '2026-10-29'
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 # Votre responsabilité personnelle de dirigeant
 
@@ -139,6 +139,11 @@ Démissionner sans rien faire n'efface pas les fautes déjà commises. Une démi
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
+
+[Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](../actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">29.02.2024 · Loi du 29 février 2024 introduisant le livre II du Code pénal</span>
 

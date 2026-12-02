@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-01'
+updated: '2026-12-02'
 ---
 # Questions fréquentes sur la faillite
 
@@ -333,6 +333,24 @@ Commencer par une relance écrite au curateur, en précisant votre demande. Sans
 Les rapports du curateur, déposés dans le registre, permettent aussi de vérifier où en est la procédure. Si le curateur manque gravement à ses obligations (inaction prolongée, absence de rapport, conflit d'intérêts), le tribunal peut, sur demande motivée, le remplacer. Cette dernière démarche suppose un dossier solide et, en pratique, l'assistance d'un avocat.
 
 [Pour aller plus loin : le rôle du curateur et du juge-commissaire](../comprendre/acteurs.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="honoraires-curateur" data-profils="independant dirigeant creancier" markdown>
+<summary>Combien est payé le curateur ?</summary>
+
+Ses honoraires sont fixés par le tribunal selon le barème de l'arrêté royal du 26 avril 2018 : un pourcentage dégressif des sommes réalisées (30 % sur la première tranche, jusqu'à 1 % au-delà de 3,3 millions d'euros), avec un minimum de 1 500 euros et un coefficient de 0,6 à 1,4 selon la difficulté du dossier. Quand l'actif ne couvre pas les frais, il reçoit un forfait de 1 000 euros hors TVA. Ces montants sont payés sur l'actif, avant les créanciers.
+
+[Pour aller plus loin : le barème et un exemple chiffré](../comprendre/acteurs.md#honoraires){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="acheter-vente-faillite" data-profils="creancier" markdown>
+<summary>Comment acheter des biens issus d'une faillite ?</summary>
+
+Le curateur vend le mobilier le plus souvent aux enchères en ligne, par des plateformes spécialisées, et les immeubles devant notaire, sur ordre du juge-commissaire. L'acheteur paie en plus de l'enchère des frais d'acheteur et la TVA, achète en principe dans l'état, sans garantie, et doit enlever le lot lui-même dans un délai court. Une activité entière peut aussi être reprise en bloc, sur offre faite au curateur.
+
+[Pour aller plus loin : les ventes de faillite](../comprendre/vente-de-faillite.md){ .ifa-more }
 
 </details>
 
@@ -1037,6 +1055,24 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Commencer par une relance écrite au curateur, en précisant votre demande. Sans réponse, adressez-vous au juge-commissaire du dossier, dont l'identité figure sur Regsol : il surveille la gestion du curateur et peut l'inviter à agir. Les rapports du curateur, déposés dans le registre, permettent aussi de vérifier où en est la procédure. Si le curateur manque gravement à ses obligations (inaction prolongée, absence de rapport, conflit d'intérêts), le tribunal peut, sur demande motivée, le remplacer. Cette dernière démarche suppose un dossier solide et, en pratique, l'assistance d'un avocat."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#honoraires-curateur",
+      "name": "Combien est payé le curateur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ses honoraires sont fixés par le tribunal selon le barème de l'arrêté royal du 26 avril 2018 : un pourcentage dégressif des sommes réalisées (30 % sur la première tranche, jusqu'à 1 % au-delà de 3,3 millions d'euros), avec un minimum de 1 500 euros et un coefficient de 0,6 à 1,4 selon la difficulté du dossier. Quand l'actif ne couvre pas les frais, il reçoit un forfait de 1 000 euros hors TVA. Ces montants sont payés sur l'actif, avant les créanciers."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#acheter-vente-faillite",
+      "name": "Comment acheter des biens issus d'une faillite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le curateur vend le mobilier le plus souvent aux enchères en ligne, par des plateformes spécialisées, et les immeubles devant notaire, sur ordre du juge-commissaire. L'acheteur paie en plus de l'enchère des frais d'acheteur et la TVA, achète en principe dans l'état, sans garantie, et doit enlever le lot lui-même dans un délai court. Une activité entière peut aussi être reprise en bloc, sur offre faite au curateur."
       }
     },
     {

@@ -4,7 +4,7 @@ description: Comprendre la procédure de faillite en Belgique - Définition, act
 keywords: procédure de faillite belgique, déroulement faillite, curateur, juge-commissaire,
   période suspecte, clôture faillite, Livre XX Code de droit économique
 published: '2026-10-28'
-updated: '2026-12-01'
+updated: '2026-12-02'
 ---
 # Comprendre la procédure de faillite
 
@@ -15,7 +15,7 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 ## Les bases
 
 - [Qu'est-ce qu'une faillite ?](definition-faillite.md) — définition, conditions légales, personnes concernées.
-- [Le curateur et le juge-commissaire](acteurs.md) — rôles, pouvoirs et rémunération des acteurs principaux.
+- [Le curateur de faillite et le juge-commissaire](acteurs.md) — qui est le curateur, son rôle, ses honoraires (barème), comment le contacter ou le faire remplacer.
 - [Les autres acteurs de la faillite](acteurs-secondaires.md) — tribunal de l'entreprise, procureur du Roi, failli et créanciers.
 
 ## Le déroulement
@@ -31,6 +31,7 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 - [Les dettes avant la faillite](dettes-avant-faillite.md) — intérêts, frais de recouvrement et saisies avant le jugement.
 - [La période suspecte et les nullités](periode-suspecte.md) — les actes antérieurs au jugement que le curateur peut remettre en cause.
 - [La liquidation des actifs](liquidation-actifs.md) — réalisation du patrimoine et actions en responsabilité des dirigeants.
+- [Les ventes de faillite](vente-de-faillite.md) — où trouver les enchères, frais et TVA, biens vendus dans l'état, immeubles et reprise d'activité.
 
 ## Les alternatives
 

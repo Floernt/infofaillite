@@ -4,7 +4,7 @@ description: Checklist pratique après le jugement de faillite - Ce qu'il faut f
 keywords: que faire après jugement faillite, checklist faillite belgique, premières
   actions faillite, priorités failli, semaine faillite
 published: '2026-03-06'
-updated: '2026-11-30'
+updated: '2026-12-02'
 public:
 - independant
 - dirigeant
@@ -131,6 +131,11 @@ Une étape de cette checklist reste floue dans votre situation, ou un point manq
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
+
+[Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](../actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">29.02.2024 · Loi du 29 février 2024 introduisant le livre II du Code pénal</span>
 

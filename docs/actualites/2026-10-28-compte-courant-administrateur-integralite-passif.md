@@ -23,7 +23,7 @@ description: Bruxelles, 8 janvier 2026 - Compte courant débiteur de l'administr
 keywords: compte courant administrateur faillite, compte courant gérant curateur,
   article XX.144, article XX.170, cession d'actions faillite, recouvrement créances
   curateur
-updated: '2026-10-28'
+updated: '2026-12-02'
 ---
 Par un arrêt du 8 janvier 2026, la cour d'appel de Bruxelles a condamné un ancien administrateur à rembourser au curateur près de 119.000 euros de compte courant débiteur, alors que le passif déclaré dans la faillite ne s'élevait qu'à environ 38.000 euros.
 
@@ -61,5 +61,5 @@ Céder ses actions et démissionner n'éteint pas la dette en compte courant. L'
 ## Pour approfondir sur infofaillite.be
 
 - [La liquidation des actifs et la réalisation du patrimoine](../comprendre/liquidation-actifs.md)
-- [Le curateur et le juge-commissaire](../comprendre/acteurs.md)
+- [Le curateur de faillite et le juge-commissaire](../comprendre/acteurs.md)
 <!-- actualites:auto:end -->

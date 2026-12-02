@@ -4,7 +4,7 @@ description: Glossaire de la faillite en Belgique - Définitions simples de tous
 keywords: glossaire faillite, termes juridiques faillite belgique, définitions faillite,
   vocabulaire insolvabilité belgique
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 # Glossaire de la faillite
 
@@ -52,7 +52,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 **Créancier** — Personne physique ou morale à qui le failli doit de l'argent au moment du jugement déclaratif.
 
-**Curateur** — Avocat spécialisé désigné par le tribunal de l'entreprise pour administrer la masse faillie, vendre les actifs et distribuer le produit aux créanciers. Il est rémunéré par un barème légal dégressif en pourcentage de l'actif brut réalisé (arrêté royal du 26 avril 2018).
+**Curateur** — Avocat spécialisé désigné par le tribunal de l'entreprise pour administrer la masse faillie, vendre les actifs et distribuer le produit aux créanciers. Il est rémunéré par un barème légal dégressif en pourcentage de l'actif brut réalisé (arrêté royal du 26 avril 2018). Voir [le curateur de faillite](comprendre/acteurs.md).
 
 ---
 

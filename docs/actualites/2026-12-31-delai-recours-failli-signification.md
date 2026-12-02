@@ -25,7 +25,7 @@ description: Cour constitutionnelle, arrêts 108/2024 et 139/2025 - Délai de ti
 keywords: appel jugement de faillite délai, tierce opposition aveu de faillite, article
   XX.108, signification jugement déclaratif, Cour constitutionnelle 139/2025, Cour
   constitutionnelle 108/2024
-updated: '2026-11-27'
+updated: '2026-12-02'
 ---
 # Le délai de recours du failli contre le jugement de faillite court de la signification, pas de la publication
 
@@ -70,6 +70,7 @@ Le délai reste court. Un failli qui envisage de contester le jugement a intér�
 
 ## Sur le même thème
 
+- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 - [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](2026-11-19-publication-moniteur-voies-de-recours.md) — jurisprudence, 19 novembre 2026
 <!-- actualites:auto:end -->

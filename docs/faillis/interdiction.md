@@ -4,7 +4,7 @@ description: L'interdiction de gérer en Belgique - Causes, durée, conséquence
 keywords: interdiction de gérer belgique, interdiction gérer faillite, JustBan, fautes
   graves faillite, durée interdiction, contestation interdiction
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-02'
 public:
 - independant
 - dirigeant
@@ -115,6 +115,11 @@ Une interdiction qui plane sur votre dossier, une réhabilitation que vous envis
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
+
+[Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](../actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">28.07.2026 · Tribunal de l'entreprise du Hainaut, division Mons (5e ch.)</span>
 

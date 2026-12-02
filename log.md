@@ -1,6 +1,13 @@
 # Log — infofaillite
 
-Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD] <type> | <titre>` pour rester parsable (`grep "^## \[" log.md | tail -5`).
+Journal chronologique, append-only. Chaque entrée commence par `## [2026-12-02] seo | Curateur de faillite et ventes de faillite
+
+- comprendre/acteurs : page reprise pour la requête « curateur » (Ubersuggest BE 480/mois, sd 31 ; aperçu IA Google centré sur la faillite, concurrents faibles). Titre « Curateur de faillite en Belgique : rôle et honoraires », ouverture autonome, H2 en questions (désignation XX.122/XX.126, rôle, pouvoirs, honoraires, contact, remplacement XX.20 § 6), barème de l'AR du 26/04/2018 (annexe 1) avec exemple chiffré, tableau curateur / juge-commissaire. Coquilles corrigées (« Procureur du Roi? », guillemet après le lien Regsol).
+- comprendre/vente-de-faillite : nouvelle page, point de vue de l'acheteur (grappe « vente faillite belgique » 390 + enchère 90 + variantes, sd 25 ; première page Google = plateformes d'enchères, aucun guide). Sources : CDE XX.101, XX.144, XX.166, XX.189, XX.193 ; conditions de Clicpublic, Auctelia (17 % + TVA), Troostwijk-Vavato, lues le 02/12/2026.
+- Liens entrants : comprendre/README, liquidation-actifs, deroulement-phase-4-5, glossaire (Curateur). FAQ : honoraires-curateur, acheter-vente-faillite. llms.txt mis à jour. Nav : « Ventes de faillite » après « Liquidation et responsabilités ».
+- Actualités liées régénérées (note du 30/11 sur l'aveu de faillite non encore propagée).
+
+## [YYYY-MM-DD] <type> | <titre>` pour rester parsable (`grep "^## \[" log.md | tail -5`).
 
 **Types courants** : `ingest` (nouvelle source ajoutée), `edit` (révision éditoriale), `refonte` (réécriture profonde), `seo` (passe SEO/GEO), `lint` (corrections de forme), `build` (build/déploiement), `config` (changement de config), `note` (observation hors modification).
 

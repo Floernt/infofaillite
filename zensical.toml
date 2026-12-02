@@ -94,6 +94,7 @@ nav = [
     { "Les dettes avant la faillite" = "comprendre/dettes-avant-faillite.md" },
     { "Période suspecte et nullités" = "comprendre/periode-suspecte.md" },
     { "Liquidation et responsabilités" = "comprendre/liquidation-actifs.md" },
+    { "Ventes de faillite" = "comprendre/vente-de-faillite.md" },
     { "La clôture" = "comprendre/cloture.md" },
     { "Les alternatives à la faillite" = "comprendre/procedures-alternatives.md" },
     { "Règlement collectif ou faillite" = "comprendre/reglement-collectif-de-dettes-ou-faillite.md" },

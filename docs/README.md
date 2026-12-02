@@ -4,7 +4,7 @@ description: Guide complet et accessible sur la faillite en Belgique - Informati
 keywords: faillite belgique, insolvabilité belgique, faillis droits obligations, créanciers
   faillite, curateur faillite, dessaisissement, effacement dettes, déclaration créance,
   tribunal entreprise
-updated: '2026-11-26'
+updated: '2026-12-02'
 template: home.html
 hide:
 - navigation
@@ -27,6 +27,13 @@ Un guide pratique pour les faillis, les dirigeants et les créanciers : vos obli
 
 <!-- actualites:auto:start -->
 <div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
+
+### [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
+
+[Lire la note](actualites/2026-11-30-guide-aveu-faillite-dirigeant.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
 <span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">29.02.2024 · Loi du 29 février 2024 introduisant le livre II du Code pénal</span>
 
 ### [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](actualites/2026-11-26-nouveau-code-penal-banqueroute.md)
@@ -39,13 +46,6 @@ Un guide pratique pour les faillis, les dirigeants et les créanciers : vos obli
 ### [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](actualites/2026-11-19-publication-moniteur-voies-de-recours.md)
 
 [Lire la note](actualites/2026-11-19-publication-moniteur-voies-de-recours.md){ .ifa-more }
-</div>
-<div class="ifa-feat" markdown>
-<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">16.01.2026 · Statbel, « 11.665 faillites en 2025 : résultats régionaux contrastés »</span>
-
-### [La Belgique a compté 11.665 faillites en 2025, son plus haut niveau depuis 2013](actualites/2026-11-12-faillites-2025-statbel.md)
-
-[Lire la note](actualites/2026-11-12-faillites-2025-statbel.md){ .ifa-more }
 </div>
 
 [Toutes les actualités](actualites/README.md){ .ifa-more }
