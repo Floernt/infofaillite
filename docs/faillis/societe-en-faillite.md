@@ -7,7 +7,7 @@ keywords: dirigeant société faillite, gérant SRL faillite, administrateur soc
 public:
 - dirigeant
 published: '2026-10-29'
-updated: '2026-12-01'
+updated: '2026-12-02'
 ---
 # Votre société est en faillite : ce qui change pour vous
 

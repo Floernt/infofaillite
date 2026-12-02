@@ -6,7 +6,7 @@ keywords: curateur, curateur faillite, curateur faillite belgique, rôle du cura
   honoraires curateur, barème curateur, contacter le curateur, remplacement du curateur,
   juge-commissaire faillite, liste des curateurs
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 # Le curateur de faillite et le juge-commissaire
 

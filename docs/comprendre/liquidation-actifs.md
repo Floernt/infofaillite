@@ -4,7 +4,7 @@ description: La liquidation des actifs en faillite - Vente du mobilier et des im
 keywords: liquidation actifs faillite, vente actifs faillite belgique, going concern
   faillite, comblement passif, période suspecte nullité, revendication tiers faillite
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 # La liquidation des actifs et la réalisation du patrimoine
 

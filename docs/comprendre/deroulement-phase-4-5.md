@@ -4,7 +4,7 @@ description: Vérification des créances, liquidation des actifs et clôture de 
 keywords: vérification créances faillite, liquidation actifs faillite, clôture faillite,
   procès-verbal créances, dividendes faillite belgique
 published: '2026-03-06'
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 # La vérification des créances, la liquidation et la clôture
 
