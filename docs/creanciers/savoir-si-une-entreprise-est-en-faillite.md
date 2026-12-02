@@ -1,11 +1,13 @@
 ---
 title: Savoir si une entreprise est en faillite
-description: 'Savoir si une entreprise belge est en faillite : BCE Public Search, Moniteur belge, Regsol. Où vérifier, ce que chaque source dit, et quoi faire ensuite.'
-keywords: comment savoir si une entreprise est en faillite, faillite moniteur belge, liste
-  des faillites, vérifier faillite entreprise belgique, BCE situation juridique faillite,
+description: 'Savoir si une entreprise belge est en faillite : BCE Public Search,
+  Moniteur belge, Regsol. Où vérifier, ce que chaque source dit, et quoi faire ensuite.'
+keywords: comment savoir si une entreprise est en faillite, faillite moniteur belge,
+  faillites moniteur belge, faillites belgique, faillite belgique liste, liste des
+  faillites, vérifier faillite entreprise belgique, BCE situation juridique faillite,
   Regsol consulter faillite, numéro d'entreprise faillite
 published: '2026-11-30'
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 # Comment savoir si une entreprise est en faillite en Belgique
 
@@ -65,7 +67,19 @@ Le Moniteur belge se consulte gratuitement sur le site du [Service public fédé
 - la **recherche dans le Moniteur belge**, en texte intégral : c'est là que paraissent les extraits de jugements de faillite. Tapez le nom de l'entreprise ou son numéro ;
 - la **recherche dans les publications des personnes morales** (les annexes) : elle retrace les actes de la société au fil des ans, mais n'offre pas de filtre « faillite ». Si vous n'y trouvez pas la faillite, c'est souvent que vous n'êtes pas dans la bonne recherche.
 
-C'est aussi au Moniteur que se trouvent les **« listes des faillites »** que beaucoup cherchent : il n'existe pas de liste officielle séparée, mais la publication quotidienne des jugements. Pour une vue d'ensemble chiffrée, Statbel publie chaque mois le nombre de faillites (voir notre note sur [les faillites de 2025](../actualites/2026-11-12-faillites-2025-statbel.md)).
+---
+
+## Où consulter la liste des faillites en Belgique ? { #liste }
+
+**Il n'existe pas de liste officielle séparée : la « liste des faillites » est la publication quotidienne des jugements au Moniteur belge.** Chaque faillite y paraît par extrait, dans les cinq jours du jugement. Trois façons de la suivre :
+
+| Ce que vous voulez | Où regarder | Ce qu'il faut savoir |
+|---|---|---|
+| Les faillites publiées un jour donné | L'édition du jour du [Moniteur belge](https://www.ejustice.just.fgov.be/cgi/welcome.pl?language=fr), en PDF | Les extraits figurent dans la partie « Publications légales et avis divers ». Le sommaire en ligne ne les reprend pas : il renvoie aux pages de l'édition PDF où elles se trouvent. |
+| Les faillites d'une région ou d'une ville, triées | Des sites privés qui recopient chaque jour le Moniteur (par exemple moniteur-alertes.be ou Faillitimmo, en tête de Google le 2 décembre 2026) | Pratiques pour surveiller un secteur ou une zone ; vérifiez toujours l'extrait officiel avant d'agir. |
+| Le nombre de faillites par mois et par région | Statbel, l'office belge de statistique | Chiffres mensuels et bilan annuel : 11.665 faillites en 2025, le plus haut niveau depuis 2013 (voir notre note sur [les faillites de 2025](../actualites/2026-11-12-faillites-2025-statbel.md)). |
+
+Pour une entreprise précise, la liste ne sert à rien : passez par la BCE puis par la recherche au Moniteur décrites plus haut. Pour un créancier, ce qui compte dans l'extrait, c'est le nom du curateur et le **délai de déclaration des créances** (voir [déclarer sa créance](declarer-creance.md)).
 
 ---
 
