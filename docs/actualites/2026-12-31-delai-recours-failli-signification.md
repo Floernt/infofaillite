@@ -70,6 +70,7 @@ Le délai reste court. Un failli qui envisage de contester le jugement a intér�
 
 ## Sur le même thème
 
+- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 - [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](2026-11-19-publication-moniteur-voies-de-recours.md) — jurisprudence, 19 novembre 2026
 <!-- actualites:auto:end -->

@@ -57,4 +57,8 @@ Une condamnation pénale ne protège donc pas un dirigeant d'une procédure d'in
 ## Pour approfondir sur infofaillite.be
 
 - [L'interdiction de gérer](../faillis/interdiction.md)
+
+## Sur le même thème
+
+- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 <!-- actualites:auto:end -->

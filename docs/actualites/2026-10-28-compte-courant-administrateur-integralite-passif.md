@@ -61,5 +61,5 @@ Céder ses actions et démissionner n'éteint pas la dette en compte courant. L'
 ## Pour approfondir sur infofaillite.be
 
 - [La liquidation des actifs et la réalisation du patrimoine](../comprendre/liquidation-actifs.md)
-- [Le curateur et le juge-commissaire](../comprendre/acteurs.md)
+- [Le curateur de faillite et le juge-commissaire](../comprendre/acteurs.md)
 <!-- actualites:auto:end -->

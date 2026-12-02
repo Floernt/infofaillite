@@ -14,6 +14,18 @@ Vous pouvez aussi [parcourir les notes par thème](themes.md).
 <!-- actualites:auto:start -->
 ## 2026
 
+<div class="ifa-note" data-type="pratique" data-themes="aveu obligations-failli responsabilite-dirigeants interdiction-gerer" markdown>
+
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-note__meta">Publiée le 30 novembre 2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
+
+### [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md)
+
+Le dirigeant d'une société qui a cessé ses paiements dispose d'un mois pour déposer l'aveu de faillite sur REGSOL. Guide pratique : les pièces à joindre, ce qu'il faut rassembler en parallèle, et les sanctions possibles en cas de retard.
+
+[Aveu de faillite](themes.md#aveu){ .ifa-tag } [Obligations du failli](themes.md#obligations-failli){ .ifa-tag } [Comblement de passif et responsabilité des dirigeants](themes.md#responsabilite-dirigeants){ .ifa-tag } [Interdiction de gérer](themes.md#interdiction-gerer){ .ifa-tag }
+
+</div>
+
 <div class="ifa-note" data-type="legislation" data-themes="obligations-failli aveu responsabilite-dirigeants reorganisation-judiciaire" markdown>
 
 <span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-note__meta">Publiée le 26 novembre 2026 · Loi du 29 février 2024 introduisant le livre II du Code pénal, 29 février 2024</span>
