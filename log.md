@@ -6,6 +6,11 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-12-02] seo | Accueil « info faillites » et liste des faillites
+
+- README (accueil) : title « Info faillites : la faillite en Belgique expliquée », H1 et première phrase sur « info faillites » (2 300 recherches/mois, site 12e selon l'étude du 26/11 : gain rapide), description réécrite.
+- creanciers/savoir-si-une-entreprise-est-en-faillite : section « Où consulter la liste des faillites en Belgique ? » (grappe faillites belgique 720, faillites moniteur belge 720, faillite belgique liste 260). Vérifié sur ejustice le 02/12 : le sommaire en ligne ne reprend pas les « Publications légales et avis divers », il renvoie aux pages de l'édition PDF. Chiffre 2025 repris de la note Statbel du 12/11. Pas de page séparée (elle doublonnerait celle-ci).
+
 ## [2026-12-02] seo | Curateur de faillite et ventes de faillite
 
 - comprendre/acteurs : page reprise pour la requête « curateur » (Ubersuggest BE 480/mois, sd 31 ; aperçu IA Google centré sur la faillite, concurrents faibles). Titre « Curateur de faillite en Belgique : rôle et honoraires », ouverture autonome, H2 en questions (désignation XX.122/XX.126, rôle, pouvoirs, honoraires, contact, remplacement XX.20 § 6), barème de l'AR du 26/04/2018 (annexe 1) avec exemple chiffré, tableau curateur / juge-commissaire. Coquilles corrigées (« Procureur du Roi? », guillemet après le lien Regsol).
