@@ -42,7 +42,7 @@ Si c'est un créancier qui souhaite contester une créance admise par le curateu
 
 ### La vente des actifs mobiliers
 
-Le curateur vend le mobilier — matériel, stocks, véhicules, équipements informatiques — selon les modalités qu'il juge les plus appropriées pour obtenir le meilleur prix dans un délai raisonnable. Il peut organiser une vente publique avec un commissaire-priseur, procéder à une vente de gré à gré directement à un acheteur, vendre les biens en bloc ou à l'unité selon ce qui est le plus avantageux. La liberté de choix est totale, sous réserve du contrôle du juge-commissaire.
+Le curateur vend le mobilier — matériel, stocks, véhicules, équipements informatiques — selon les modalités qu'il juge les plus appropriées pour obtenir le meilleur prix dans un délai raisonnable. Il peut organiser une vente publique avec un commissaire-priseur, procéder à une vente de gré à gré directement à un acheteur, vendre les biens en bloc ou à l'unité selon ce qui est le plus avantageux. La liberté de choix est totale, sous réserve du contrôle du juge-commissaire. Pour acheter un lot, voir [les ventes de faillite](vente-de-faillite.md).
 
 ### La vente des immeubles
 
