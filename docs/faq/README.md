@@ -336,6 +336,24 @@ Les rapports du curateur, déposés dans le registre, permettent aussi de vérif
 
 </details>
 
+<details class="ifa-faq" id="honoraires-curateur" data-profils="independant dirigeant creancier" markdown>
+<summary>Combien est payé le curateur ?</summary>
+
+Ses honoraires sont fixés par le tribunal selon le barème de l'arrêté royal du 26 avril 2018 : un pourcentage dégressif des sommes réalisées (30 % sur la première tranche, jusqu'à 1 % au-delà de 3,3 millions d'euros), avec un minimum de 1 500 euros et un coefficient de 0,6 à 1,4 selon la difficulté du dossier. Quand l'actif ne couvre pas les frais, il reçoit un forfait de 1 000 euros hors TVA. Ces montants sont payés sur l'actif, avant les créanciers.
+
+[Pour aller plus loin : le barème et un exemple chiffré](../comprendre/acteurs.md#honoraires){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="acheter-vente-faillite" data-profils="creancier" markdown>
+<summary>Comment acheter des biens issus d'une faillite ?</summary>
+
+Le curateur vend le mobilier le plus souvent aux enchères en ligne, par des plateformes spécialisées, et les immeubles devant notaire, sur ordre du juge-commissaire. L'acheteur paie en plus de l'enchère des frais d'acheteur et la TVA, achète en principe dans l'état, sans garantie, et doit enlever le lot lui-même dans un délai court. Une activité entière peut aussi être reprise en bloc, sur offre faite au curateur.
+
+[Pour aller plus loin : les ventes de faillite](../comprendre/vente-de-faillite.md){ .ifa-more }
+
+</details>
+
 ## Les créanciers { #creanciers }
 
 <details class="ifa-faq" id="savoir-si-debiteur-en-faillite" data-profils="creancier travailleur" markdown>

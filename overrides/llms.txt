@@ -43,7 +43,8 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Fonds de fermeture des entreprises (FFE), ce qu'il paie aux travailleurs : https://infofaillite.be/creanciers/fonds-de-fermeture-des-entreprises/
 - Comprendre la procédure : https://infofaillite.be/comprendre/
   - Définition de la faillite : https://infofaillite.be/comprendre/definition-faillite/
-  - Curateur et juge-commissaire : https://infofaillite.be/comprendre/acteurs/
+  - Curateur de faillite et juge-commissaire (rôle, désignation, barème des honoraires, remplacement) : https://infofaillite.be/comprendre/acteurs/
+  - Ventes de faillite (où acheter, frais et TVA, vente dans l'état, immeubles, reprise d'activité) : https://infofaillite.be/comprendre/vente-de-faillite/
   - Déroulement chronologique : https://infofaillite.be/comprendre/deroulement-chronologique/
   - Les alternatives à la faillite : https://infofaillite.be/comprendre/procedures-alternatives/
   - Règlement collectif de dettes ou faillite (cas de l'indépendant) : https://infofaillite.be/comprendre/reglement-collectif-de-dettes-ou-faillite/
