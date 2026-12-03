@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-02'
+updated: '2026-12-03'
 ---
 # Questions fréquentes sur la faillite
 
@@ -137,6 +137,15 @@ Toute entreprise au sens de l'article I.1 du CDE. Depuis l'entrée en vigueur du
 Restent exclus l'État fédéral, les régions, les communautés, les provinces, les communes et les CPAS, notamment, ainsi que les personnes morales de droit public qui ne proposent pas de biens ou de services sur un marché. Le salarié, qui n'est pas une entreprise, ne peut pas être déclaré en faillite.
 
 [Pour aller plus loin : la qualité d'entreprise](../comprendre/definition-faillite.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="nouvelle-loi-faillites" data-profils="independant dirigeant creancier" markdown>
+<summary>Quelle est la nouvelle loi sur les faillites en Belgique ?</summary>
+
+Le Livre XX du Code de droit économique, inséré par la loi du 11 août 2017 et en vigueur depuis le 1er mai 2018 : il a remplacé la loi du 8 août 1997 sur les faillites. Il a été réformé par la loi du 7 juin 2023 pour les faillites ouvertes depuis le 1er septembre 2023 (effacement automatique des dettes à la clôture, pre-pack, dissolution judiciaire à la place de la faillite). Le régime applicable dépend donc de la date du jugement de faillite.
+
+[Pour aller plus loin : la loi sur les faillites et ses réformes](../comprendre/loi-sur-les-faillites.md){ .ifa-more }
 
 </details>
 
@@ -911,6 +920,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Toute entreprise au sens de l'article I.1 du CDE. Depuis l'entrée en vigueur du Livre XX le 1er mai 2018, la notion couvre les personnes physiques qui exercent une activité professionnelle à titre indépendant, y compris les professions libérales (avocats, médecins, architectes), toutes les personnes morales, dont les sociétés, les ASBL et les fondations, ainsi que les organisations sans personnalité juridique. Avant 2018, seuls les commerçants pouvaient tomber en faillite. Restent exclus l'État fédéral, les régions, les communautés, les provinces, les communes et les CPAS, notamment, ainsi que les personnes morales de droit public qui ne proposent pas de biens ou de services sur un marché. Le salarié, qui n'est pas une entreprise, ne peut pas être déclaré en faillite."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#nouvelle-loi-faillites",
+      "name": "Quelle est la nouvelle loi sur les faillites en Belgique ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le Livre XX du Code de droit économique, inséré par la loi du 11 août 2017 et en vigueur depuis le 1er mai 2018 : il a remplacé la loi du 8 août 1997 sur les faillites. Il a été réformé par la loi du 7 juin 2023 pour les faillites ouvertes depuis le 1er septembre 2023 (effacement automatique des dettes à la clôture, pre-pack, dissolution judiciaire à la place de la faillite). Le régime applicable dépend donc de la date du jugement de faillite."
       }
     },
     {
