@@ -15,6 +15,7 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 ## Les bases
 
 - [Qu'est-ce qu'une faillite ?](definition-faillite.md) — définition, conditions légales, personnes concernées.
+- [La loi sur les faillites et ses réformes](loi-sur-les-faillites.md) : Livre XX depuis 2018, réforme du 1er septembre 2023, nouveautés de 2026, et les règles qui s'appliquent selon la date de la faillite.
 - [Le curateur de faillite et le juge-commissaire](acteurs.md) — qui est le curateur, son rôle, ses honoraires (barème), comment le contacter ou le faire remplacer.
 - [Les autres acteurs de la faillite](acteurs-secondaires.md) — tribunal de l'entreprise, procureur du Roi, failli et créanciers.
 

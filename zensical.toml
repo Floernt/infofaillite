@@ -85,6 +85,7 @@ nav = [
   { "Comprendre la procédure" = [
     "comprendre/README.md",
     { "Qu'est-ce qu'une faillite ?" = "comprendre/definition-faillite.md" },
+    { "La loi sur les faillites" = "comprendre/loi-sur-les-faillites.md" },
     { "Curateur et juge-commissaire" = "comprendre/acteurs.md" },
     { "Les autres acteurs" = "comprendre/acteurs-secondaires.md" },
     { "Vue chronologique" = "comprendre/deroulement-chronologique.md" },
