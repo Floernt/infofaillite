@@ -1,11 +1,12 @@
 ---
 title: Règlement collectif de dettes ou faillite
-description: 'Règlement collectif de dettes ou faillite ? Qui y a droit, l''indépendant, le délai de six mois, les dettes après la faillite et la médiation de dettes.'
-keywords: règlement collectif de dettes, règlement collectif de dettes ou faillite, règlement
-  collectif de dettes indépendant, médiation de dettes, médiateur de dettes, faillite
-  personne physique, effacement des dettes
+description: Règlement collectif de dettes ou faillite ? Qui y a droit, l'indépendant,
+  le délai de six mois, les dettes après la faillite et la médiation de dettes.
+keywords: règlement collectif de dettes, règlement collectif de dettes ou faillite,
+  règlement collectif de dettes indépendant, médiation de dettes, médiateur de dettes,
+  faillite personne physique, effacement des dettes
 published: '2026-11-30'
-updated: '2026-11-30'
+updated: '2026-12-03'
 public:
 - independant
 ---

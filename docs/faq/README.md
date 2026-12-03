@@ -935,6 +935,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
     },
     {
       "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#faillite-apres-cessation-activite",
+      "name": "Peut-on être déclaré en faillite après avoir cessé son activité d'indépendant ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Celui qui n'exerce plus d'activité économique en tant que personne physique peut être déclaré en faillite si la cessation de ses paiements remonte à une époque où il exerçait encore cette activité (article XX.99, alinéa 2, du CDE). Le texte ne fixe pas de délai pour l'ancien indépendant : la limite de six mois ne vise que la société liquidée et la personne décédée. La radiation à la BCE n'efface donc ni les dettes ni le risque de faillite. À l'inverse, seule la faillite permet l'effacement du solde des dettes à la clôture."
+      }
+    },
+    {
+      "@type": "Question",
       "@id": "https://infofaillite.be/faq/#nouvelle-loi-faillites",
       "name": "Quelle est la nouvelle loi sur les faillites en Belgique ?",
       "acceptedAnswer": {
@@ -984,7 +993,7 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "name": "Peut-on contester un jugement de faillite ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui, mais vite : chaque recours doit être formé dans les quinze jours (article XX.108, § 3, du CDE). L'opposition est ouverte au failli cité qui a fait défaut, dans les quinze jours de la signification du jugement. La tierce opposition est ouverte aux intéressés qui n'étaient pas parties, dans les quinze jours de la publication au Moniteur belge. C'est aussi la voie du failli qui a fait aveu, puisque la loi ne le considère pas comme partie au jugement (article XX.108, § 2) ; pour lui, le délai court de la signification (Cour constitutionnelle, arrêt n° 108/2024 du 3 octobre 2024). L'appel est ouvert aux parties dans les quinze jours de la publication ; pour le failli, sur aveu comme sur citation, ce délai court de la signification (arrêt n° 139/2025 du 23 octobre 2025). Ces deux arrêts, rendus sur question préjudicielle, n'ont pas modifié le texte de la loi : si la publication précède la signification, il est prudent pour le failli d'agir dans les quinze jours de la publication. Pour les créanciers et les autres tiers, le délai court toujours de la publication. Le recours ne suspend pas la procédure."
+        "text": "Oui, mais vite : chaque recours doit être formé dans les quinze jours (article XX.108, § 3, du CDE). L'opposition est ouverte au failli cité qui a fait défaut, dans les quinze jours de la signification du jugement. La tierce opposition est ouverte aux intéressés qui n'étaient pas parties, dans les quinze jours de la publication au Moniteur belge. C'est aussi la voie du failli qui a fait aveu, puisque la loi ne le considère pas comme partie au jugement (article XX.108, § 2) ; pour lui, le délai court de la signification (Cour constitutionnelle, arrêt n° 108/2024 du 3 octobre 2024). L'appel est ouvert aux parties dans les quinze jours de la publication ; pour le failli, sur aveu comme sur citation, ce délai court de la signification (arrêt n° 139/2025 du 23 octobre 2025). Ces deux arrêts, rendus sur question préjudicielle, n'ont pas modifié le texte de la loi : si la publication précède la signification, il est prudent pour le failli d'agir dans les quinze jours de la publication. Pour les créanciers et les autres tiers, le délai court toujours de la publication. Le recours ne suspend pas la procédure. S'il aboutit, la faillite est rapportée : le jugement qui la met à néant est publié au Moniteur belge dans les cinq jours (article XX.242), voir la faillite rapportée."
       }
     },
     {
