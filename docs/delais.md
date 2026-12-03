@@ -4,7 +4,7 @@ description: Tableau récapitulatif de tous les délais de la procédure de fail
 keywords: délais faillite belgique, 30 jours déclaration créance, délai appel jugement
   faillite, procès-verbaux vérification dates
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-03'
 ---
 # Les délais importants à ne pas manquer
 
@@ -89,7 +89,7 @@ Pour tous les détails, consultez [reprendre une activité professionnelle aprè
 | 1 mois | Notification du jugement d'interdiction de gérer (article XX.232) | Appel | L'interdiction est définitive |
 | 1 mois | Signification ou notification du jugement refusant l'effacement (droit commun, article 1051 du Code judiciaire) | Appel | Le refus est définitif |
 
-L'article XX.108, § 3, du Code de droit économique fait courir les délais d'appel et de tierce opposition à partir de la publication du jugement au Moniteur belge (l'opposition, à partir de la signification). Saisie de questions préjudicielles, la Cour constitutionnelle a jugé cette règle contraire à la Constitution en ce que, pour le failli, le délai court de la publication et non de la signification du jugement qui lui est faite (arrêts n° 108/2024 du 3 octobre 2024 pour la tierce opposition du failli qui a fait aveu, et n° 139/2025 du 23 octobre 2025 pour l'appel du failli, sur aveu comme sur citation). Le texte de la loi n'a pas été modifié : si la publication intervient avant la signification, il est prudent pour le failli d'agir dans les quinze jours de la publication. Pour les tiers, le délai court toujours de la publication.
+L'article XX.108, § 3, du Code de droit économique fait courir les délais d'appel et de tierce opposition à partir de la publication du jugement au Moniteur belge (l'opposition, à partir de la signification). Saisie de questions préjudicielles, la Cour constitutionnelle a jugé cette règle contraire à la Constitution en ce que, pour le failli, le délai court de la publication et non de la signification du jugement qui lui est faite (arrêts n° 108/2024 du 3 octobre 2024 pour la tierce opposition du failli qui a fait aveu, et n° 139/2025 du 23 octobre 2025 pour l'appel du failli, sur aveu comme sur citation). Le texte de la loi n'a pas été modifié : si la publication intervient avant la signification, il est prudent pour le failli d'agir dans les quinze jours de la publication. Pour les tiers, le délai court toujours de la publication. Si le recours aboutit, la faillite est rapportée : voir [la faillite rapportée](comprendre/faillite-rapportee.md).
 
 ---
 

@@ -4,7 +4,7 @@ description: 'Vos droits de créancier dans la faillite : information, contestat
 keywords: droits créanciers faillite, REGSOL consultation créancier, assemblée créanciers
   faillite, action responsabilité dirigeants, contester honoraires curateur belgique
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-03'
 ---
 # Vos droits dans la procédure de faillite
 
@@ -71,7 +71,7 @@ Si le juge-commissaire rend une ordonnance que vous estimez contraire à vos int
 
 Les jugements du tribunal de l'entreprise — jugement sur contestation de créance, jugement de taxation des honoraires, jugement de clôture — sont susceptibles d'appel devant la cour d'appel dans le mois qui suit leur prononcé. Si le jugement contient une erreur de droit, un pourvoi en cassation reste possible.
 
-Le jugement déclaratif de faillite et celui qui fixe la date de cessation de paiement obéissent à des délais plus courts. Un créancier qui n'était pas partie au jugement peut former tierce opposition dans les quinze jours de sa publication au Moniteur belge (article XX.108, § 3, du Code de droit économique). Le délai d'appel est également de quinze jours à compter de cette publication.
+Le jugement déclaratif de faillite et celui qui fixe la date de cessation de paiement obéissent à des délais plus courts. Un créancier qui n'était pas partie au jugement peut former tierce opposition dans les quinze jours de sa publication au Moniteur belge (article XX.108, § 3, du Code de droit économique). Le délai d'appel est également de quinze jours à compter de cette publication. Si le recours aboutit, la faillite est rapportée : voir [la faillite rapportée](../comprendre/faillite-rapportee.md).
 
 ### Agir à la place du curateur contre les dirigeants
 

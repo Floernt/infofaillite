@@ -1,15 +1,23 @@
 # Log — infofaillite
 
-Journal chronologique, append-only. Chaque entrée commence par `## [2026-12-03] seo | Nouvelle page : la loi sur les faillites et ses réformes
-
-- `comprendre/loi-sur-les-faillites` (nouvelle) : requête « nouvelle loi sur les faillites belgique » (Ubersuggest BE 320/mois, difficulté 6, stable sur 12 mois ; Search Console 170 impressions en 3 mois, position 12, servie par l'effacement et l'accueil sans page dédiée). Première page de Google : Trends (2018, périmé), SPF Finances, barreau de Liège-Huy, droitbelge, Lexgo (2023), TCM ; aucun tableau, aucun ne cite le nouveau Code pénal ni la loi du 5 juin 2025. Sources lues : loi du 11 août 2017 (numac 2017012998, art. 76), loi du 7 juin 2023 (numac 2023031298, art. 272-273, titre V/III XX.97/1-6, art. 2:74/1 CSA), loi du 4 mai 2023 (numac 2023042164, art. 17). Note de Florian du 24/12 sur la directive 2026/799 : non liée avant sa date.
-- Liens entrants : `comprendre/definition-faillite`, `faillis/effacement`, grille de `comprendre/README`, FAQ (question `nouvelle-loi-faillites`), `llms.txt`, menu.
-
-## [YYYY-MM-DD] <type> | <titre>` pour rester parsable (`grep "^## \[" log.md | tail -5`).
+Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD] <type> | <titre>` pour rester parsable (`grep "^## \[" log.md | tail -5`).
 
 **Types courants** : `ingest` (nouvelle source ajoutée), `edit` (révision éditoriale), `refonte` (réécriture profonde), `seo` (passe SEO/GEO), `lint` (corrections de forme), `build` (build/déploiement), `config` (changement de config), `note` (observation hors modification).
 
 ---
+
+## [2026-12-03] seo | Deux nouvelles pages : cessation d'activité ou faillite, faillite rapportée
+
+- `comprendre/cessation-d-activite` (nouvelle) : requête « cessation d'activité » (Ubersuggest BE, locId 2056, relevé le 03/12 : 170/mois, difficulté 19, courbe stable 140-260 sur 12 mois) ; Search Console 3 mois (02/09-01/12) : « cessation d'activité faillite » 23 impr. pos. 61,9, « cessation d'activité » 16 pos. 39,5, « cessation d activité » 10 pos. 46, sans page dédiée. Première page (WebSearch) : UCM, Xerius, Accountable, notaire.be, Partena, Securex, démarches seulement ; aucun ne cite l'article XX.99, al. 2 (faillite possible après l'arrêt, sans délai pour la personne physique), l'aveu dans le mois (XX.102), l'effacement ni le règlement collectif après six mois. Sources : CDE XX.99, XX.100, XX.102, XX.118, XX.173 (Justel 2013A11134, lu le 03/12) ; démarches BCE (111,50 euros par unité, tarif 2026), 604C dans le mois, caisse dans les 15 jours, cotisations jusqu'au trimestre de cessation : business.belgium.be/26 (portail fédéral, lu le 03/12).
+- `comprendre/faillite-rapportee` (nouvelle) : requête « faillite rapportée » (Search Console 47 impr. en 3 mois, pos. 43,9, et « faillite rapportée définition » 2, pos. 2,5 ; Ubersuggest BE 20/mois, difficulté 18, stable 10-30). Seuil assoupli du user (30 impressions en 3 mois) atteint. Première page : aucune page explicative (statistiques Statbel, presse, documents parlementaires). Sources : CDE XX.108, XX.109, XX.235, XX.242 (titre X « Faillite rapportée ») ; C. const. n° 108/2024 et 139/2025 comme dans la FAQ. Le Livre XX ne règle pas le sort des actes du curateur ni les frais : dit tel quel.
+- Liens entrants : `faillis/README` (indépendant), `comprendre/definition-faillite`, `comprendre/reglement-collectif-de-dettes-ou-faillite` (cessation) ; `delais`, `creanciers/droits-specifiques`, FAQ `recours-jugement-faillite` (faillite rapportée) ; nouvelle question FAQ `faillite-apres-cessation-activite` ; grille `comprendre/README`, menu, `llms.txt`.
+- Écartés : ouverture de faillite (40/mois, couverte par definition-faillite et deroulement-phase-1-3), délai de forclusion (40/mois, terme général, déjà en position 3,4), types de faillites (20/mois en baisse).
+- Journal : en-tête rétabli (l'entrée du 03/12 sur la loi sur les faillites s'y était insérée au milieu de la phrase d'en-tête) et entrée replacée sous le séparateur.
+
+## [2026-12-03] seo | Nouvelle page : la loi sur les faillites et ses réformes
+
+- `comprendre/loi-sur-les-faillites` (nouvelle) : requête « nouvelle loi sur les faillites belgique » (Ubersuggest BE 320/mois, difficulté 6, stable sur 12 mois ; Search Console 170 impressions en 3 mois, position 12, servie par l'effacement et l'accueil sans page dédiée). Première page de Google : Trends (2018, périmé), SPF Finances, barreau de Liège-Huy, droitbelge, Lexgo (2023), TCM ; aucun tableau, aucun ne cite le nouveau Code pénal ni la loi du 5 juin 2025. Sources lues : loi du 11 août 2017 (numac 2017012998, art. 76), loi du 7 juin 2023 (numac 2023031298, art. 272-273, titre V/III XX.97/1-6, art. 2:74/1 CSA), loi du 4 mai 2023 (numac 2023042164, art. 17). Note de Florian du 24/12 sur la directive 2026/799 : non liée avant sa date.
+- Liens entrants : `comprendre/definition-faillite`, `faillis/effacement`, grille de `comprendre/README`, FAQ (question `nouvelle-loi-faillites`), `llms.txt`, menu.
 
 ## [2026-12-02] seo | Accueil « info faillites » et liste des faillites
 

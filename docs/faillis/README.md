@@ -7,7 +7,7 @@ public:
 - independant
 - dirigeant
 published: '2026-03-05'
-updated: '2026-12-01'
+updated: '2026-12-03'
 ---
 # Je suis en faillite : par où commencer ?
 
@@ -65,6 +65,8 @@ Dès le jugement, vous êtes **dessaisi** de la gestion de vos biens : vous ne p
 Votre perspective de nouveau départ est **l'effacement des dettes**. Pour les faillites prononcées depuis le 1er septembre 2023, les dettes restées impayées sont effacées automatiquement à la clôture ; pour les faillites plus anciennes, l'effacement est accordé sur requête. Il peut être refusé en cas de fautes graves et caractérisées ou de renseignements sciemment inexacts : collaborer activement est donc dans votre intérêt direct. Tout est expliqué dans [l'effacement des dettes](effacement.md).
 
 Si vous étiez indépendant à titre principal, vous pouvez aussi demander le **droit passerelle**, une prestation mensuelle versée par votre caisse d'assurances sociales : voir [reprendre une activité](reprendre-activite.md).
+
+Vous avez déjà arrêté votre activité ? La radiation à la BCE n'empêche pas une faillite si vos paiements avaient cessé avant l'arrêt : voir [cessation d'activité ou faillite](../comprendre/cessation-d-activite.md).
 
 ## Vous dirigez une société en faillite { #dirigeant }
 

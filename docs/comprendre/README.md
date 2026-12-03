@@ -25,6 +25,7 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 - [Du jugement à l'inventaire](deroulement-phase-1-3.md) — jugement déclaratif, descente de faillite, déclarations de créances.
 - [Vérification, liquidation et clôture](deroulement-phase-4-5.md) — les dernières phases de la procédure.
 - [La clôture de la faillite](cloture.md) — types de clôture, effacement des dettes, décharge de la caution.
+- [La faillite rapportée](faillite-rapportee.md) : opposition, tierce opposition et appel contre le jugement de faillite, délais de quinze jours et effets.
 
 ## Les effets et les actions
 
@@ -39,3 +40,4 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 - [Les procédures alternatives à la faillite](procedures-alternatives.md) — réorganisation judiciaire, accords amiables et dissolution judiciaire.
 - [Règlement collectif de dettes ou faillite](reglement-collectif-de-dettes-ou-faillite.md) : qui y a droit, le cas de l'indépendant, les dettes après la faillite.
 - [Liquidation déficitaire ou faillite](liquidation-deficitaire.md) : fermer une société endettée sans faillite, contrôles du tribunal et risques du dirigeant.
+- [Cessation d'activité ou faillite](cessation-d-activite.md) : l'indépendant qui arrête avec des dettes, démarches BCE, TVA et caisse sociale, faillite possible après l'arrêt.
