@@ -140,6 +140,15 @@ Restent exclus l'État fédéral, les régions, les communautés, les provinces,
 
 </details>
 
+<details class="ifa-faq" id="nouvelle-loi-faillites" data-profils="independant dirigeant creancier" markdown>
+<summary>Quelle est la nouvelle loi sur les faillites en Belgique ?</summary>
+
+Le Livre XX du Code de droit économique, inséré par la loi du 11 août 2017 et en vigueur depuis le 1er mai 2018 : il a remplacé la loi du 8 août 1997 sur les faillites. Il a été réformé par la loi du 7 juin 2023 pour les faillites ouvertes depuis le 1er septembre 2023 (effacement automatique des dettes à la clôture, pre-pack, dissolution judiciaire à la place de la faillite). Le régime applicable dépend donc de la date du jugement de faillite.
+
+[Pour aller plus loin : la loi sur les faillites et ses réformes](../comprendre/loi-sur-les-faillites.md){ .ifa-more }
+
+</details>
+
 <details class="ifa-faq" id="obligation-aveu-faillite" data-profils="independant dirigeant" markdown>
 <summary>Le dirigeant est-il obligé de demander lui-même la faillite ?</summary>
 
