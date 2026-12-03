@@ -1,6 +1,11 @@
 # Log — infofaillite
 
-Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD] <type> | <titre>` pour rester parsable (`grep "^## \[" log.md | tail -5`).
+Journal chronologique, append-only. Chaque entrée commence par `## [2026-12-03] seo | Nouvelle page : la loi sur les faillites et ses réformes
+
+- `comprendre/loi-sur-les-faillites` (nouvelle) : requête « nouvelle loi sur les faillites belgique » (Ubersuggest BE 320/mois, difficulté 6, stable sur 12 mois ; Search Console 170 impressions en 3 mois, position 12, servie par l'effacement et l'accueil sans page dédiée). Première page de Google : Trends (2018, périmé), SPF Finances, barreau de Liège-Huy, droitbelge, Lexgo (2023), TCM ; aucun tableau, aucun ne cite le nouveau Code pénal ni la loi du 5 juin 2025. Sources lues : loi du 11 août 2017 (numac 2017012998, art. 76), loi du 7 juin 2023 (numac 2023031298, art. 272-273, titre V/III XX.97/1-6, art. 2:74/1 CSA), loi du 4 mai 2023 (numac 2023042164, art. 17). Note de Florian du 24/12 sur la directive 2026/799 : non liée avant sa date.
+- Liens entrants : `comprendre/definition-faillite`, `faillis/effacement`, grille de `comprendre/README`, FAQ (question `nouvelle-loi-faillites`), `llms.txt`, menu.
+
+## [YYYY-MM-DD] <type> | <titre>` pour rester parsable (`grep "^## \[" log.md | tail -5`).
 
 **Types courants** : `ingest` (nouvelle source ajoutée), `edit` (révision éditoriale), `refonte` (réécriture profonde), `seo` (passe SEO/GEO), `lint` (corrections de forme), `build` (build/déploiement), `config` (changement de config), `note` (observation hors modification).
 

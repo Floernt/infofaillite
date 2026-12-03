@@ -2,13 +2,15 @@
 title: 'Nouvelle loi sur les faillites en Belgique : les réformes'
 description: 'Nouvelle loi sur les faillites en Belgique : Livre XX depuis 2018, réforme
   de 2023, Code pénal de 2026. Quelles règles pour votre faillite ?'
-keywords: nouvelle loi sur les faillites belgique, loi sur les faillites belgique, loi
-  sur les faillites, réforme faillite 2023, loi du 7 juin 2023, livre XX code de droit
-  économique, loi du 8 août 1997 sur les faillites, nouvelle loi faillite 2026
+keywords: nouvelle loi sur les faillites belgique, loi sur les faillites belgique,
+  loi sur les faillites, réforme faillite 2023, loi du 7 juin 2023, livre XX code
+  de droit économique, loi du 8 août 1997 sur les faillites, nouvelle loi faillite
+  2026
 published: '2026-12-03'
 public:
 - independant
 - dirigeant
+updated: '2026-12-03'
 ---
 # Nouvelle loi sur les faillites en Belgique : qu'est-ce qui a changé ?
 
