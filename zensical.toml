@@ -97,9 +97,11 @@ nav = [
     { "Liquidation et responsabilités" = "comprendre/liquidation-actifs.md" },
     { "Ventes de faillite" = "comprendre/vente-de-faillite.md" },
     { "La clôture" = "comprendre/cloture.md" },
+    { "Faillite rapportée" = "comprendre/faillite-rapportee.md" },
     { "Les alternatives à la faillite" = "comprendre/procedures-alternatives.md" },
     { "Règlement collectif ou faillite" = "comprendre/reglement-collectif-de-dettes-ou-faillite.md" },
     { "Liquidation déficitaire" = "comprendre/liquidation-deficitaire.md" },
+    { "Cessation d'activité ou faillite" = "comprendre/cessation-d-activite.md" },
   ] },
   { "Guides" = [
     "guides/README.md",

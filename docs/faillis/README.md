@@ -66,6 +66,8 @@ Votre perspective de nouveau départ est **l'effacement des dettes**. Pour les f
 
 Si vous étiez indépendant à titre principal, vous pouvez aussi demander le **droit passerelle**, une prestation mensuelle versée par votre caisse d'assurances sociales : voir [reprendre une activité](reprendre-activite.md).
 
+Vous avez déjà arrêté votre activité ? La radiation à la BCE n'empêche pas une faillite si vos paiements avaient cessé avant l'arrêt : voir [cessation d'activité ou faillite](../comprendre/cessation-d-activite.md).
+
 ## Vous dirigez une société en faillite { #dirigeant }
 
 C'est la société qui est déclarée en faillite, pas vous. Elle est dessaisie et sera dissoute à la clôture ; vos biens personnels n'entrent pas dans la masse. En revanche, **l'effacement ne vous concerne pas** : il est réservé au failli personne physique, et la société elle-même n'en bénéficie pas.

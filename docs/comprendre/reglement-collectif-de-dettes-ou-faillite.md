@@ -107,7 +107,7 @@ L'indépendant en activité n'a pas accès au règlement collectif. La négociat
 
 **Je suis indépendant en activité et je ne peux plus payer mes dettes. Puis-je demander un règlement collectif de dettes ?** Non. Tant que vous exercez une activité indépendante, vous êtes une entreprise : votre procédure est la réorganisation judiciaire ou la faillite.
 
-**J'ai arrêté mon activité indépendante il y a quatre mois. Que faire ?** Le règlement collectif ne vous sera ouvert que six mois après la cessation. Si vous étiez en cessation de paiements au moment de l'arrêt, la question de l'aveu de faillite se pose : faites examiner votre situation sans attendre.
+**J'ai arrêté mon activité indépendante il y a quatre mois. Que faire ?** Le règlement collectif ne vous sera ouvert que six mois après la cessation. Si vous étiez en cessation de paiements au moment de l'arrêt, la question de l'aveu de faillite se pose : faites examiner votre situation sans attendre. Voir [cessation d'activité ou faillite](cessation-d-activite.md).
 
 **Ma faillite est clôturée mais l'effacement m'a été refusé. Le règlement collectif peut-il effacer ces dettes ?** Non. Le juge ne peut pas accorder de remise pour les dettes d'un failli qui subsistent après la clôture de la faillite (article 1675/13, § 3, du Code judiciaire).
 

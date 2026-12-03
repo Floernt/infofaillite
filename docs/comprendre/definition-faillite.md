@@ -20,6 +20,8 @@ Pour être déclaré en faillite, trois conditions cumulatives doivent être ré
 
 La faillite s'applique aux commerçants personnes physiques (indépendants) aux sociétés (SRL, SA, SNC, SCS, sociétés coopératives) et, depuis la réforme de 2018, aux professions libérales telles que les avocats, médecins, architectes et comptables. 
 
+L'indépendant qui a cessé son activité peut encore être déclaré en faillite si ses paiements ont cessé pendant qu'il exerçait (article XX.99) : voir [cessation d'activité ou faillite](cessation-d-activite.md).
+
 En revanche, ne peuvent pas être déclarés en faillite : les salariés (qui ne sont pas entreprise), l'adminstrateurs de société (sauf si certaines conditions sont remplies) et les personnes publiques comme l'État, les communes ou les CPAS.
 
 ### La cessation de paiements

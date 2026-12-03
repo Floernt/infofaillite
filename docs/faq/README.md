@@ -140,6 +140,17 @@ Restent exclus l'État fédéral, les régions, les communautés, les provinces,
 
 </details>
 
+<details class="ifa-faq" id="faillite-apres-cessation-activite" data-profils="independant creancier" markdown>
+<summary>Peut-on être déclaré en faillite après avoir cessé son activité d'indépendant ?</summary>
+
+Oui. Celui qui n'exerce plus d'activité économique en tant que personne physique peut être déclaré en faillite si la cessation de ses paiements remonte à une époque où il exerçait encore cette activité (article XX.99, alinéa 2, du CDE). Le texte ne fixe pas de délai pour l'ancien indépendant : la limite de six mois ne vise que la société liquidée et la personne décédée.
+
+La radiation à la BCE n'efface donc ni les dettes ni le risque de faillite. À l'inverse, seule la faillite permet l'effacement du solde des dettes à la clôture.
+
+[Pour aller plus loin : cessation d'activité ou faillite](../comprendre/cessation-d-activite.md){ .ifa-more }
+
+</details>
+
 <details class="ifa-faq" id="nouvelle-loi-faillites" data-profils="independant dirigeant creancier" markdown>
 <summary>Quelle est la nouvelle loi sur les faillites en Belgique ?</summary>
 
@@ -212,7 +223,7 @@ Oui, mais vite : chaque recours doit être formé dans les quinze jours (article
 
 Ces deux arrêts, rendus sur question préjudicielle, n'ont pas modifié le texte de la loi : si la publication précède la signification, il est prudent pour le failli d'agir dans les quinze jours de la publication. Pour les créanciers et les autres tiers, le délai court toujours de la publication.
 
-Le recours ne suspend pas la procédure.
+Le recours ne suspend pas la procédure. S'il aboutit, la faillite est **rapportée** : le jugement qui la met à néant est publié au Moniteur belge dans les cinq jours (article XX.242), voir [la faillite rapportée](../comprendre/faillite-rapportee.md).
 
 [Pour aller plus loin : les délais de recours](../delais.md){ .ifa-more }
 
