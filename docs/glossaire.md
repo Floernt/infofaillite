@@ -4,7 +4,7 @@ description: Glossaire de la faillite en Belgique - Définitions simples de tous
 keywords: glossaire faillite, termes juridiques faillite belgique, définitions faillite,
   vocabulaire insolvabilité belgique
 published: '2026-03-05'
-updated: '2026-12-02'
+updated: '2026-12-04'
 ---
 # Glossaire de la faillite
 

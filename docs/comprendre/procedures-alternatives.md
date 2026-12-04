@@ -5,7 +5,7 @@ keywords: éviter faillite belgique, réorganisation judiciaire vs faillite, PRJ
   PRJ publique, mesures amiables insolvabilité, réforme PRJ 2023, liquidation volontaire
   belgique, alternatives faillite, prévention insolvabilité belgique
 published: '2026-03-06'
-updated: '2026-12-01'
+updated: '2026-12-04'
 ---
 # Les procédures alternatives à la faillite
 

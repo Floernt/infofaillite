@@ -4,7 +4,7 @@ description: Guide complet pour les créanciers d'une faillite en Belgique - Dé
 keywords: créancier faillite belgique, déclarer créance faillite, délai 30 jours créance,
   dividende faillite, rang créanciers belgique
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-04'
 ---
 # Je suis créancier d'une entreprise en faillite
 
