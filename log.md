@@ -6,6 +6,12 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-12-04] edit | Quatre points vérifiés au texte : dissolution judiciaire, liquidateur, actionnaires, saisie
+
+- `comprendre/procedures-alternatives` et `guides/aveu-de-faillite` : « la dissolution n'est pas un choix ouvert au débiteur » corrigé. XX.100, al. 2 (Justel lu le 04/12) : le débiteur peut la demander dans l'acte d'aveu ou à l'audience subséquente, le créancier dans sa citation ; le tribunal la prononce s'il n'y a pas d'actifs significatifs et si l'intérêt général l'exige.
+- `comprendre/liquidation-judiciaire` : rémunération du liquidateur désigné = frais de liquidation à charge de la société (CSA 2:76, 2:89 : appel des apports promis « nécessaires au paiement des dettes de la société et des frais de liquidation » ; 2:85 : le tribunal détermine le mode de liquidation ; aucun barème dans le CSA). Exemple chiffré précisé : propriété indivise à la clôture (2:104, § 1er), responsabilité limitée à l'apport remboursé et à la part du solde reçue (2:104, § 3, applicable en cas de 2:81).
+- `comprendre/saisie-sur-salaire` : inchangé, confirmé. C. jud. 1539 (saisie-arrêt-exécution par exploit, sur titre exécutoire, dénonciation dans les huit jours) sans commandement ; 1499 ne vise que la saisie-exécution mobilière ; 1495 : signification préalable de la décision.
+
 ## [2026-12-04] seo | Quatre nouvelles pages : liquidation judiciaire, créance, reconnaissance de dette, saisie sur salaire
 
 Sujets choisis sur données le 04/12 (`RECOUPEMENT-MOTS-CLES-2026-12-04.md` côté FH : Ubersuggest BE locId 2056, Google Trends BE ancré sur « faillite », première page google.be lue dans Chrome). Rédaction en droit belge vérifié sur Justel le 04/12, passe anti-IA (script content_humanize + relecture), zéro tiret cadratin.
