@@ -48,7 +48,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 **Contredit** — Recours formé par un créancier pour contester l'admission d'une créance d'un autre créancier. Le contredit doit être formé dans le mois suivant la publication du procès-verbal et signifié par huissier au créancier contesté, au curateur et au greffe.
 
-**Créance** — Somme d'argent qu'un créancier a le droit de réclamer au failli : facture impayée, prêt non remboursé, loyer arriéré, salaire dû, indemnité contractuelle.
+**Créance** — Somme d'argent qu'un créancier a le droit de réclamer au failli : facture impayée, prêt non remboursé, loyer arriéré, salaire dû, indemnité contractuelle. Définition, preuve, prescription et recouvrement : voir [qu'est-ce qu'une créance en droit belge ?](creanciers/creance.md).
 
 **Créancier** — Personne physique ou morale à qui le failli doit de l'argent au moment du jugement déclaratif.
 
@@ -156,7 +156,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 ## Q
 
-**Quotité insaisissable** — Part de la rémunération ou des revenus de remplacement qu'un créancier ne peut jamais saisir, quel que soit le montant de sa créance. L'article 1409 du Code judiciaire organise un découpage par tranches : une première part est totalement protégée, les tranches suivantes ne sont saisissables que partiellement. Cette part protégée est majorée pour chaque enfant à charge, et les revenus de remplacement bénéficient d'une protection renforcée. Les montants sont indexés chaque année. Les créances alimentaires échappent à ces limites.
+**Quotité insaisissable** — Part de la rémunération ou des revenus de remplacement qu'un créancier ne peut jamais saisir, quel que soit le montant de sa créance. L'article 1409 du Code judiciaire organise un découpage par tranches : une première part est totalement protégée, les tranches suivantes ne sont saisissables que partiellement. Cette part protégée est majorée pour chaque enfant à charge, et les revenus de remplacement bénéficient d'une protection renforcée. Les montants sont indexés chaque année. Les créances alimentaires échappent à ces limites. Montants de l'année et exemple : voir [la saisie sur salaire](comprendre/saisie-sur-salaire.md).
 
 ---
 

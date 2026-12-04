@@ -85,7 +85,7 @@ C'est pourquoi l'effacement se défend pendant la faillite, et non après. Voir 
 
 **Le plan.** Le médiateur cherche d'abord un plan amiable avec les créanciers. À défaut, le juge peut imposer un **plan de règlement judiciaire**, d'une durée de **trois à cinq ans**, avec, au besoin, une remise partielle des dettes, même en capital, après réalisation des biens saisissables (article 1675/13).
 
-Même lorsque le juge s'écarte des quotités insaisissables, vos revenus ne peuvent descendre sous le montant du revenu d'intégration sociale (article 1675/13, § 5). Si aucun plan n'est possible faute de ressources, le juge peut accorder une **remise totale** des dettes (article 1675/13bis).
+Même lorsque le juge s'écarte des quotités insaisissables, vos revenus ne peuvent descendre sous le montant du revenu d'intégration sociale (article 1675/13, § 5). Le détail des quotités insaisissables figure sur la page [saisie sur salaire](saisie-sur-salaire.md). Si aucun plan n'est possible faute de ressources, le juge peut accorder une **remise totale** des dettes (article 1675/13bis).
 
 **Le suivi.** Le médiateur contrôle l'exécution du plan, et vous devez lui signaler sans délai tout changement de votre situation (article 1675/14). En cas de manquement, le plan peut être révoqué ; une nouvelle requête est alors impossible pendant cinq ans (article 1675/2, alinéa 3).
 

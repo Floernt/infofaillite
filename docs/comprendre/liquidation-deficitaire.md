@@ -2,8 +2,7 @@
 title: 'Liquidation déficitaire : fermer une société endettée'
 description: 'Liquidation déficitaire en Belgique : liquidateur confirmé par le tribunal,
   plan de répartition, faillite possible six mois après, risques du dirigeant.'
-keywords: liquidation déficitaire, liquidation déficitaire belgique, liquidation judiciaire
-  belgique, liquidation volontaire, dissolution société, fermer sa société, dissolution
+keywords: liquidation déficitaire, liquidation déficitaire belgique, liquidation volontaire, dissolution société, fermer sa société, dissolution
   et liquidation en un seul acte, liquidation ou faillite
 published: '2026-12-01'
 public:
@@ -37,7 +36,7 @@ La décision de dissoudre une SRL, une SC ou une SA est une modification des sta
 | **Dissolution judiciaire au lieu de la faillite** | Conditions de la faillite réunies, société sans activité réelle (« coquille vide ») | Le tribunal, saisi d'un aveu ou d'une citation (article 2:74/1) | Total | Selon l'actif, souvent rien |
 | **Faillite** | Cessation de paiements persistante et crédit ébranlé | Le tribunal, sur aveu ou citation | Total, avec curateur et juge-commissaire | Dividende éventuel après vérification des créances |
 
-La [page des alternatives à la faillite](procedures-alternatives.md) présente ces voies parmi les autres issues, dont la réorganisation judiciaire.
+La [page des alternatives à la faillite](procedures-alternatives.md) présente ces voies parmi les autres issues, dont la réorganisation judiciaire. La dissolution judiciaire, et ce que recouvre en Belgique le terme français de liquidation judiciaire, ont leur page : [liquidation judiciaire en Belgique](liquidation-judiciaire.md).
 
 ---
 

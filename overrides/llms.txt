@@ -41,6 +41,8 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Paiement des dividendes : https://infofaillite.be/creanciers/paiement-dividendes/
   - Savoir si une entreprise est en faillite (BCE, Moniteur belge, Regsol) : https://infofaillite.be/creanciers/savoir-si-une-entreprise-est-en-faillite/
   - Fonds de fermeture des entreprises (FFE), ce qu'il paie aux travailleurs : https://infofaillite.be/creanciers/fonds-de-fermeture-des-entreprises/
+  - Qu'est-ce qu'une créance (définition en droit belge, créance certaine, liquide et exigible, prescription) : https://infofaillite.be/creanciers/creance/
+  - Reconnaissance de dette (validité en Belgique, prescription, faillite du débiteur) : https://infofaillite.be/creanciers/reconnaissance-de-dette/
 - Comprendre la procédure : https://infofaillite.be/comprendre/
   - Définition de la faillite : https://infofaillite.be/comprendre/definition-faillite/
   - La loi sur les faillites et ses réformes (2018, 2023, 2026) : https://infofaillite.be/comprendre/loi-sur-les-faillites/
@@ -50,10 +52,12 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Les alternatives à la faillite : https://infofaillite.be/comprendre/procedures-alternatives/
   - Règlement collectif de dettes ou faillite (cas de l'indépendant) : https://infofaillite.be/comprendre/reglement-collectif-de-dettes-ou-faillite/
   - Liquidation déficitaire ou faillite (fermer une société endettée) : https://infofaillite.be/comprendre/liquidation-deficitaire/
+  - Liquidation judiciaire en Belgique (terme français, dissolution judiciaire, liquidateur, passage à la faillite) : https://infofaillite.be/comprendre/liquidation-judiciaire/
+  - Saisie sur salaire (montants insaisissables, calcul, procédure, effet de la faillite) : https://infofaillite.be/comprendre/saisie-sur-salaire/
   - Cessation d'activité ou faillite (indépendant qui arrête avec des dettes) : https://infofaillite.be/comprendre/cessation-d-activite/
   - Faillite rapportée (opposition, tierce opposition, appel contre le jugement de faillite) : https://infofaillite.be/comprendre/faillite-rapportee/
   - Guide pas à pas : faire aveu de faillite en six étapes : https://infofaillite.be/guides/aveu-de-faillite/
-- Questions fréquentes (64 questions, par profil et par thème) : https://infofaillite.be/faq/
+- Questions fréquentes (71 questions, par profil et par thème) : https://infofaillite.be/faq/
 - Pages utiles :
   - Délais importants : https://infofaillite.be/delais/
   - Glossaire : https://infofaillite.be/glossaire/

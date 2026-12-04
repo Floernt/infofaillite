@@ -8,7 +8,7 @@ updated: '2026-11-30'
 ---
 # Déclarer votre créance dans les trente jours
 
-La déclaration de créance est la formalité la plus importante pour tout créancier d'une entreprise en faillite. Sans elle, vous ne pouvez pas participer à la répartition des fonds — même si votre dette est parfaitement établie et que vous disposez de toutes les preuves. Cette page vous guide pas à pas dans la procédure.
+La déclaration de créance est la formalité la plus importante pour tout créancier d'une entreprise en faillite. Sans elle, vous ne pouvez pas participer à la répartition des fonds — même si votre dette est parfaitement établie et que vous disposez de toutes les preuves. Cette page vous guide pas à pas dans la procédure. Si vous vous demandez d'abord ce qui fait une créance valable (certaine, liquide, exigible, prouvée, non prescrite), lisez [qu'est-ce qu'une créance en droit belge ?](creance.md).
 
 Pour tout ce qui concerne les garanties spécifiques — hypothèques, gages, cautions —, consultez [les sûretés et cautions dans la faillite](suretes-cautions.md).
 
@@ -51,7 +51,7 @@ Votre déclaration doit être complète dès l'envoi initial. Vous ne pourrez pa
 
 **Vos garanties :** toute hypothèque, gage, privilège général ou spécial doit être mentionné explicitement, avec les détails nécessaires (bien grevé, rang, montant garanti, date d'inscription). Oublier une garantie peut vous faire perdre votre rang préférentiel. Mentionnez aussi toute caution, avec ses nom, prénom et adresse : son omission peut la décharger (voir plus bas).
 
-**Les pièces justificatives :** copies des factures impayées, contrats (vente, bail, prêt), bons de livraison signés, mises en demeure, et tout document prouvant l'existence et le montant de la dette.
+**Les pièces justificatives :** copies des factures impayées, contrats (vente, bail, prêt), bons de livraison signés, mises en demeure, et tout document prouvant l'existence et le montant de la dette. Si le débiteur a signé une reconnaissance de dette, joignez-la : voir [ce que vaut une reconnaissance de dette dans la faillite](reconnaissance-de-dette.md#faillite).
 
 !!! warning "Ne sous-estimez jamais le montant de votre créance"
     Vous ne pourrez réclamer que le montant que vous avez déclaré. Incluez le capital, les intérêts contractuels ou légaux déjà échus, et les frais de recouvrement. Si le montant exact est incertain au moment de la déclaration, indiquez une estimation et ajoutez la mention "sous réserve de vérification définitive".

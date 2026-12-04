@@ -137,7 +137,7 @@ Votre rang de paiement dépend de votre créance : voir [les créanciers par cat
 |---|---|
 | **Faillite** | Un curateur réalise les biens et paie les créanciers selon leur rang. Déclarez votre créance. |
 | **Liquidation volontaire** | La société a décidé de fermer ; un liquidateur règle les dettes. Adressez-vous à lui. |
-| **Dissolution judiciaire** | Le tribunal dissout la société et désigne un liquidateur. |
+| **Dissolution judiciaire** | Le tribunal dissout la société et désigne un liquidateur, ou clôture aussitôt. Voir [la dissolution judiciaire](../comprendre/liquidation-judiciaire.md). |
 | **Réorganisation judiciaire (PRJ)** | L'entreprise continue, protégée de ses créanciers pendant un sursis, pour négocier un accord ou un plan. Voir [infoprj.be](https://infoprj.be). |
 
 Une entreprise en réorganisation judiciaire n'est pas en faillite, même si elle ne paie plus ses dettes pendant le sursis. Ses créanciers ont d'autres démarches à accomplir, dans d'autres délais.

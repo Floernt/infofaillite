@@ -376,6 +376,24 @@ Le curateur vend le mobilier le plus souvent aux enchères en ligne, par des pla
 
 ## Les créanciers { #creanciers }
 
+<details class="ifa-faq" id="quest-ce-quune-creance" data-profils="creancier" markdown>
+<summary>Qu'est-ce qu'une créance ?</summary>
+
+Le droit d'exiger d'une autre personne une prestation, en général le paiement d'une somme d'argent, au besoin en justice (article 5.1 du Code civil). Pour être recouvrée, elle doit être certaine, liquide et exigible, prouvée et non prescrite. Dans une faillite, elle se déclare dans le délai fixé par le jugement, trente jours au plus.
+
+[Pour aller plus loin : qu'est-ce qu'une créance en droit belge ?](../creanciers/creance.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="reconnaissance-de-dette-faillite" data-profils="creancier" markdown>
+<summary>Une reconnaissance de dette protège-t-elle en cas de faillite ?</summary>
+
+Elle prouve la créance, mais ne donne ni priorité ni droit de saisir. Dès le jugement, les poursuites individuelles s'arrêtent (article XX.118 du CDE) : il faut déclarer la créance dans Regsol en joignant la reconnaissance. Sans sûreté, le créancier est chirographaire et payé en dernier, au prorata.
+
+[Pour aller plus loin : la reconnaissance de dette](../creanciers/reconnaissance-de-dette.md#faillite){ .ifa-more }
+
+</details>
+
 <details class="ifa-faq" id="savoir-si-debiteur-en-faillite" data-profils="creancier travailleur" markdown>
 <summary>Comment savoir qu'un client ou un fournisseur est en faillite ?</summary>
 
@@ -1111,6 +1129,24 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Le curateur vend le mobilier le plus souvent aux enchères en ligne, par des plateformes spécialisées, et les immeubles devant notaire, sur ordre du juge-commissaire. L'acheteur paie en plus de l'enchère des frais d'acheteur et la TVA, achète en principe dans l'état, sans garantie, et doit enlever le lot lui-même dans un délai court. Une activité entière peut aussi être reprise en bloc, sur offre faite au curateur."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#quest-ce-quune-creance",
+      "name": "Qu'est-ce qu'une créance ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le droit d'exiger d'une autre personne une prestation, en général le paiement d'une somme d'argent, au besoin en justice (article 5.1 du Code civil). Pour être recouvrée, elle doit être certaine, liquide et exigible, prouvée et non prescrite. Dans une faillite, elle se déclare dans le délai fixé par le jugement, trente jours au plus."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#reconnaissance-de-dette-faillite",
+      "name": "Une reconnaissance de dette protège-t-elle en cas de faillite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elle prouve la créance, mais ne donne ni priorité ni droit de saisir. Dès le jugement, les poursuites individuelles s'arrêtent (article XX.118 du CDE) : il faut déclarer la créance dans Regsol en joignant la reconnaissance. Sans sûreté, le créancier est chirographaire et payé en dernier, au prorata."
       }
     },
     {

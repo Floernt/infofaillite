@@ -72,6 +72,7 @@ nav = [
   ] },
   { "Je suis créancier" = [
     "creanciers/README.md",
+    { "Qu'est-ce qu'une créance ?" = "creanciers/creance.md" },
     { "Déclarer sa créance" = "creanciers/declarer-creance.md" },
     { "Sûretés et cautions" = "creanciers/suretes-cautions.md" },
     { "Vérification des créances" = "creanciers/verification-contestation.md" },
@@ -79,6 +80,7 @@ nav = [
     { "Paiement des dividendes" = "creanciers/paiement-dividendes.md" },
     { "Vos droits" = "creanciers/droits-specifiques.md" },
     { "Créanciers par catégorie" = "creanciers/creanciers-categories.md" },
+    { "Reconnaissance de dette" = "creanciers/reconnaissance-de-dette.md" },
     { "Vérifier une faillite" = "creanciers/savoir-si-une-entreprise-est-en-faillite.md" },
     { "Fonds de fermeture" = "creanciers/fonds-de-fermeture-des-entreprises.md" },
   ] },
@@ -93,6 +95,7 @@ nav = [
     { "Vérification et liquidation" = "comprendre/deroulement-phase-4-5.md" },
     { "Le dessaisissement" = "comprendre/dessaisissement.md" },
     { "Les dettes avant la faillite" = "comprendre/dettes-avant-faillite.md" },
+    { "Saisie sur salaire" = "comprendre/saisie-sur-salaire.md" },
     { "Période suspecte et nullités" = "comprendre/periode-suspecte.md" },
     { "Liquidation et responsabilités" = "comprendre/liquidation-actifs.md" },
     { "Ventes de faillite" = "comprendre/vente-de-faillite.md" },
@@ -101,6 +104,7 @@ nav = [
     { "Les alternatives à la faillite" = "comprendre/procedures-alternatives.md" },
     { "Règlement collectif ou faillite" = "comprendre/reglement-collectif-de-dettes-ou-faillite.md" },
     { "Liquidation déficitaire" = "comprendre/liquidation-deficitaire.md" },
+    { "Liquidation judiciaire" = "comprendre/liquidation-judiciaire.md" },
     { "Cessation d'activité ou faillite" = "comprendre/cessation-d-activite.md" },
   ] },
   { "Guides" = [
