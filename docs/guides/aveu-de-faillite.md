@@ -8,7 +8,7 @@ keywords: aveu de faillite étapes, comment faire aveu de faillite, délai d'un 
 public:
 - independant
 - dirigeant
-updated: '2026-12-01'
+updated: '2026-12-04'
 ---
 # Faire aveu de faillite en six étapes
 
