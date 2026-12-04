@@ -4,7 +4,7 @@ description: Guide complet pour les créanciers d'une faillite en Belgique - Dé
 keywords: créancier faillite belgique, déclarer créance faillite, délai 30 jours créance,
   dividende faillite, rang créanciers belgique
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-04'
 ---
 # Je suis créancier d'une entreprise en faillite
 
@@ -14,12 +14,14 @@ Votre client, locataire ou partenaire commercial a été déclaré en faillite ?
     Le jugement de faillite fixe la date limite de déclaration : trente jours au plus à compter du jugement (article XX.104). Passé ce délai, vous ne participez plus qu'aux répartitions faites sur l'actif non encore distribué. Le droit d'agir en admission se prescrit par un an à compter du jugement, sauf exceptions limitées (article XX.165). Commencez par [déclarer votre créance dans les trente jours](declarer-creance.md).
 
 <div class="ifa-subtiles" markdown>
+[**Qu'est-ce qu'une créance** Définition, preuve, prescription et recouvrement d'une créance impayée.](creance.md){ .ifa-subtile }
 [**Déclarer sa créance** Le délai de trente jours, REGSOL et le contenu de la déclaration.](declarer-creance.md){ .ifa-subtile }
 [**Sûretés et cautions** Hypothèque, gage, privilèges, cautions et leur décharge.](suretes-cautions.md){ .ifa-subtile }
 [**Vérification des créances** Les procès-verbaux et l'admission de votre créance.](verification-contestation.md){ .ifa-subtile }
 [**Contester une créance** Contester une créance admise d'un autre créancier.](contester-creance.md){ .ifa-subtile }
 [**Paiement des dividendes** Quand et combien vous serez payé, selon votre rang.](paiement-dividendes.md){ .ifa-subtile }
 [**Créanciers par catégorie** Travailleurs, fisc, ONSS, bailleur, fournisseurs.](creanciers-categories.md){ .ifa-subtile }
+[**Reconnaissance de dette** Validité en Belgique, prescription, impayé et faillite du débiteur.](reconnaissance-de-dette.md){ .ifa-subtile }
 [**Vérifier une faillite** BCE, Moniteur belge et Regsol : savoir si votre débiteur est en faillite.](savoir-si-une-entreprise-est-en-faillite.md){ .ifa-subtile }
 [**Fonds de fermeture** Ce que le FFE paie aux travailleurs, plafonds et démarches.](fonds-de-fermeture-des-entreprises.md){ .ifa-subtile }
 </div>

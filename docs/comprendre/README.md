@@ -4,7 +4,7 @@ description: Comprendre la procédure de faillite en Belgique - Définition, act
 keywords: procédure de faillite belgique, déroulement faillite, curateur, juge-commissaire,
   période suspecte, clôture faillite, Livre XX Code de droit économique
 published: '2026-10-28'
-updated: '2026-12-03'
+updated: '2026-12-04'
 ---
 # Comprendre la procédure de faillite
 
@@ -31,6 +31,7 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 
 - [Le dessaisissement](dessaisissement.md) — ce que le failli ne peut plus faire, la masse faillie, les biens insaisissables.
 - [Les dettes avant la faillite](dettes-avant-faillite.md) — intérêts, frais de recouvrement et saisies avant le jugement.
+- [La saisie sur salaire](saisie-sur-salaire.md) : montants insaisissables, calcul, procédure, et ce que devient la saisie en cas de faillite.
 - [La période suspecte et les nullités](periode-suspecte.md) — les actes antérieurs au jugement que le curateur peut remettre en cause.
 - [La liquidation des actifs](liquidation-actifs.md) — réalisation du patrimoine et actions en responsabilité des dirigeants.
 - [Les ventes de faillite](vente-de-faillite.md) — où trouver les enchères, frais et TVA, biens vendus dans l'état, immeubles et reprise d'activité.
@@ -40,4 +41,5 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 - [Les procédures alternatives à la faillite](procedures-alternatives.md) — réorganisation judiciaire, accords amiables et dissolution judiciaire.
 - [Règlement collectif de dettes ou faillite](reglement-collectif-de-dettes-ou-faillite.md) : qui y a droit, le cas de l'indépendant, les dettes après la faillite.
 - [Liquidation déficitaire ou faillite](liquidation-deficitaire.md) : fermer une société endettée sans faillite, contrôles du tribunal et risques du dirigeant.
+- [Liquidation judiciaire en Belgique](liquidation-judiciaire.md) : ce que recouvre ce terme français, la dissolution judiciaire et son liquidateur, le passage à la faillite.
 - [Cessation d'activité ou faillite](cessation-d-activite.md) : l'indépendant qui arrête avec des dettes, démarches BCE, TVA et caisse sociale, faillite possible après l'arrêt.

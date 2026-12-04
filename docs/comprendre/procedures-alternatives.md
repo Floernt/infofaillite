@@ -5,7 +5,7 @@ keywords: éviter faillite belgique, réorganisation judiciaire vs faillite, PRJ
   PRJ publique, mesures amiables insolvabilité, réforme PRJ 2023, liquidation volontaire
   belgique, alternatives faillite, prévention insolvabilité belgique
 published: '2026-03-06'
-updated: '2026-12-01'
+updated: '2026-12-04'
 ---
 # Les procédures alternatives à la faillite
 
@@ -88,7 +88,7 @@ Depuis la réforme du 7 juin 2023, le tribunal saisi d'un aveu de faillite ou d'
 
 L'objectif est de distinguer deux situations que la faillite traitait jusque-là de la même manière. D'un côté, les sociétés dont la disparition met fin à une activité réelle, avec des actifs à réaliser, des travailleurs et des créanciers à désintéresser : la lourdeur de la procédure de faillite s'y justifie. De l'autre, les sociétés sans activité, sans actif et sans personnel depuis des années — les « coquilles vides » —, pour lesquelles le tribunal peut prononcer la dissolution avec clôture immédiate de la liquidation, y compris lorsqu'il est saisi d'une citation en faillite.
 
-Cette voie n'est pas un choix ouvert au débiteur : c'est une décision du tribunal, qui l'apprécie au vu de la consistance réelle du patrimoine. Elle n'ouvre pas droit à l'effacement des dettes, lequel reste attaché à la faillite de la personne physique.
+Cette voie n'est pas un choix ouvert au débiteur : c'est une décision du tribunal, qui l'apprécie au vu de la consistance réelle du patrimoine. Elle n'ouvre pas droit à l'effacement des dettes, lequel reste attaché à la faillite de la personne physique. Les autres causes de dissolution judiciaire, le rôle du liquidateur désigné par le tribunal et la correspondance avec la « liquidation judiciaire » du droit français sont détaillés dans [liquidation judiciaire en Belgique : faillite ou dissolution ?](liquidation-judiciaire.md).
 
 ---
 

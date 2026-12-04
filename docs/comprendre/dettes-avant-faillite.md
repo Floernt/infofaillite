@@ -6,7 +6,7 @@ keywords: dettes qui augmentent belgique, intérêts de retard dette, frais de r
   belgique, saisie sur salaire belgique, quotité insaisissable, saisie-arrêt salaire,
   indépendant complémentaire dettes, huissier saisie belgique
 published: '2026-08-31'
-updated: '2026-11-30'
+updated: '2026-12-04'
 ---
 # Les dettes avant la faillite : intérêts, frais et saisies
 
@@ -59,7 +59,7 @@ En cas de **réorganisation judiciaire publique**, le moratoire général protè
 
 ### Il faut d'abord un titre exécutoire
 
-Un créancier ne peut pas saisir sur simple facture impayée. Il lui faut un **titre exécutoire** : le plus souvent un jugement, mais aussi un acte notarié, ou encore une contrainte pour les créanciers publics qui bénéficient de ce mécanisme. Sans titre, aucune mesure d'exécution n'est possible.
+Un créancier ne peut pas saisir sur simple facture impayée. Il lui faut un **titre exécutoire** : le plus souvent un jugement, mais aussi un acte notarié, ou encore une contrainte pour les créanciers publics qui bénéficient de ce mécanisme. Sans titre, aucune mesure d'exécution n'est possible. Une [reconnaissance de dette](../creanciers/reconnaissance-de-dette.md) prouve la dette, mais elle ne suffit pas pour saisir, sauf si elle a été passée devant notaire.
 
 Deux catégories de saisies doivent être distinguées. La **saisie conservatoire** ne fait que geler le bien : elle empêche le débiteur d'en disposer, mais ne débouche sur aucune vente. Elle peut être autorisée par un juge avant même l'obtention d'un jugement au fond, lorsque la créance paraît certaine et qu'il y a urgence. La **saisie-exécution**, elle, suppose un titre exécutoire et conduit à la vente du bien au profit du créancier.
 
@@ -79,7 +79,7 @@ C'est la voie la plus efficace pour le créancier, parce qu'elle ne dépend pas 
 
 La rémunération n'est cependant pas saisissable intégralement. L'article 1409 du Code judiciaire organise un découpage **par tranches** : une première part du revenu est totalement protégée, les tranches suivantes ne sont saisissables que pour une fraction croissante, et le solde le plus élevé l'est en totalité. La part protégée est en outre **majorée pour chaque enfant à charge**, sur déclaration du débiteur. Les revenus de remplacement — allocations de chômage, indemnités d'incapacité, pensions — bénéficient d'une protection renforcée par rapport aux revenus du travail.
 
-Ces montants sont **indexés chaque année**. Plutôt que de citer des chiffres qui seraient périmés dès l'année suivante, il faut consulter les barèmes en vigueur publiés par le SPF Justice.
+Ces montants sont **indexés chaque année** : les montants en vigueur, un exemple chiffré et la procédure pas à pas sont sur la page [saisie sur salaire : montants et calcul](saisie-sur-salaire.md).
 
 Deux précisions importantes. D'abord, la protection ne s'évapore pas lorsque le salaire arrive sur le compte bancaire : l'article 1411bis du Code judiciaire maintient, pendant un temps déterminé et à concurrence des montants protégés, l'insaisissabilité des sommes créditées sur le compte — ce qui limite l'effet d'une saisie-arrêt bancaire pratiquée sur le compte de réception du salaire. Ensuite, ces limites ne valent pas pour tout : les créances alimentaires y échappent et peuvent en principe être recouvrées sur l'intégralité des revenus.
 
