@@ -99,7 +99,7 @@ Dans l'exemple, le menuisier dépose son aveu le 2 avril, huit jours avant l'éc
 
 ## Étape 5 : le jugement { #etape-5 }
 
-**Ce que fait le tribunal.** Saisi de l'aveu, il prononce la faillite ou entend d'abord le débiteur pour obtenir des précisions. Pour une société sans activité, sans actif et sans personnel, il peut aussi prononcer sa dissolution au lieu de la faillite. Cette décision appartient au tribunal ; le débiteur ne peut pas la choisir. Voir [la dissolution judiciaire au lieu de la faillite](../comprendre/procedures-alternatives.md#la-dissolution-judiciaire-au-lieu-de-la-faillite).
+**Ce que fait le tribunal.** Saisi de l'aveu, il prononce la faillite ou entend d'abord le débiteur pour obtenir des précisions. Il peut aussi prononcer la dissolution judiciaire de la société au lieu de la faillite, s'il n'y a pas d'actifs significatifs et si l'intérêt général l'exige. La société peut la demander dans l'acte d'aveu ou à l'audience qui suit, mais la décision appartient au tribunal (article XX.100). Voir [la dissolution judiciaire au lieu de la faillite](../comprendre/procedures-alternatives.md#la-dissolution-judiciaire-au-lieu-de-la-faillite).
 
 **Ce que contient le jugement.** Il désigne le curateur, en pratique un avocat, et le juge-commissaire, un juge du tribunal chargé de surveiller la procédure. Il fixe la date du premier procès-verbal de vérification des créances, constate le dessaisissement et ordonne les publications. Dans l'exemple, la faillite est prononcée le 7 avril.
 
