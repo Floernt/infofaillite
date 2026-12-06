@@ -1,16 +1,17 @@
 ---
-title: "Tribunal de l'entreprise : compétences et divisions"
-description: "Tribunal de l'entreprise en Belgique : compétences, 9 tribunaux et leurs divisions,
-  juges consulaires, tribunal compétent pour une faillite."
+title: 'Tribunal de l''entreprise : compétences et divisions'
+description: 'Tribunal de l''entreprise en Belgique : compétences, 9 tribunaux et
+  leurs divisions, juges consulaires, tribunal compétent pour une faillite.'
 keywords: tribunal de l'entreprise, tribunal de l'entreprise belgique, tribunal entreprise
-  faillite, compétence tribunal de l'entreprise, compétence matérielle tribunal de l'entreprise,
-  tribunal de l'entreprise compétence territoriale, juge consulaire, divisions tribunal
-  de l'entreprise, ancien tribunal de commerce
+  faillite, compétence tribunal de l'entreprise, compétence matérielle tribunal de
+  l'entreprise, tribunal de l'entreprise compétence territoriale, juge consulaire,
+  divisions tribunal de l'entreprise, ancien tribunal de commerce
 published: '2026-12-06'
 public:
 - independant
 - dirigeant
 - creancier
+updated: '2026-12-06'
 ---
 # Tribunal de l'entreprise : que juge-t-il et lequel est compétent pour une faillite ?
 

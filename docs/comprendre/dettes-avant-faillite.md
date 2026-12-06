@@ -6,7 +6,7 @@ keywords: dettes qui augmentent belgique, intérêts de retard dette, frais de r
   belgique, saisie sur salaire belgique, quotité insaisissable, saisie-arrêt salaire,
   indépendant complémentaire dettes, huissier saisie belgique
 published: '2026-08-31'
-updated: '2026-12-04'
+updated: '2026-12-06'
 ---
 # Les dettes avant la faillite : intérêts, frais et saisies
 

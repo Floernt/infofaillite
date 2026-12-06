@@ -1,7 +1,7 @@
 ---
 title: 'Reconnaissance de dette en Belgique : validité, faillite'
-description: 'Reconnaissance de dette en Belgique : somme écrite en lettres de la main
-  du débiteur, notaire, prescription, impayé et faillite du débiteur.'
+description: 'Reconnaissance de dette en Belgique : somme écrite en lettres de la
+  main du débiteur, notaire, prescription, impayé et faillite du débiteur.'
 keywords: reconnaissance de dette, reconnaissance de dette belgique, reconnaissance
   de dette valable, reconnaissance de dette notaire, reconnaissance de dette entre
   particuliers, article 8.21 code civil, reconnaissance de dette prescription, reconnaissance
@@ -9,7 +9,7 @@ keywords: reconnaissance de dette, reconnaissance de dette belgique, reconnaissa
 published: '2026-12-04'
 public:
 - creancier
-updated: '2026-12-04'
+updated: '2026-12-06'
 ---
 # Reconnaissance de dette en Belgique : est-elle valable et que vaut-elle en cas de faillite ?
 

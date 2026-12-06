@@ -1,14 +1,15 @@
 ---
 title: 'Mise en demeure en Belgique : forme, délai et effets'
-description: 'Mise en demeure en Belgique : mentions obligatoires, délai, intérêts, rappel
-  gratuit au consommateur, prescription et débiteur en faillite.'
+description: 'Mise en demeure en Belgique : mentions obligatoires, délai, intérêts,
+  rappel gratuit au consommateur, prescription et débiteur en faillite.'
 keywords: mise en demeure, mise en demeure belgique, lettre de mise en demeure, mise
-  en demeure de payer, mise en demeure code civil, mise en demeure délai, mise en demeure
-  par mail, contester une mise en demeure, mise en demeure avocat prescription, mise
-  en demeure faillite, mise en demeure curateur
+  en demeure de payer, mise en demeure code civil, mise en demeure délai, mise en
+  demeure par mail, contester une mise en demeure, mise en demeure avocat prescription,
+  mise en demeure faillite, mise en demeure curateur
 published: '2026-12-06'
 public:
 - creancier
+updated: '2026-12-06'
 ---
 # Mise en demeure en Belgique : comment la faire et que produit-elle ?
 

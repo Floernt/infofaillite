@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-04'
+updated: '2026-12-06'
 ---
 # Questions fréquentes sur la faillite
 
@@ -1043,6 +1043,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
     },
     {
       "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#tribunal-competent-faillite",
+      "name": "Quel tribunal de l'entreprise est compétent pour une faillite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Celui du ressort où se trouve le centre des intérêts principaux du débiteur au jour où il est saisi (article XX.12 du CDE). Pour une société, il est présumé être au siège, sauf si le siège a été transféré dans un autre ressort dans les trois mois précédant la demande ; pour un indépendant, au lieu de son activité principale. La Belgique compte neuf tribunaux de l'entreprise, dont plusieurs ont des divisions."
+      }
+    },
+    {
+      "@type": "Question",
       "@id": "https://infofaillite.be/faq/#role-du-curateur",
       "name": "Qui est le curateur et que fait-il ?",
       "acceptedAnswer": {
@@ -1165,6 +1174,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Elle prouve la créance, mais ne donne ni priorité ni droit de saisir. Dès le jugement, les poursuites individuelles s'arrêtent (article XX.118 du CDE) : il faut déclarer la créance dans Regsol en joignant la reconnaissance. Sans sûreté, le créancier est chirographaire et payé en dernier, au prorata."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#mise-en-demeure-debiteur-faillite",
+      "name": "Faut-il envoyer une mise en demeure à une entreprise en faillite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Dès le jugement déclaratif, les actions et les voies d'exécution ne peuvent plus être exercées que contre les curateurs (article XX.118 du CDE) et les intérêts des créances ordinaires s'arrêtent à l'égard de la masse (article XX.117). Il faut déclarer la créance dans Regsol, dans le délai fixé par le jugement. Seule exception utile : pour un contrat en cours, le cocontractant peut mettre les curateurs en demeure de décider dans les quinze jours s'ils le poursuivent (article XX.139)."
       }
     },
     {

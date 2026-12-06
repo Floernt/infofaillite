@@ -1,10 +1,12 @@
 ---
 title: 'Info faillites : la faillite en Belgique expliquée'
-description: 'Info faillites en Belgique : le guide clair de la faillite pour faillis, dirigeants et créanciers. Délais, droits, curateur, effacement des dettes (Livre XX).'
-keywords: info faillites, faillites info, faillite belgique, faillites belgique, insolvabilité belgique, faillis droits obligations, créanciers
-  faillite, curateur faillite, dessaisissement, effacement dettes, déclaration créance,
-  tribunal entreprise
-updated: '2026-12-02'
+description: 'Info faillites en Belgique : le guide clair de la faillite pour faillis,
+  dirigeants et créanciers. Délais, droits, curateur, effacement des dettes (Livre
+  XX).'
+keywords: info faillites, faillites info, faillite belgique, faillites belgique, insolvabilité
+  belgique, faillis droits obligations, créanciers faillite, curateur faillite, dessaisissement,
+  effacement dettes, déclaration créance, tribunal entreprise
+updated: '2026-12-06'
 template: home.html
 hide:
 - navigation
