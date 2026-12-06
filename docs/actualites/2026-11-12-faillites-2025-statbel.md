@@ -70,5 +70,5 @@ Pour un créancier, la très grande majorité des entreprises faillies sont de t
 
 ## Sur le même thème
 
-- [Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](2026-12-06-faillites-octobre-2026-statbel.md) — pratique, 6 décembre 2026
+- [Faillites en Belgique : 1.130 en octobre 2026 (Statbel)](2026-12-06-faillites-octobre-2026-statbel.md) — pratique, 6 décembre 2026
 <!-- actualites:auto:end -->

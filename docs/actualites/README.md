@@ -18,7 +18,7 @@ Vous pouvez aussi [parcourir les notes par thème](themes.md).
 
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-note__meta">Publiée le 6 décembre 2026 · Statbel, « Octobre 2026 : 1.130 faillites », 13 novembre 2026</span>
 
-### [Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](2026-12-06-faillites-octobre-2026-statbel.md)
+### [Faillites en Belgique : 1.130 en octobre 2026 (Statbel)](2026-12-06-faillites-octobre-2026-statbel.md)
 
 Statbel a compté 1.130 faillites en octobre 2026, le chiffre le plus élevé pour un mois d'octobre depuis 2017. Sur dix mois, 9.661 faillites, un niveau proche du record de 2025. La Flandre bat son record, Bruxelles et la Wallonie reculent.
 

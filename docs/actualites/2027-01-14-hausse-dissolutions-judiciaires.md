@@ -62,7 +62,7 @@ Pour un créancier, la société débitrice peut disparaître sans passer par un
 
 ## Sur le même thème
 
-- [Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](2026-12-06-faillites-octobre-2026-statbel.md) — pratique, 6 décembre 2026
+- [Faillites en Belgique : 1.130 en octobre 2026 (Statbel)](2026-12-06-faillites-octobre-2026-statbel.md) — pratique, 6 décembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 - [La Belgique a compté 11.665 faillites en 2025, son plus haut niveau depuis 2013](2026-11-12-faillites-2025-statbel.md) — pratique, 12 novembre 2026
 <!-- actualites:auto:end -->
