@@ -240,6 +240,15 @@ La faillite reste consultable après la clôture. L'effacement des dettes ne fai
 
 </details>
 
+<details class="ifa-faq" id="tribunal-competent-faillite" data-profils="independant dirigeant creancier" markdown>
+<summary>Quel tribunal de l'entreprise est compétent pour une faillite ?</summary>
+
+Celui du ressort où se trouve le centre des intérêts principaux du débiteur au jour où il est saisi (article XX.12 du CDE). Pour une société, il est présumé être au siège, sauf si le siège a été transféré dans un autre ressort dans les trois mois précédant la demande ; pour un indépendant, au lieu de son activité principale. La Belgique compte neuf tribunaux de l'entreprise, dont plusieurs ont des divisions.
+
+[Pour aller plus loin : le tribunal de l'entreprise](../comprendre/tribunal-de-l-entreprise.md#competence-territoriale){ .ifa-more }
+
+</details>
+
 ## Le curateur et le déroulement { #deroulement }
 
 <details class="ifa-faq" id="role-du-curateur" data-profils="independant dirigeant creancier travailleur" markdown>
@@ -391,6 +400,15 @@ Le droit d'exiger d'une autre personne une prestation, en général le paiement 
 Elle prouve la créance, mais ne donne ni priorité ni droit de saisir. Dès le jugement, les poursuites individuelles s'arrêtent (article XX.118 du CDE) : il faut déclarer la créance dans Regsol en joignant la reconnaissance. Sans sûreté, le créancier est chirographaire et payé en dernier, au prorata.
 
 [Pour aller plus loin : la reconnaissance de dette](../creanciers/reconnaissance-de-dette.md#faillite){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="mise-en-demeure-debiteur-faillite" data-profils="creancier" markdown>
+<summary>Faut-il envoyer une mise en demeure à une entreprise en faillite ?</summary>
+
+Non. Dès le jugement déclaratif, les actions et les voies d'exécution ne peuvent plus être exercées que contre les curateurs (article XX.118 du CDE) et les intérêts des créances ordinaires s'arrêtent à l'égard de la masse (article XX.117). Il faut déclarer la créance dans Regsol, dans le délai fixé par le jugement. Seule exception utile : pour un contrat en cours, le cocontractant peut mettre les curateurs en demeure de décider dans les quinze jours s'ils le poursuivent (article XX.139).
+
+[Pour aller plus loin : la mise en demeure](../creanciers/mise-en-demeure.md#faillite){ .ifa-more }
 
 </details>
 

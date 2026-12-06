@@ -73,6 +73,7 @@ nav = [
   { "Je suis créancier" = [
     "creanciers/README.md",
     { "Qu'est-ce qu'une créance ?" = "creanciers/creance.md" },
+    { "Mise en demeure" = "creanciers/mise-en-demeure.md" },
     { "Déclarer sa créance" = "creanciers/declarer-creance.md" },
     { "Sûretés et cautions" = "creanciers/suretes-cautions.md" },
     { "Vérification des créances" = "creanciers/verification-contestation.md" },
@@ -90,6 +91,7 @@ nav = [
     { "La loi sur les faillites" = "comprendre/loi-sur-les-faillites.md" },
     { "Curateur et juge-commissaire" = "comprendre/acteurs.md" },
     { "Les autres acteurs" = "comprendre/acteurs-secondaires.md" },
+    { "Le tribunal de l'entreprise" = "comprendre/tribunal-de-l-entreprise.md" },
     { "Vue chronologique" = "comprendre/deroulement-chronologique.md" },
     { "Du jugement à l'inventaire" = "comprendre/deroulement-phase-1-3.md" },
     { "Vérification et liquidation" = "comprendre/deroulement-phase-4-5.md" },

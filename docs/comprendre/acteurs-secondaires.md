@@ -14,7 +14,7 @@ La faillite mobilise bien plus que le curateur et le juge-commissaire. Le tribun
 
 ## Le tribunal de l'entreprise
 
-Le tribunal de l'entreprise est la juridiction qui connaît des faillites, des réorganisations judiciaires et des litiges entre entreprises. Il est composé de magistrats professionnels siégeant aux côtés de juges consulaires — des chefs d'entreprise expérimentés — dont l'expertise pratique complète la formation juridique des magistrats.
+Le tribunal de l'entreprise est la juridiction qui connaît des faillites, des réorganisations judiciaires et des litiges entre entreprises. Il est composé de magistrats professionnels siégeant aux côtés de juges consulaires — des chefs d'entreprise expérimentés — dont l'expertise pratique complète la formation juridique des magistrats. Ses compétences, ses neuf sièges et la règle qui désigne le tribunal compétent pour une faillite sont détaillés dans [le tribunal de l'entreprise](tribunal-de-l-entreprise.md).
 
 ### Prononcer la faillite
 

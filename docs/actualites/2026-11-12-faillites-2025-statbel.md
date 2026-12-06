@@ -67,4 +67,8 @@ Pour un créancier, la très grande majorité des entreprises faillies sont de t
 
 - [Qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.md)
 - [Les droits des créanciers selon leur catégorie](../creanciers/creanciers-categories.md)
+
+## Sur le même thème
+
+- [Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](2026-12-06-faillites-octobre-2026-statbel.md) — pratique, 6 décembre 2026
 <!-- actualites:auto:end -->

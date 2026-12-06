@@ -140,6 +140,8 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 **Mémoire initial** — Rapport déposé par le curateur au greffe dans les deux mois suivant le jugement déclaratif, décrivant les causes de la faillite, l'état de l'actif et du passif, et les premières perspectives de la liquidation.
 
+**Mise en demeure** : Acte par lequel le créancier notifie au débiteur, de manière claire et non équivoque, qu'il exige l'exécution (article 5.231 du Code civil). Elle fait courir les intérêts moratoires ; envoyée par un avocat ou un huissier avec les mentions de l'article 2244, § 2, de l'ancien Code civil, elle interrompt la prescription. Voir [la mise en demeure](creanciers/mise-en-demeure.md).
+
 ---
 
 ## P
@@ -198,7 +200,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 **Tierce opposition** — Recours ouvert à une personne qui n'était pas partie à un jugement et dont les droits sont affectés. En matière d'effacement, elle permet de demander le refus après coup : dans les trois mois de la publication du jugement de clôture pour les faillites prononcées depuis le 1er septembre 2023 (et seulement si le délai de trois ans pour demander le refus n'est pas expiré), dans les trois mois de la publication du jugement accordant l'effacement pour les faillites plus anciennes. Contre le jugement déclaratif de faillite, le délai est de quinze jours (article XX.108).
 
-**Tribunal de l'entreprise** — Juridiction spécialisée compétente pour prononcer les faillites, désigner les curateurs et les juges-commissaires, trancher les litiges relatifs aux créances et fixer les honoraires du curateur.
+**Tribunal de l'entreprise** — Juridiction spécialisée compétente pour prononcer les faillites, désigner les curateurs et les juges-commissaires, trancher les litiges relatifs aux créances et fixer les honoraires du curateur. Il juge aussi les litiges entre entreprises, quel que soit le montant. Voir [le tribunal de l'entreprise](comprendre/tribunal-de-l-entreprise.md).
 
 ---
 

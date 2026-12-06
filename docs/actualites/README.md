@@ -14,6 +14,30 @@ Vous pouvez aussi [parcourir les notes par thème](themes.md).
 <!-- actualites:auto:start -->
 ## 2026
 
+<div class="ifa-note" data-type="pratique" data-themes="conditions-faillite travailleurs" markdown>
+
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-note__meta">Publiée le 6 décembre 2026 · Statbel, « Octobre 2026 : 1.130 faillites », 13 novembre 2026</span>
+
+### [Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](2026-12-06-faillites-octobre-2026-statbel.md)
+
+Statbel a compté 1.130 faillites en octobre 2026, le chiffre le plus élevé pour un mois d'octobre depuis 2017. Sur dix mois, 9.661 faillites, un niveau proche du record de 2025. La Flandre bat son record, Bruxelles et la Wallonie reculent.
+
+[Conditions de la faillite](themes.md#conditions-faillite){ .ifa-tag } [Travailleurs et Fonds de fermeture](themes.md#travailleurs){ .ifa-tag }
+
+</div>
+
+<div class="ifa-note" data-type="jurisprudence" data-themes="responsabilite-dirigeants aveu" markdown>
+
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-note__meta">Publiée le 3 décembre 2026 · Tribunal de l'entreprise de Gand, division Gand (2e ch.), 5 août 2026</span>
+
+### [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](2026-12-03-gand-business-angel-administrateur-responsabilite.md)
+
+Une investisseuse entrée au conseil d'administration d'une start-up est condamnée sur la base de l'article XX.227 pour avoir poursuivi une activité sans issue à partir de mars 2024. Le fondateur, défaillant, répond de tout le passif ; l'administrateur qui avait démissionné en janvier 2024 est mis hors de cause.
+
+[Comblement de passif et responsabilité des dirigeants](themes.md#responsabilite-dirigeants){ .ifa-tag } [Aveu de faillite](themes.md#aveu){ .ifa-tag }
+
+</div>
+
 <div class="ifa-note" data-type="pratique" data-themes="aveu obligations-failli responsabilite-dirigeants interdiction-gerer" markdown>
 
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-note__meta">Publiée le 30 novembre 2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>

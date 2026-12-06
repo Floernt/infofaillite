@@ -122,6 +122,16 @@ Pour le détail de chaque phase, consultez [le déroulement chronologique de la 
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">13.11.2026 · Statbel, « Octobre 2026 : 1.130 faillites »</span>
+
+[Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](../actualites/2026-12-06-faillites-octobre-2026-statbel.md)
+</div>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">05.08.2026 · Tribunal de l'entreprise de Gand, division Gand (2e ch.)</span>
+
+[Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](../actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
 
 [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](../actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
@@ -135,11 +145,6 @@ Pour le détail de chaque phase, consultez [le déroulement chronologique de la 
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">27.11.2025 · Cour constitutionnelle</span>
 
 [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](../actualites/2026-11-19-publication-moniteur-voies-de-recours.md)
-</div>
-<div class="ifa-relcard" markdown>
-<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">16.01.2026 · Statbel, « 11.665 faillites en 2025 : résultats régionaux contrastés »</span>
-
-[La Belgique a compté 11.665 faillites en 2025, son plus haut niveau depuis 2013](../actualites/2026-11-12-faillites-2025-statbel.md)
 </div>
 </div>
 

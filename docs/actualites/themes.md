@@ -14,12 +14,14 @@ Chaque thème regroupe les notes qui s'y rapportent et renvoie aux pages du guid
 
 Dans le guide : [Qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.md)
 
+- [Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](2026-12-06-faillites-octobre-2026-statbel.md) — pratique, 6 décembre 2026
 - [La Belgique a compté 11.665 faillites en 2025, son plus haut niveau depuis 2013](2026-11-12-faillites-2025-statbel.md) — pratique, 12 novembre 2026
 
 ## Aveu de faillite { #aveu }
 
 Dans le guide : [Qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.md) · [Vos obligations légales en tant que failli](../faillis/obligations.md)
 
+- [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](2026-12-03-gand-business-angel-administrateur-responsabilite.md) — jurisprudence, 3 décembre 2026
 - [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 
@@ -53,6 +55,7 @@ Dans le guide : [Les droits des créanciers selon leur catégorie](../creanciers
 
 Dans le guide : [Les droits des créanciers selon leur catégorie](../creanciers/creanciers-categories.md)
 
+- [Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](2026-12-06-faillites-octobre-2026-statbel.md) — pratique, 6 décembre 2026
 - [La Belgique a compté 11.665 faillites en 2025, son plus haut niveau depuis 2013](2026-11-12-faillites-2025-statbel.md) — pratique, 12 novembre 2026
 
 ## Compensation { #compensation }
@@ -71,6 +74,7 @@ Dans le guide : [La liquidation des actifs et la réalisation du patrimoine](../
 
 Dans le guide : [Votre responsabilité personnelle de dirigeant](../faillis/responsabilite-dirigeant.md) · [La liquidation des actifs et la réalisation du patrimoine](../comprendre/liquidation-actifs.md)
 
+- [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](2026-12-03-gand-business-angel-administrateur-responsabilite.md) — jurisprudence, 3 décembre 2026
 - [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 - [Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md) — jurisprudence, 28 octobre 2026
