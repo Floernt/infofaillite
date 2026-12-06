@@ -124,7 +124,7 @@ Pour le détail de chaque phase, consultez [le déroulement chronologique de la 
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">13.11.2026 · Statbel, « Octobre 2026 : 1.130 faillites »</span>
 
-[Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](../actualites/2026-12-06-faillites-octobre-2026-statbel.md)
+[Faillites en Belgique : 1.130 en octobre 2026 (Statbel)](../actualites/2026-12-06-faillites-octobre-2026-statbel.md)
 </div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">05.08.2026 · Tribunal de l'entreprise de Gand, division Gand (2e ch.)</span>

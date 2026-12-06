@@ -1,5 +1,5 @@
 ---
-title: 'Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois'
+title: 'Faillites en Belgique : 1.130 en octobre 2026 (Statbel)'
 date: '2026-12-06'
 type: pratique
 source:

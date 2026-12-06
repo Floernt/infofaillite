@@ -31,7 +31,7 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 <div class="ifa-feat" markdown>
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">13.11.2026 · Statbel, « Octobre 2026 : 1.130 faillites »</span>
 
-### [Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](actualites/2026-12-06-faillites-octobre-2026-statbel.md)
+### [Faillites en Belgique : 1.130 en octobre 2026 (Statbel)](actualites/2026-12-06-faillites-octobre-2026-statbel.md)
 
 [Lire la note](actualites/2026-12-06-faillites-octobre-2026-statbel.md){ .ifa-more }
 </div>
