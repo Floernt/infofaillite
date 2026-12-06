@@ -6,7 +6,7 @@ keywords: dettes qui augmentent belgique, intérêts de retard dette, frais de r
   belgique, saisie sur salaire belgique, quotité insaisissable, saisie-arrêt salaire,
   indépendant complémentaire dettes, huissier saisie belgique
 published: '2026-08-31'
-updated: '2026-12-04'
+updated: '2026-12-06'
 ---
 # Les dettes avant la faillite : intérêts, frais et saisies
 
@@ -20,7 +20,7 @@ Cette page décrit la situation du débiteur qui n'est pas — ou pas encore —
 
 Hors procédure d'insolvabilité, rien n'arrête le cours des intérêts. Une dette impayée continue à produire des intérêts jusqu'à son règlement complet, et ces intérêts s'ajoutent au capital sans limite de durée.
 
-Deux sources possibles. L'intérêt **conventionnel** est celui que le contrat ou les conditions générales prévoient : c'est le cas le plus fréquent entre professionnels, et le taux stipulé est souvent nettement supérieur au taux légal. À défaut de stipulation, l'intérêt **légal** s'applique de plein droit, à un taux fixé annuellement et publié au Moniteur belge. Pour les transactions entre entreprises, la loi du 2 août 2002 concernant la lutte contre le retard de paiement organise un régime propre, avec un taux d'intérêt spécifique et un point de départ automatique — le créancier n'a pas besoin d'une mise en demeure préalable pour que les intérêts commencent à courir.
+Deux sources possibles. L'intérêt **conventionnel** est celui que le contrat ou les conditions générales prévoient : c'est le cas le plus fréquent entre professionnels, et le taux stipulé est souvent nettement supérieur au taux légal. À défaut de stipulation, l'intérêt **légal** s'applique de plein droit, à un taux fixé annuellement et publié au Moniteur belge. Pour les transactions entre entreprises, la loi du 2 août 2002 concernant la lutte contre le retard de paiement organise un régime propre, avec un taux d'intérêt spécifique et un point de départ automatique — le créancier n'a pas besoin d'une mise en demeure préalable pour que les intérêts commencent à courir. Les règles de la [mise en demeure](../creanciers/mise-en-demeure.md) et ce qu'elle permet de réclamer selon le débiteur sont détaillées à part.
 
 ### Les clauses pénales et indemnités forfaitaires
 

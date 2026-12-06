@@ -43,6 +43,7 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Fonds de fermeture des entreprises (FFE), ce qu'il paie aux travailleurs : https://infofaillite.be/creanciers/fonds-de-fermeture-des-entreprises/
   - Qu'est-ce qu'une créance (définition en droit belge, créance certaine, liquide et exigible, prescription) : https://infofaillite.be/creanciers/creance/
   - Reconnaissance de dette (validité en Belgique, prescription, faillite du débiteur) : https://infofaillite.be/creanciers/reconnaissance-de-dette/
+  - Mise en demeure (forme, délai, intérêts, mentions de l'article 2244, rappel au consommateur, débiteur en faillite, mise en demeure du curateur) : https://infofaillite.be/creanciers/mise-en-demeure/
 - Comprendre la procédure : https://infofaillite.be/comprendre/
   - Définition de la faillite : https://infofaillite.be/comprendre/definition-faillite/
   - La loi sur les faillites et ses réformes (2018, 2023, 2026) : https://infofaillite.be/comprendre/loi-sur-les-faillites/
@@ -53,6 +54,7 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Règlement collectif de dettes ou faillite (cas de l'indépendant) : https://infofaillite.be/comprendre/reglement-collectif-de-dettes-ou-faillite/
   - Liquidation déficitaire ou faillite (fermer une société endettée) : https://infofaillite.be/comprendre/liquidation-deficitaire/
   - Liquidation judiciaire en Belgique (terme français, dissolution judiciaire, liquidateur, passage à la faillite) : https://infofaillite.be/comprendre/liquidation-judiciaire/
+  - Tribunal de l'entreprise (compétences, neuf tribunaux et divisions, tribunal compétent pour une faillite) : https://infofaillite.be/comprendre/tribunal-de-l-entreprise/
   - Saisie sur salaire (montants insaisissables, calcul, procédure, effet de la faillite) : https://infofaillite.be/comprendre/saisie-sur-salaire/
   - Cessation d'activité ou faillite (indépendant qui arrête avec des dettes) : https://infofaillite.be/comprendre/cessation-d-activite/
   - Faillite rapportée (opposition, tierce opposition, appel contre le jugement de faillite) : https://infofaillite.be/comprendre/faillite-rapportee/

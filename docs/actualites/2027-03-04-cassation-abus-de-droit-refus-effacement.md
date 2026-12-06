@@ -22,7 +22,7 @@ description: Cass., 28 juin 2024, C.23.0288.F - Refus de l'effacement des dettes
 keywords: refus effacement des dettes, fautes graves et caractérisées, abus de droit
   faillite, article XX.173, aveu de faillite personne physique, Cour de cassation
   C.23.0288.F
-updated: '2026-12-02'
+updated: '2026-12-06'
 ---
 # L'abus de droit ne suffit pas à refuser l'effacement sans fautes graves et caractérisées
 
@@ -68,7 +68,7 @@ La Cour ne se prononce pas sur le second grief du failli, qui reprochait à la c
 
 ## Sur le même thème
 
+- [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](2026-12-03-gand-business-angel-administrateur-responsabilite.md) — jurisprudence, 3 décembre 2026
 - [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
-- [Le failli peut obtenir l'effacement avant la clôture une fois expiré le délai de refus](2026-11-05-cour-constitutionnelle-effacement-avant-cloture.md) — jurisprudence, 5 novembre 2026
 <!-- actualites:auto:end -->

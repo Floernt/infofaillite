@@ -21,7 +21,7 @@ description: Cass., 6 mars 2025, C.24.0113.F - Faillites successives et dettes O
 keywords: faillites successives ONSS, article XX.226, responsabilité dirigeant cotisations
   sociales, dirigeant démissionnaire faillite, Cour de cassation 6 mars 2025, article
   265 Code des sociétés
-updated: '2026-12-02'
+updated: '2026-12-06'
 ---
 Dans un arrêt du 6 mars 2025, la Cour de cassation a jugé que la responsabilité objective pour dettes de cotisations sociales en cas de faillites successives vise aussi le dirigeant qui avait démissionné plusieurs mois avant les faillites antérieures. La gérante concernée avait été condamnée à payer 553.681,73 euros à l'ONSS.
 
@@ -66,7 +66,7 @@ Depuis la loi du 11 août 2017, la règle figure à l'article XX.226 du Code de 
 
 ## Sur le même thème
 
+- [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](2026-12-03-gand-business-angel-administrateur-responsabilite.md) — jurisprudence, 3 décembre 2026
 - [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
-- [Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md) — jurisprudence, 28 octobre 2026
 <!-- actualites:auto:end -->

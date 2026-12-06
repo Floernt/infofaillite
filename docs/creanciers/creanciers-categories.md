@@ -5,7 +5,7 @@ keywords: créancier salarié faillite, bailleur commercial faillite, banque hyp
   faillite, fournisseur chirographaire faillite, ONSS privilège faillite, administration
   fiscale faillite
 published: '2026-03-06'
-updated: '2026-11-30'
+updated: '2026-12-06'
 ---
 # Les droits des créanciers selon leur catégorie
 
@@ -133,6 +133,11 @@ Comme l'ONSS, les administrations fiscales disposent, dans certains cas, d'actio
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">13.11.2026 · Statbel, « Octobre 2026 : 1.130 faillites »</span>
+
+[Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois](../actualites/2026-12-06-faillites-octobre-2026-statbel.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">16.01.2026 · Statbel, « 11.665 faillites en 2025 : résultats régionaux contrastés »</span>
 

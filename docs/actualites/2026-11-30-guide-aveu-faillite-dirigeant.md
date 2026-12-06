@@ -28,7 +28,7 @@ description: Aveu de faillite du dirigeant de société - délai d'un mois (art.
 keywords: aveu de faillite dirigeant, délai aveu faillite un mois, article XX.102,
   article XX.103, REGSOL aveu, pièces aveu de faillite, aveu tardif banqueroute simple,
   article 490 Code pénal, interdiction de gérer aveu tardif
-updated: '2026-11-26'
+updated: '2026-12-06'
 ---
 # Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements
 
@@ -103,7 +103,7 @@ Le mois de l'article XX.102 est un délai court, et il se prépare : pièces de 
 
 ## Sur le même thème
 
+- [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](2026-12-03-gand-business-angel-administrateur-responsabilite.md) — jurisprudence, 3 décembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 - [Interdiction professionnelle après faillite : une condamnation pénale antérieure n'empêche pas le tribunal de l'entreprise de sanctionner le dirigeant](2026-10-28-interdiction-non-bis-in-idem-condamnation-penale.md) — jurisprudence, 28 octobre 2026
-- [Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md) — jurisprudence, 28 octobre 2026
 <!-- actualites:auto:end -->

@@ -20,7 +20,7 @@ description: Cass., 14 février 2025, C.23.0150.N - Responsabilité du dirigeant
   poursuite d'une activité déficitaire (art. XX.227 CDE), application dans le temps
 keywords: article XX.227, responsabilité des dirigeants faillite, poursuite activité
   déficitaire, application dans le temps Livre XX, Cour de cassation C.23.0150.N
-updated: '2026-12-02'
+updated: '2026-12-06'
 ---
 # L'article XX.227 s'applique au dirigeant dont la faute s'est poursuivie après le 1er mai 2018
 
@@ -62,7 +62,7 @@ Le constat précis de la date jusqu'à laquelle la faute a duré devient ainsi u
 
 ## Sur le même thème
 
+- [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](2026-12-03-gand-business-angel-administrateur-responsabilite.md) — jurisprudence, 3 décembre 2026
 - [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
-- [Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md) — jurisprudence, 28 octobre 2026
 <!-- actualites:auto:end -->

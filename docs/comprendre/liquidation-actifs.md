@@ -4,7 +4,7 @@ description: La liquidation des actifs en faillite - Vente du mobilier et des im
 keywords: liquidation actifs faillite, vente actifs faillite belgique, going concern
   faillite, comblement passif, période suspecte nullité, revendication tiers faillite
 published: '2026-03-05'
-updated: '2026-12-02'
+updated: '2026-12-06'
 ---
 # La liquidation des actifs et la réalisation du patrimoine
 
@@ -116,6 +116,11 @@ Tous les fonds encaissés doivent être déposés à la Caisse des Dépôts et C
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">05.08.2026 · Tribunal de l'entreprise de Gand, division Gand (2e ch.)</span>
+
+[Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](../actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
 
 [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](../actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
@@ -134,11 +139,6 @@ Tous les fonds encaissés doivent être déposés à la Caisse des Dépôts et C
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">08.01.2026 · Cour d'appel de Bruxelles (9e ch. F)</span>
 
 [Faillite : l'ancien administrateur doit rembourser l'intégralité de son compte courant, même si celui-ci dépasse le passif](../actualites/2026-10-28-compte-courant-administrateur-integralite-passif.md)
-</div>
-<div class="ifa-relcard" markdown>
-<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">06.03.2025 · Cour de cassation (1re ch.)</span>
-
-[La Cour de cassation confirme qu'un dirigeant démissionnaire reste « impliqué » dans la faillite de la société qu'il a quittée](../actualites/2026-10-28-cassation-dirigeant-demissionnaire-faillites-successives.md)
 </div>
 </div>
 

@@ -1,12 +1,12 @@
 ---
 title: 'Créance : définition en droit belge et recouvrement'
-description: "Créance en droit belge : définition (Code civil, livre 5), différence avec
-  la dette, preuve, prescription et recouvrement d'une créance impayée."
+description: 'Créance en droit belge : définition (Code civil, livre 5), différence
+  avec la dette, preuve, prescription et recouvrement d''une créance impayée.'
 keywords: créance, créance définition, créancier, débiteur, dette et créance, créance
   impayée, créance certaine liquide et exigible, créance chirographaire, créance privilégiée,
   prescription créance belgique, cession de créance, recouvrement de créances belgique
 published: '2026-12-04'
-updated: '2026-12-04'
+updated: '2026-12-06'
 ---
 # Qu'est-ce qu'une créance en droit belge ?
 
@@ -151,7 +151,7 @@ Les règles à connaître :
 La voie dépend de deux questions : le débiteur conteste-t-il, et est-il une entreprise ou un particulier ? Dans l'ordre :
 
 1. **Relancez et rassemblez vos pièces.** Bon de commande, contrat, conditions générales acceptées, bons de livraison, échanges écrits. Ce sont elles qui prouveront la créance. Si votre débiteur est un consommateur, le premier rappel est gratuit et aucune clause indemnitaire ne peut s'appliquer avant un délai d'au moins quatorze jours (article XIX.2 du Code de droit économique).
-2. **Envoyez une mise en demeure.** C'est l'acte par lequel le créancier notifie au débiteur, de manière claire et non équivoque, sa volonté d'obtenir l'exécution (article 5.231 du Code civil). Faite par un avocat ou un huissier, par recommandé avec accusé de réception, elle interrompt en outre la prescription (article 2244, § 2).
+2. **Envoyez une [mise en demeure](mise-en-demeure.md).** C'est l'acte par lequel le créancier notifie au débiteur, de manière claire et non équivoque, sa volonté d'obtenir l'exécution (article 5.231 du Code civil). Faite par un avocat ou un huissier, par recommandé avec accusé de réception, elle interrompt en outre la prescription (article 2244, § 2).
 3. **Entre entreprises, si la dette n'est pas contestée : le recouvrement par huissier.** À la demande de votre avocat, l'huissier signifie au débiteur une sommation de payer dans le mois, avec un formulaire de réponse (article 1394/21 du Code judiciaire). Si le débiteur ne paie pas, ne demande pas de facilités et ne conteste pas, l'huissier dresse au plus tôt huit jours après l'expiration de ce mois un procès-verbal de non-contestation, rendu exécutoire par un magistrat, sans passer par un tribunal (article 1394/24). Intérêts et clauses indemnitaires ne sont récupérables par cette voie qu'à concurrence de 10 % du principal. La procédure est exclue si le débiteur est en faillite, en réorganisation judiciaire ou en règlement collectif de dettes (article 1394/20).
 4. **Si la dette est contestée, ou si le débiteur est un particulier : la citation.** Le juge tranche la contestation et, s'il vous donne raison, son jugement est le titre exécutoire qui manquait.
 5. **Faites exécuter.** Avec le titre, l'huissier signifie, délivre un commandement au moins un jour avant la saisie (article 1499 du Code judiciaire) et peut saisir. Les étapes et les frais sont décrits dans [les dettes avant la faillite : intérêts, frais et saisies](../comprendre/dettes-avant-faillite.md).

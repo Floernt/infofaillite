@@ -4,7 +4,7 @@ description: Guide complet pour les créanciers d'une faillite en Belgique - Dé
 keywords: créancier faillite belgique, déclarer créance faillite, délai 30 jours créance,
   dividende faillite, rang créanciers belgique
 published: '2026-03-05'
-updated: '2026-12-04'
+updated: '2026-12-06'
 ---
 # Je suis créancier d'une entreprise en faillite
 
@@ -15,6 +15,7 @@ Votre client, locataire ou partenaire commercial a été déclaré en faillite ?
 
 <div class="ifa-subtiles" markdown>
 [**Qu'est-ce qu'une créance** Définition, preuve, prescription et recouvrement d'une créance impayée.](creance.md){ .ifa-subtile }
+[**Mise en demeure** Forme, délai, intérêts, prescription, et ce qu'elle vaut face à un débiteur en faillite.](mise-en-demeure.md){ .ifa-subtile }
 [**Déclarer sa créance** Le délai de trente jours, REGSOL et le contenu de la déclaration.](declarer-creance.md){ .ifa-subtile }
 [**Sûretés et cautions** Hypothèque, gage, privilèges, cautions et leur décharge.](suretes-cautions.md){ .ifa-subtile }
 [**Vérification des créances** Les procès-verbaux et l'admission de votre créance.](verification-contestation.md){ .ifa-subtile }
@@ -88,6 +89,7 @@ En tant que créancier, vous avez le droit d'être informé de l'avancement de l
 
 ## Pour aller plus loin
 
+- [La mise en demeure en Belgique](mise-en-demeure.md)
 - [Déclarer votre créance dans les trente jours](declarer-creance.md)
 - [Les sûretés et cautions dans la faillite](suretes-cautions.md)
 - [La vérification des créances et les procès-verbaux](verification-contestation.md)
