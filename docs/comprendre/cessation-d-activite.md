@@ -8,7 +8,7 @@ keywords: cessation d'activité, cessation d'activité faillite, cessation d'act
 published: '2026-12-03'
 public:
 - independant
-updated: '2026-12-03'
+updated: '2026-12-09'
 ---
 # Cessation d'activité ou faillite : que faire quand l'indépendant a des dettes ?
 
@@ -121,6 +121,7 @@ Florian Ernotte, avocat en droit de l'insolvabilité, accompagne les indépendan
 - [Qu'est-ce qu'une faillite ?](definition-faillite.md)
 - [Guide : faire aveu de faillite en six étapes](../guides/aveu-de-faillite.md)
 - [L'effacement des dettes](../faillis/effacement.md)
+- [Faillite personnelle en Belgique : qui peut faire faillite ?](../faillis/faillite-personnelle.md)
 - [Règlement collectif de dettes ou faillite](reglement-collectif-de-dettes-ou-faillite.md)
 - [Liquidation déficitaire : fermer une société endettée](liquidation-deficitaire.md)
 - [Cessation of your business operations (business.belgium.be, portail fédéral)](https://business.belgium.be/26)

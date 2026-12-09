@@ -6,7 +6,7 @@ description: 'Info faillites en Belgique : le guide clair de la faillite pour fa
 keywords: info faillites, faillites info, faillite belgique, faillites belgique, insolvabilité
   belgique, faillis droits obligations, créanciers faillite, curateur faillite, dessaisissement,
   effacement dettes, déclaration créance, tribunal entreprise
-updated: '2026-12-06'
+updated: '2026-12-09'
 template: home.html
 hide:
 - navigation
@@ -29,6 +29,13 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 
 <!-- actualites:auto:start -->
 <div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">09.07.2026 · Cour constitutionnelle</span>
+
+### [Interdiction de gérer : appel prolongé à l'étranger](actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
+
+[Lire la note](actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">13.11.2026 · Statbel, « Octobre 2026 : 1.130 faillites »</span>
 
 ### [Faillites en Belgique : 1.130 en octobre 2026 (Statbel)](actualites/2026-12-06-faillites-octobre-2026-statbel.md)
@@ -41,13 +48,6 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 ### [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md)
 
 [Lire la note](actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md){ .ifa-more }
-</div>
-<div class="ifa-feat" markdown>
-<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
-
-### [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
-
-[Lire la note](actualites/2026-11-30-guide-aveu-faillite-dirigeant.md){ .ifa-more }
 </div>
 
 [Toutes les actualités](actualites/README.md){ .ifa-more }

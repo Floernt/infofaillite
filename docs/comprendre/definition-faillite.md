@@ -4,7 +4,7 @@ description: Qu'est-ce qu'une faillite en Belgique - Définition, conditions lé
 keywords: définition faillite belgique, état de faillite, cessation paiements, ébranlement
   de crédit, qui peut être failli, tribunal entreprise faillite
 published: '2026-03-05'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 # Qu'est-ce qu'une faillite ?
 
@@ -111,6 +111,7 @@ Pour le détail de chaque phase, consultez [le déroulement chronologique de la 
 - [La clôture de la faillite et l'effacement automatique des dettes](cloture.md)
 - [Les dettes avant la faillite : intérêts, frais de recouvrement et saisies](dettes-avant-faillite.md)
 - [Guide pratique : je suis en faillite](../faillis/README.md)
+- [Faillite personnelle en Belgique : qui peut faire faillite ?](../faillis/faillite-personnelle.md)
 - [Guide pratique : je suis créancier](../creanciers/README.md)
 - [Les délais importants à ne pas manquer](../delais.md)
 - [REGSOL — registre central de solvabilité](https://www.regsol.be)

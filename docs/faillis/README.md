@@ -7,7 +7,7 @@ public:
 - independant
 - dirigeant
 published: '2026-03-05'
-updated: '2026-12-03'
+updated: '2026-12-09'
 ---
 # Je suis en faillite : par où commencer ?
 
@@ -52,6 +52,8 @@ Que la faillite vise votre entreprise individuelle ou votre société, certaines
 [**Guide : reprendre une activité en six étapes** Vos démarches dans l'ordre, du jugement à l'effacement.](../guides/reprendre-une-activite.md){ .ifa-subtile }
 [**Reprendre une activité** Travailler ou entreprendre pendant et après la faillite.](reprendre-activite.md){ .ifa-subtile }
 [**L'interdiction de gérer** Quand elle est prononcée, combien de temps elle dure.](interdiction.md){ .ifa-subtile }
+[**Faillite personnelle ?** Le terme n'existe pas en Belgique : qui peut faire faillite.](faillite-personnelle.md){ .ifa-subtile }
+[**Excusabilité du failli** L'ancien régime, remplacé par l'effacement en 2018.](excusabilite-du-failli.md){ .ifa-subtile }
 </div>
 
 ---

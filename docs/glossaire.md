@@ -4,7 +4,7 @@ description: Glossaire de la faillite en Belgique - Définitions simples de tous
 keywords: glossaire faillite, termes juridiques faillite belgique, définitions faillite,
   vocabulaire insolvabilité belgique
 published: '2026-03-05'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 # Glossaire de la faillite
 
@@ -75,6 +75,8 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 **Ébranlement du crédit** — Perte de confiance des partenaires commerciaux et financiers dans la capacité du débiteur à honorer ses engagements. Les fournisseurs refusent de livrer à crédit, les banques refusent de nouveaux financements. C'est la seconde condition cumulée avec la cessation de paiements pour établir l'état de faillite.
 
 **Effacement** — Libération du failli personne physique (pas des sociétés) du solde de ses dettes impayées après la liquidation (article XX.173). Pour les faillites prononcées depuis le 1er septembre 2023, l'effacement est automatique à la clôture ; pour les faillites prononcées du 1er mai 2018 au 31 août 2023, il est accordé par le tribunal sur requête du failli. Il peut être refusé en cas de fautes graves et caractérisées ayant contribué à la faillite et, dans le régime actuel, de renseignements sciemment inexacts. Certaines dettes ne sont pas effaçables : pensions alimentaires, réparations corporelles, amendes pénales.
+
+**Excusabilité** — Mécanisme de la loi du 8 août 1997 sur les faillites par lequel le tribunal libérait le failli personne physique, malheureux et de bonne foi, du solde de ses dettes. Remplacée par l'[effacement](../faillis/effacement.md) pour les faillites ouvertes depuis le 1er mai 2018 : voir [l'excusabilité du failli](../faillis/excusabilite-du-failli.md).
 
 **État de répartition** — Document établi par le curateur à la fin de la liquidation, listant l'actif disponible, les frais déduits et le dividende attribué à chaque créancier admis. Il est déposé au greffe et homologué par le tribunal, qui donne ainsi l'ordre de paiement à la CDC.
 

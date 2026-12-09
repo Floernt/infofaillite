@@ -35,6 +35,8 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Obligations du failli et des dirigeants : https://infofaillite.be/faillis/obligations/
   - Droits du failli : https://infofaillite.be/faillis/droits/
   - Interdiction de gérer : https://infofaillite.be/faillis/interdiction/
+  - Faillite personnelle en Belgique (le terme n'existe pas, qui peut faire faillite, particulier, dirigeant, patrimoine) : https://infofaillite.be/faillis/faillite-personnelle/
+  - Excusabilité du failli (ancien régime de la loi de 1997, remplacé par l'effacement le 1er mai 2018) : https://infofaillite.be/faillis/excusabilite-du-failli/
 - Je suis créancier : https://infofaillite.be/creanciers/
   - Déclarer une créance : https://infofaillite.be/creanciers/declarer-creance/
   - Sûretés et cautions : https://infofaillite.be/creanciers/suretes-cautions/

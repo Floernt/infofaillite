@@ -4,7 +4,7 @@ description: L'effacement automatique des dettes après faillite - Conditions, p
 keywords: effacement dettes belgique, faillite effacement, dettes post-faillite, fautes
   graves faillite, contestation effacement
 published: '2026-03-05'
-updated: '2026-12-03'
+updated: '2026-12-09'
 public:
 - independant
 ---
@@ -140,6 +140,9 @@ La réponse tient en deux mots : collaboration et transparence. Coopérez active
 À l'inverse, cacher des actifs, vendre des biens à bas prix à des proches juste avant la faillite, retirer de l'argent des comptes après le jugement, ou refuser de collaborer avec le curateur sont autant de comportements qui risquent de vous faire perdre le bénéfice de l'effacement.
 
 ---
+
+!!! note "Faillite ancienne ?"
+    Avant le 1er mai 2018, c'était l'excusabilité, prononcée par le tribunal, qui libérait le failli : voir [l'excusabilité du failli](excusabilite-du-failli.md). Pour savoir qui peut faire faillite à titre personnel, voir [faillite personnelle en Belgique](faillite-personnelle.md).
 
 ## Ce que l'effacement change concrètement
 

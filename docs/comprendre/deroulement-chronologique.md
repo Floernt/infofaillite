@@ -4,7 +4,7 @@ description: Déroulement chronologique de la faillite en Belgique - Vue d'ensem
 keywords: déroulement faillite belgique, phases faillite, timeline faillite, étapes
   faillite, procédure faillite chronologie
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-09'
 ---
 # Le déroulement chronologique de la faillite
 
@@ -53,6 +53,11 @@ Pour le tableau complet de tous les délais, consultez [les délais importants �
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">09.07.2026 · Cour constitutionnelle</span>
+
+[Interdiction de gérer : appel prolongé à l'étranger](../actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">27.11.2025 · Cour constitutionnelle</span>
 

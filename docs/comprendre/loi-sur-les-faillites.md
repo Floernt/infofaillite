@@ -10,7 +10,7 @@ published: '2026-12-03'
 public:
 - independant
 - dirigeant
-updated: '2026-12-03'
+updated: '2026-12-09'
 ---
 # Nouvelle loi sur les faillites en Belgique : qu'est-ce qui a changé ?
 
@@ -49,7 +49,7 @@ Une directive européenne adoptée en 2026, la directive (UE) 2026/799, harmonis
 
 La réforme de 2018 a d'abord changé **qui peut être déclaré en faillite**. L'ancienne loi visait les commerçants. Le Livre XX vise toutes les entreprises au sens du Code de droit économique, ce qui fait entrer dans la procédure les **professions libérales** (avocats, médecins, architectes, comptables) et les personnes morales qui n'étaient pas commerçantes. Les conditions restent la cessation de paiements persistante et l'ébranlement du crédit (article XX.99).
 
-Elle a ensuite remplacé l'**excusabilité** de l'ancienne loi par l'**effacement des dettes** du failli personne physique : le failli devait le demander par requête au tribunal. Elle a aussi généralisé le dossier électronique de faillite dans **Regsol**, le registre central de la solvabilité, par lequel passent l'aveu, les déclarations de créance et les rapports du curateur.
+Elle a ensuite remplacé l'**[excusabilité](../faillis/excusabilite-du-failli.md)** de l'ancienne loi par l'**effacement des dettes** du failli personne physique : le failli devait le demander par requête au tribunal. Elle a aussi généralisé le dossier électronique de faillite dans **Regsol**, le registre central de la solvabilité, par lequel passent l'aveu, les déclarations de créance et les rapports du curateur.
 
 Enfin, elle a donné au curateur une action spécifique contre le dirigeant qui a poursuivi une activité sans issue raisonnable (article XX.227). La Cour de cassation a jugé le 14 février 2025 que ce texte s'applique au dirigeant dont la faute s'est poursuivie après le 1er mai 2018, même si elle avait commencé avant : voir [votre responsabilité personnelle de dirigeant](../faillis/responsabilite-dirigeant.md).
 

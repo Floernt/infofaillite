@@ -4,7 +4,7 @@ description: Tableau récapitulatif de tous les délais de la procédure de fail
 keywords: délais faillite belgique, 30 jours déclaration créance, délai appel jugement
   faillite, procès-verbaux vérification dates
 published: '2026-03-05'
-updated: '2026-12-03'
+updated: '2026-12-09'
 ---
 # Les délais importants à ne pas manquer
 
@@ -150,6 +150,7 @@ Le point de départ (dies a quo) est généralement le jour du jugement ou de la
 - [Le déroulement de la faillite : du jugement à l'inventaire](comprendre/deroulement-phase-1-3.md)
 - [Vos obligations légales envers le curateur](faillis/obligations.md)
 - [L'effacement automatique des dettes à la clôture](comprendre/cloture.md)
+- [Appel d'une interdiction de gérer jugée par défaut : délai prolongé à l'étranger](actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
 - [REGSOL — suivre votre dossier et les dates officielles](https://www.regsol.be)
 
 <!-- actualites:auto:start -->
@@ -158,6 +159,11 @@ Le point de départ (dies a quo) est généralement le jour du jugement ou de la
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">09.07.2026 · Cour constitutionnelle</span>
+
+[Interdiction de gérer : appel prolongé à l'étranger](actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">27.11.2025 · Cour constitutionnelle</span>
 

@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 # Questions fréquentes sur la faillite
 
@@ -847,6 +847,24 @@ Il faut notamment avoir été assujetti au statut social pendant le trimestre de
 
 </details>
 
+<details class="ifa-faq" id="faillite-personnelle" data-profils="independant dirigeant" markdown>
+<summary>La « faillite personnelle » existe-t-elle en Belgique ?</summary>
+
+Non, pas sous ce nom. Le droit belge connaît la faillite de l'entreprise (article XX.99 du CDE), y compris de l'indépendant en personne physique, qui répond alors avec tout son patrimoine. Un particulier qui n'exerce aucune activité indépendante ne peut pas être déclaré en faillite : il relève du règlement collectif de dettes. Le dirigeant d'une société en faillite n'est pas lui-même en faillite.
+
+[Pour aller plus loin : faillite personnelle en Belgique](../faillis/faillite-personnelle.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="excusabilite" data-profils="independant creancier" markdown>
+<summary>Qu'est-ce que l'excusabilité du failli ?</summary>
+
+C'était, dans la loi du 8 août 1997, la décision du tribunal qui libérait le failli personne physique « malheureux et de bonne foi » du solde de ses dettes. Pour les faillites ouvertes depuis le 1er mai 2018, elle est remplacée par l'effacement des dettes (article XX.173 du CDE).
+
+[Pour aller plus loin : l'excusabilité du failli](../faillis/excusabilite-du-failli.md){ .ifa-more }
+
+</details>
+
 ## La clôture { #cloture }
 
 <details class="ifa-faq" id="comment-faillite-se-termine" data-profils="independant dirigeant creancier" markdown>
@@ -1516,6 +1534,24 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Oui, sous conditions : c'est le droit passerelle, versé par la caisse d'assurances sociales pendant douze mois au maximum, avec maintien des droits aux soins de santé. Selon l'INASTI, la prestation mensuelle s'élève, au 1er septembre 2026, à 1.704,40 euros sans charge de famille et à 2.128,11 euros avec charge de famille. Il faut notamment avoir été assujetti au statut social pendant le trimestre de la faillite et les trois trimestres précédents, et ne pas avoir été condamné pénalement en lien avec la faillite. Le dirigeant d'une société faillie, affilié comme indépendant, peut aussi y prétendre. La demande doit être introduite au plus tard à la fin du deuxième trimestre qui suit celui de la faillite : pour un jugement prononcé en février, au plus tard le 30 septembre."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#faillite-personnelle",
+      "name": "La « faillite personnelle » existe-t-elle en Belgique ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, pas sous ce nom. Le droit belge connaît la faillite de l'entreprise (article XX.99 du CDE), y compris de l'indépendant en personne physique, qui répond alors avec tout son patrimoine. Un particulier qui n'exerce aucune activité indépendante ne peut pas être déclaré en faillite : il relève du règlement collectif de dettes. Le dirigeant d'une société en faillite n'est pas lui-même en faillite."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#excusabilite",
+      "name": "Qu'est-ce que l'excusabilité du failli ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C'était, dans la loi du 8 août 1997, la décision du tribunal qui libérait le failli personne physique « malheureux et de bonne foi » du solde de ses dettes. Pour les faillites ouvertes depuis le 1er mai 2018, elle est remplacée par l'effacement des dettes (article XX.173 du CDE)."
       }
     },
     {
