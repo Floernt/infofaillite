@@ -1,5 +1,5 @@
 ---
-title: "Interdiction de gérer : appel prolongé à l'étranger"
+title: 'Interdiction de gérer : appel prolongé à l''étranger'
 date: '2026-12-09'
 type: jurisprudence
 source:
@@ -7,21 +7,24 @@ source:
   date: '2026-07-09'
   reference: arrêt n° 85/2026
   lien: https://fr.const-court.be/public/f/2026/2026-085f.pdf
-themes: [interdiction-gerer, delais]
+themes:
+- interdiction-gerer
+- delais
 articles_cde:
 - XX.3
 - XX.229
 - XX.232
-resume: >-
-  Le dirigeant qui vit à l'étranger et qui est condamné par défaut à une interdiction
+resume: Le dirigeant qui vit à l'étranger et qui est condamné par défaut à une interdiction
   de gérer sur la base de l'article XX.229 doit pouvoir bénéficier de la prolongation
   du délai d'appel prévue à l'article 55 du Code judiciaire (15, 30 ou 80 jours).
   La Cour constitutionnelle juge que l'article XX.3, alinéa 2, qui l'écarte, viole
   les articles 10 et 11 de la Constitution.
-description: 'Cour constitutionnelle, arrêt 85/2026 : délai d''appel prolongé pour l''interdiction de gérer prononcée par défaut contre une personne à l''étranger.'
+description: 'Cour constitutionnelle, arrêt 85/2026 : délai d''appel prolongé pour
+  l''interdiction de gérer prononcée par défaut contre une personne à l''étranger.'
 keywords: interdiction de gérer appel étranger, article XX.3 alinéa 2, article XX.229,
   article XX.232, article 55 Code judiciaire, délai d'appel interdiction professionnelle,
   Cour constitutionnelle 85/2026
+updated: '2026-12-09'
 ---
 # Interdiction de gérer jugée par défaut : la Cour constitutionnelle prolonge le délai d'appel de celui qui vit à l'étranger
 
@@ -53,7 +56,7 @@ Mais elle estime que cet objectif ne justifie pas le même traitement pour l'int
 1. la condamnation à l'interdiction est indépendante de la liquidation de la faillite et ne peut être prononcée qu'après la déclaration de faillite : prolonger le délai ne retarde pas la liquidation ;
 2. former un recours depuis l'étranger est plus difficile, et la prolongation de plein droit de l'article 55 vise précisément cette difficulté ;
 3. quand l'interdiction produit déjà ses effets avant la fin du délai d'un mois, la prolonger ne compromet pas l'objectif d'éviter que la personne condamnée contribue à la faillite d'une autre société ;
-4. la personne condamnée par défaut n'a pas d'autre recours ordinaire : l'opposition n'est ouverte qu'contre un jugement par défaut rendu en dernier ressort (article 1047, alinéa 1er, du Code judiciaire).
+4. la personne condamnée par défaut n'a pas d'autre recours ordinaire : l'opposition n'est ouverte que contre un jugement par défaut rendu en dernier ressort (article 1047, alinéa 1er, du Code judiciaire).
 
 La Cour conclut que la règle produit des effets disproportionnés à l'égard de la personne condamnée par défaut, et dit pour droit que l'article XX.3, alinéa 2, viole les articles 10 et 11 de la Constitution en ce qu'il écarte l'article 55 du Code judiciaire pour l'appel formé sur la base de l'article XX.232.
 

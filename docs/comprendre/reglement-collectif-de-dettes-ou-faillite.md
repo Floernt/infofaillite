@@ -6,7 +6,7 @@ keywords: règlement collectif de dettes, règlement collectif de dettes ou fail
   règlement collectif de dettes indépendant, médiation de dettes, médiateur de dettes,
   faillite personne physique, effacement des dettes
 published: '2026-11-30'
-updated: '2026-12-04'
+updated: '2026-12-09'
 public:
 - independant
 ---

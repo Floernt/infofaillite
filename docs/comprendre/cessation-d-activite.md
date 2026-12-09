@@ -8,7 +8,7 @@ keywords: cessation d'activité, cessation d'activité faillite, cessation d'act
 published: '2026-12-03'
 public:
 - independant
-updated: '2026-12-03'
+updated: '2026-12-09'
 ---
 # Cessation d'activité ou faillite : que faire quand l'indépendant a des dettes ?
 

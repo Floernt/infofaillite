@@ -1,6 +1,7 @@
 ---
 title: 'Faillite personnelle en Belgique : existe-t-elle ?'
-description: 'Faillite personnelle en Belgique : le terme n''existe pas dans la loi. Qui peut être déclaré en faillite, particulier, dirigeant, patrimoine privé.'
+description: 'Faillite personnelle en Belgique : le terme n''existe pas dans la loi.
+  Qui peut être déclaré en faillite, particulier, dirigeant, patrimoine privé.'
 keywords: faillite personnelle belgique, faillite personnelle, faillite personne physique,
   faillite particulier belgique, faillite personnelle particulier, un particulier
   peut-il faire faillite, faillite indépendant personne physique, patrimoine privé
@@ -9,6 +10,7 @@ published: '2026-12-09'
 public:
 - independant
 - dirigeant
+updated: '2026-12-09'
 ---
 # Faillite personnelle en Belgique : le terme existe-t-il, et qui peut faire faillite ?
 

@@ -1,12 +1,14 @@
 ---
 title: 'Excusabilité du failli : ancien régime et effacement'
-description: 'Excusabilité du failli en Belgique : conditions et effets sous la loi de 1997, remplacée par l''effacement des dettes le 1er mai 2018.'
+description: 'Excusabilité du failli en Belgique : conditions et effets sous la loi
+  de 1997, remplacée par l''effacement des dettes le 1er mai 2018.'
 keywords: excusabilité du failli, excusabilité faillite, faillite excusabilité, excusabilité
   effacement, excusabilité belgique, failli excusable, article 80 loi sur les faillites,
   malheureux et de bonne foi, effacement des dettes
 published: '2026-12-09'
 public:
 - independant
+updated: '2026-12-09'
 ---
 # Excusabilité du failli : ce que c'était et ce qui l'a remplacée
 

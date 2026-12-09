@@ -10,7 +10,7 @@ published: '2026-12-03'
 public:
 - independant
 - dirigeant
-updated: '2026-12-03'
+updated: '2026-12-09'
 ---
 # Nouvelle loi sur les faillites en Belgique : qu'est-ce qui a changé ?
 
