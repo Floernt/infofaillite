@@ -60,5 +60,6 @@ Une condamnation pénale ne protège donc pas un dirigeant d'une procédure d'in
 
 ## Sur le même thème
 
+- [Interdiction de gérer : appel prolongé à l'étranger](2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md) — jurisprudence, 9 décembre 2026
 - [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 <!-- actualites:auto:end -->

@@ -14,6 +14,18 @@ Vous pouvez aussi [parcourir les notes par thème](themes.md).
 <!-- actualites:auto:start -->
 ## 2026
 
+<div class="ifa-note" data-type="jurisprudence" data-themes="interdiction-gerer delais" markdown>
+
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-note__meta">Publiée le 9 décembre 2026 · Cour constitutionnelle, 9 juillet 2026</span>
+
+### [Interdiction de gérer : appel prolongé à l'étranger](2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
+
+Le dirigeant qui vit à l'étranger et qui est condamné par défaut à une interdiction de gérer sur la base de l'article XX.229 doit pouvoir bénéficier de la prolongation du délai d'appel prévue à l'article 55 du Code judiciaire (15, 30 ou 80 jours). La Cour constitutionnelle juge que l'article XX.3, alinéa 2, qui l'écarte, viole les articles 10 et 11 de la Constitution.
+
+[Interdiction de gérer](themes.md#interdiction-gerer){ .ifa-tag } [Délais de procédure](themes.md#delais){ .ifa-tag }
+
+</div>
+
 <div class="ifa-note" data-type="pratique" data-themes="conditions-faillite travailleurs" markdown>
 
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-note__meta">Publiée le 6 décembre 2026 · Statbel, « Octobre 2026 : 1.130 faillites », 13 novembre 2026</span>

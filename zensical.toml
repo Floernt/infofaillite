@@ -56,7 +56,9 @@ nav = [
   { "Je suis en faillite" = [
     "faillis/README.md",
     { "Indépendant en nom propre" = [
+      { "Faillite personnelle ?" = "faillis/faillite-personnelle.md" },
       { "Effacement des dettes" = "faillis/effacement.md" },
+      { "Excusabilité du failli" = "faillis/excusabilite-du-failli.md" },
     ] },
     { "Dirigeant de société" = [
       { "Votre société en faillite" = "faillis/societe-en-faillite.md" },

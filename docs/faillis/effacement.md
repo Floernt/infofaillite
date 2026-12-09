@@ -141,6 +141,9 @@ La réponse tient en deux mots : collaboration et transparence. Coopérez active
 
 ---
 
+!!! note "Faillite ancienne ?"
+    Avant le 1er mai 2018, c'était l'excusabilité, prononcée par le tribunal, qui libérait le failli : voir [l'excusabilité du failli](excusabilite-du-failli.md). Pour savoir qui peut faire faillite à titre personnel, voir [faillite personnelle en Belgique](faillite-personnelle.md).
+
 ## Ce que l'effacement change concrètement
 
 Après l'effacement, aucun créancier ne peut plus vous réclamer les dettes concernées ni initier de nouvelles poursuites à ce titre. Vos revenus futurs ne peuvent plus être saisis pour ces dettes anciennes. Vous retrouvez la capacité d'emprunter — même si, dans les faits, les établissements financiers tiennent souvent compte de votre historique lors de l'examen d'une demande de crédit.

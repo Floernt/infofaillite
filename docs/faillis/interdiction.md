@@ -107,6 +107,7 @@ Une interdiction qui plane sur votre dossier, une réhabilitation que vous envis
 - [Vos obligations légales envers le curateur](obligations.md)
 - [L'effacement automatique des dettes à la clôture](effacement.md)
 - [Reprendre une activité malgré l'interdiction de gérer](reprendre-activite.md)
+- [Appel d'une interdiction jugée par défaut : délai prolongé pour l'appelant à l'étranger (Cour constitutionnelle, 9 juillet 2026)](../actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
 - [Le registre JustBan](https://www.juridat.be)
 
 <!-- actualites:auto:start -->
@@ -115,6 +116,11 @@ Une interdiction qui plane sur votre dossier, une réhabilitation que vous envis
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">09.07.2026 · Cour constitutionnelle</span>
+
+[Interdiction de gérer : appel prolongé à l'étranger](../actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
 

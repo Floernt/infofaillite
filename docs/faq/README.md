@@ -847,6 +847,24 @@ Il faut notamment avoir été assujetti au statut social pendant le trimestre de
 
 </details>
 
+<details class="ifa-faq" id="faillite-personnelle" data-profils="independant dirigeant" markdown>
+<summary>La « faillite personnelle » existe-t-elle en Belgique ?</summary>
+
+Non, pas sous ce nom. Le droit belge connaît la faillite de l'entreprise (article XX.99 du CDE), y compris de l'indépendant en personne physique, qui répond alors avec tout son patrimoine. Un particulier qui n'exerce aucune activité indépendante ne peut pas être déclaré en faillite : il relève du règlement collectif de dettes. Le dirigeant d'une société en faillite n'est pas lui-même en faillite.
+
+[Pour aller plus loin : faillite personnelle en Belgique](../faillis/faillite-personnelle.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="excusabilite" data-profils="independant creancier" markdown>
+<summary>Qu'est-ce que l'excusabilité du failli ?</summary>
+
+C'était, dans la loi du 8 août 1997, la décision du tribunal qui libérait le failli personne physique « malheureux et de bonne foi » du solde de ses dettes. Pour les faillites ouvertes depuis le 1er mai 2018, elle est remplacée par l'effacement des dettes (article XX.173 du CDE).
+
+[Pour aller plus loin : l'excusabilité du failli](../faillis/excusabilite-du-failli.md){ .ifa-more }
+
+</details>
+
 ## La clôture { #cloture }
 
 <details class="ifa-faq" id="comment-faillite-se-termine" data-profils="independant dirigeant creancier" markdown>

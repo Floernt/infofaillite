@@ -121,6 +121,7 @@ L'indépendant en activité n'a pas accès au règlement collectif. La négociat
 ## Pour aller plus loin
 
 - [L'effacement des dettes](../faillis/effacement.md)
+- [Faillite personnelle en Belgique : le terme existe-t-il ?](../faillis/faillite-personnelle.md)
 - [Qu'est-ce qu'une faillite ?](definition-faillite.md)
 - [Les alternatives à la faillite](procedures-alternatives.md)
 - [Les dettes avant la faillite : saisies et recouvrement](dettes-avant-faillite.md)

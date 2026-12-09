@@ -54,6 +54,11 @@ Pour le tableau complet de tous les délais, consultez [les délais importants �
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">09.07.2026 · Cour constitutionnelle</span>
+
+[Interdiction de gérer : appel prolongé à l'étranger](../actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">27.11.2025 · Cour constitutionnelle</span>
 
 [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](../actualites/2026-11-19-publication-moniteur-voies-de-recours.md)
