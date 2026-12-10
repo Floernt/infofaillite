@@ -160,6 +160,11 @@ Le point de départ (dies a quo) est généralement le jour du jugement ou de la
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">01.09.2026 · INASTI, « Je suis obligé d'interrompre mon activité ou de l'arrêter à cause de difficultés économiques. Et maintenant? »</span>
+
+[En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](actualites/2026-12-10-droit-passerelle-faillite-2026.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">09.07.2026 · Cour constitutionnelle</span>
 
 [Interdiction de gérer : appel prolongé à l'étranger](actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)

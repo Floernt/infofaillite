@@ -14,6 +14,18 @@ Vous pouvez aussi [parcourir les notes par thème](themes.md).
 <!-- actualites:auto:start -->
 ## 2026
 
+<div class="ifa-note" data-type="pratique" data-themes="reprise-activite droits-failli delais" markdown>
+
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-note__meta">Publiée le 10 décembre 2026 · INASTI, « Je suis obligé d'interrompre mon activité ou de l'arrêter à cause de difficultés économiques. Et maintenant? », 1 septembre 2026</span>
+
+### [En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](2026-12-10-droit-passerelle-faillite-2026.md)
+
+Le droit passerelle verse à l'indépendant failli 1.704,40 euros par mois, ou 2.128,11 euros avec charge de famille, pendant douze mois au maximum, avec le maintien de ses droits en soins de santé. La demande doit être introduite avant la fin du deuxième trimestre qui suit la faillite.
+
+[Reprise d'activité](themes.md#reprise-activite){ .ifa-tag } [Droits du failli](themes.md#droits-failli){ .ifa-tag } [Délais de procédure](themes.md#delais){ .ifa-tag }
+
+</div>
+
 <div class="ifa-note" data-type="jurisprudence" data-themes="interdiction-gerer delais" markdown>
 
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-note__meta">Publiée le 9 décembre 2026 · Cour constitutionnelle, 9 juillet 2026</span>
