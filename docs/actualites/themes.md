@@ -3,7 +3,7 @@ description: Les actualités du droit belge de la faillite classées par thème 
   créances, curateur, interdiction de gérer, période suspecte
 keywords: faillite belgique thèmes, jurisprudence effacement dettes, actualité déclaration
   de créance, interdiction de gérer jurisprudence
-updated: '2026-12-09'
+updated: '2026-12-10'
 ---
 # Les actualités par thème
 
@@ -100,6 +100,12 @@ Dans le guide : [Vos obligations légales en tant que failli](../faillis/obligat
 - [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
 
+## Droits du failli { #droits-failli }
+
+Dans le guide : [Vos droits pendant la procédure de faillite](../faillis/droits.md)
+
+- [En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](2026-12-10-droit-passerelle-faillite-2026.md) — pratique, 10 décembre 2026
+
 ## Interdiction de gérer { #interdiction-gerer }
 
 Dans le guide : [L'interdiction de gérer](../faillis/interdiction.md)
@@ -107,6 +113,12 @@ Dans le guide : [L'interdiction de gérer](../faillis/interdiction.md)
 - [Interdiction de gérer : appel prolongé à l'étranger](2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md) — jurisprudence, 9 décembre 2026
 - [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 - [Interdiction professionnelle après faillite : une condamnation pénale antérieure n'empêche pas le tribunal de l'entreprise de sanctionner le dirigeant](2026-10-28-interdiction-non-bis-in-idem-condamnation-penale.md) — jurisprudence, 28 octobre 2026
+
+## Reprise d'activité { #reprise-activite }
+
+Dans le guide : [Reprendre une activité après votre faillite](../faillis/reprendre-activite.md)
+
+- [En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](2026-12-10-droit-passerelle-faillite-2026.md) — pratique, 10 décembre 2026
 
 ## Réorganisation judiciaire, pre-pack et dissolution judiciaire { #reorganisation-judiciaire }
 
@@ -119,6 +131,7 @@ Dans le guide : [Les procédures alternatives à la faillite](../comprendre/proc
 
 Dans le guide : [Les délais importants à ne pas manquer](../delais.md) · [Le déroulement chronologique de la faillite](../comprendre/deroulement-chronologique.md)
 
+- [En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](2026-12-10-droit-passerelle-faillite-2026.md) — pratique, 10 décembre 2026
 - [Interdiction de gérer : appel prolongé à l'étranger](2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md) — jurisprudence, 9 décembre 2026
 - [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](2026-11-19-publication-moniteur-voies-de-recours.md) — jurisprudence, 19 novembre 2026
 

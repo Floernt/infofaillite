@@ -4,7 +4,7 @@ description: Reprendre une activité après faillite - Droits, restrictions, dro
 keywords: travailler après faillite, reprendre activité faillite, droit passerelle
   belgique, créer entreprise après faillite, salarié failli
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-10'
 public:
 - independant
 - dirigeant
@@ -85,3 +85,21 @@ Le gérant ou l'administrateur d'une société faillie, affilié au statut socia
 - [FOREM](https://www.leforem.be) — formation et emploi, Wallonie
 - [L'interdiction de gérer et comment l'éviter](interdiction.md)
 - [L'effacement automatique des dettes à la clôture](effacement.md)
+
+<!-- actualites:auto:start -->
+<div class="ifa-related" markdown>
+
+## Actualités liées
+
+<div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">01.09.2026 · INASTI, « Je suis obligé d'interrompre mon activité ou de l'arrêter à cause de difficultés économiques. Et maintenant? »</span>
+
+[En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](../actualites/2026-12-10-droit-passerelle-faillite-2026.md)
+</div>
+</div>
+
+Toutes les notes sur : [Reprise d'activité](../actualites/themes.md#reprise-activite)
+
+</div>
+<!-- actualites:auto:end -->

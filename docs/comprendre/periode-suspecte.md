@@ -5,7 +5,7 @@ keywords: période suspecte faillite belgique, nullité actes faillite, paiement
   annulation, inopposabilité à la masse, actes suspects faillite, protection créanciers
   faillite
 published: '2026-03-06'
-updated: '2026-11-30'
+updated: '2026-12-10'
 ---
 # La période suspecte et les nullités en faillite
 
@@ -43,6 +43,8 @@ Ce n'est qu'une fois cette date fixée avant le jugement que s'ouvre la « péri
 Le Livre XX réserve toutefois une voie distincte, que l'on rattache à l'action paulienne. L'article XX.114 dispose : « Tous actes ou paiements faits en fraude des créanciers sont inopposables, quelle que soit la date à laquelle ils ont eu lieu. » Le curateur peut donc faire écarter un acte frauduleux **indépendamment du moment où il a été posé**, et sans qu'il soit nécessaire d'obtenir au préalable le report de la date de cessation de paiement. Cette voie vise typiquement les opérations d'organisation frauduleuse d'insolvabilité — transferts à des proches, montages destinés à mettre des actifs à l'abri — commises avant toute période suspecte ou en dehors de ses bornes.
 
 C'est cependant **une voie exigeante** : le curateur doit prouver la fraude. Le texte ne la définit pas. La jurisprudence et la doctrine, dans le prolongement de l'action paulienne du droit civil, exigent en règle que le débiteur ait eu conscience du préjudice causé à ses créanciers et, pour les actes à titre onéreux, que le tiers cocontractant ait participé à cette fraude ou en ait eu connaissance. Cette charge probatoire est sensiblement plus lourde que pour l'article XX.111, où il suffit de démontrer que l'acte tombe dans une catégorie visée par la loi. En pratique, l'article XX.114 sert surtout lorsque la période suspecte ne suffit pas — soit parce que l'acte est antérieur de plusieurs années à la faillite, soit parce qu'aucun report n'a pu être obtenu.
+
+L'action paulienne du droit civil, ses conditions et ses effets en dehors de la faillite sont détaillés dans [l'action paulienne en droit belge](../creanciers/action-paulienne.md).
 
 ---
 

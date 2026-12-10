@@ -59,6 +59,7 @@ nav = [
       { "Faillite personnelle ?" = "faillis/faillite-personnelle.md" },
       { "Effacement des dettes" = "faillis/effacement.md" },
       { "Excusabilité du failli" = "faillis/excusabilite-du-failli.md" },
+      { "Maison insaisissable" = "faillis/declaration-d-insaisissabilite.md" },
     ] },
     { "Dirigeant de société" = [
       { "Votre société en faillite" = "faillis/societe-en-faillite.md" },
@@ -84,6 +85,7 @@ nav = [
     { "Vos droits" = "creanciers/droits-specifiques.md" },
     { "Créanciers par catégorie" = "creanciers/creanciers-categories.md" },
     { "Reconnaissance de dette" = "creanciers/reconnaissance-de-dette.md" },
+    { "Action paulienne" = "creanciers/action-paulienne.md" },
     { "Vérifier une faillite" = "creanciers/savoir-si-une-entreprise-est-en-faillite.md" },
     { "Fonds de fermeture" = "creanciers/fonds-de-fermeture-des-entreprises.md" },
   ] },

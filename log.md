@@ -6,6 +6,16 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-12-10] seo | Deux pages de fond : déclaration d'insaisissabilité et faillite, action paulienne
+
+Sujets choisis sur données le 10/12 (côté FH : Ubersuggest BE locId 2056 fr, sans rafraîchissement ; Google Trends BE 12 mois ancré sur « faillite » = moyenne 41,2 ; Search Console 3 mois : aucune impression sur ces requêtes ; première page google.be lue dans Chrome). La longue traîne « faillite + X » est épuisée (tout à 10-20/mois) : les deux sujets sont voisins, sans page dédiée sur le site. Droit lu sur Justel et Juportal le 10/12. Passe anti-IA et relecture, zéro tiret cadratin.
+
+- `faillis/declaration-d-insaisissabilite` (nouvelle) : « déclaration d'insaisissabilité » Ubersuggest 70/mois, difficulté 18, stable (40-140) ; Trends ≈ 0 contre « faillite », « insaisissable » 2,25 points. Première page : aperçu IA (notaire.be), notaire.be (546 mots, sans prix ni jurisprudence), Trigone, barreau de Liège-Huy, Wikipédia, elegis. Apports : loi du 25 avril 2007 (numac 2007201376), articles 72 à 82 lus en version consolidée ; Cass., 19 mars 2026, F.24.0073.N (ECLI:BE:CASS:2026:ARR.20260319.1N.7) : l'IPP est une dette mixte, la déclaration ne lui est pas opposable, affaire opposant la faillie à son curateur ; article 78, alinéa 2 (le curateur ne peut pas renoncer) ; XX.110, § 3 (l'immeuble n'est pas exclu de l'actif) ; règle des 30 % ; 500 euros (article 82) ; exemple chiffré.
+- `creanciers/action-paulienne` (nouvelle) : « action paulienne » Ubersuggest 110/mois, difficulté 18, stable (40-170) ; Trends 0,09 point. Première page : aperçu IA, dictionnaire juridique, actualitesdroitbelge (2016, ancien article 1167), ULiège (2008), Dalloz, Wikipédia, sites français. Apports : article 5.243 du Code civil (livre 5, numac 2022A32058) et 5.242 (action oblique) ; article 64 de la loi du 28 avril 2022 (droit transitoire) ; CDE XX.105, XX.111, XX.112, XX.114 ; tableau action oblique / paulienne ; renvoi à la note du 28/10 (Entr. fr. Bruxelles, 10/09/2025).
+- Maillage : menu (Indépendant en nom propre, Je suis créancier), grilles des deux rubriques, FAQ (+2, 77 questions ; réponse « Le failli perd-il tout, y compris son logement ? » précisée), glossaire (« Insaisissable »), llms.txt, liens entrants depuis dessaisissement, periode-suspecte, faillite-personnelle.
+- `build_actualites.py` relancé : la note de Florian du 10/12 (droit passerelle) est parue, blocs « Actualités liées » régénérés ; ses notes (passées et programmées) remises à l'identique avant commit.
+- Encadrés d'expérience de l'avocat : non insérés (rien d'inventé).
+
 ## [2026-12-09] seo | Deux pages de fond (faillite personnelle, excusabilité) et une actualité (C. const. 85/2026)
 
 Sujets choisis sur données le 09/12 (côté FH : Search Console 3 mois lue dans Chrome, Ubersuggest BE locId 2056 fr relevé le 09/12, Google Trends BE ancré sur « faillite » = moyenne 40, première page google.be lue dans Chrome). Droit lu sur Justel le 09/12 (CDE, loi du 11 août 2017) et dans les arrêts de la Cour constitutionnelle. Marché très petit : Trends ne distingue pas ces requêtes de zéro, la demande est prouvée par Search Console.

@@ -4,7 +4,7 @@ description: Glossaire de la faillite en Belgique - Définitions simples de tous
 keywords: glossaire faillite, termes juridiques faillite belgique, définitions faillite,
   vocabulaire insolvabilité belgique
 published: '2026-03-05'
-updated: '2026-12-09'
+updated: '2026-12-10'
 ---
 # Glossaire de la faillite
 
@@ -110,7 +110,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 ## I
 
-**Insaisissable** — Bien que la loi soustrait à la saisie et qui n'entre donc pas dans la masse faillie : vêtements, literie, mobilier strictement indispensable, outils nécessaires à l'exercice de la profession dans la limite d'un seuil de valeur. La liste figure aux articles 1408 à 1412 du Code judiciaire. Pour les revenus, voir *Quotité insaisissable*.
+**Insaisissable** — Bien que la loi soustrait à la saisie et qui n'entre donc pas dans la masse faillie : vêtements, literie, mobilier strictement indispensable, outils nécessaires à l'exercice de la profession dans la limite d'un seuil de valeur. La liste figure aux articles 1408 à 1412 du Code judiciaire. Pour les revenus, voir *Quotité insaisissable*. La résidence principale de l'indépendant peut en outre être protégée contre certains créanciers par une [déclaration d'insaisissabilité](faillis/declaration-d-insaisissabilite.md) faite devant notaire.
 
 **Insuffisance d'actif** — Situation où la valeur des biens du failli est insuffisante pour couvrir les frais de procédure et les honoraires du curateur. C'est le cas dans environ 70 % des faillites. Elle conduit à une clôture rapide, sans paiement aux créanciers chirographaires.
 

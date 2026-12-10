@@ -37,6 +37,7 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Interdiction de gérer : https://infofaillite.be/faillis/interdiction/
   - Faillite personnelle en Belgique (le terme n'existe pas, qui peut faire faillite, particulier, dirigeant, patrimoine) : https://infofaillite.be/faillis/faillite-personnelle/
   - Excusabilité du failli (ancien régime de la loi de 1997, remplacé par l'effacement le 1er mai 2018) : https://infofaillite.be/faillis/excusabilite-du-failli/
+  - Déclaration d'insaisissabilité de la résidence principale (loi du 25 avril 2007, dettes couvertes, IPP dette mixte selon Cass. 19 mars 2026, effets dans la faillite, curateur) : https://infofaillite.be/faillis/declaration-d-insaisissabilite/
 - Je suis créancier : https://infofaillite.be/creanciers/
   - Déclarer une créance : https://infofaillite.be/creanciers/declarer-creance/
   - Sûretés et cautions : https://infofaillite.be/creanciers/suretes-cautions/
@@ -46,6 +47,7 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Qu'est-ce qu'une créance (définition en droit belge, créance certaine, liquide et exigible, prescription) : https://infofaillite.be/creanciers/creance/
   - Reconnaissance de dette (validité en Belgique, prescription, faillite du débiteur) : https://infofaillite.be/creanciers/reconnaissance-de-dette/
   - Mise en demeure (forme, délai, intérêts, mentions de l'article 2244, rappel au consommateur, débiteur en faillite, mise en demeure du curateur) : https://infofaillite.be/creanciers/mise-en-demeure/
+  - Action paulienne (article 5.243 du Code civil, conditions, effets, action oblique, article XX.114 en faillite) : https://infofaillite.be/creanciers/action-paulienne/
 - Comprendre la procédure : https://infofaillite.be/comprendre/
   - Définition de la faillite : https://infofaillite.be/comprendre/definition-faillite/
   - La loi sur les faillites et ses réformes (2018, 2023, 2026) : https://infofaillite.be/comprendre/loi-sur-les-faillites/
