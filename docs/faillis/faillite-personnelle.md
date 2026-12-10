@@ -113,7 +113,7 @@ Un intéressé, y compris le curateur ou le ministère public, peut demander que
 
 **Un particulier peut-il être déclaré en faillite ?** Non, sauf s'il exerce une activité à titre indépendant. Il peut recourir au règlement collectif de dettes.
 
-**Perd-on sa maison en faillite personnelle ?** Pour un indépendant en nom propre, la maison fait en principe partie de la masse et peut être vendue si elle est saisissable. Pour le dirigeant d'une société, elle n'est pas dans la masse de la société, sauf engagement personnel (caution, hypothèque).
+**Perd-on sa maison en faillite personnelle ?** Pour un indépendant en nom propre, la maison fait en principe partie de la masse et peut être vendue si elle est saisissable. Une [déclaration d'insaisissabilité](declaration-d-insaisissabilite.md) la protège contre les dettes professionnelles nées après sa transcription, pas contre les autres. Pour le dirigeant d'une société, elle n'est pas dans la masse de la société, sauf engagement personnel (caution, hypothèque).
 
 **Peut-on faire faillite après avoir arrêté son activité ?** Oui, si la cessation des paiements remonte à l'époque de l'activité (article XX.99).
 

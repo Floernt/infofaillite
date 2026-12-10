@@ -23,6 +23,7 @@ Votre client, locataire ou partenaire commercial a été déclaré en faillite ?
 [**Paiement des dividendes** Quand et combien vous serez payé, selon votre rang.](paiement-dividendes.md){ .ifa-subtile }
 [**Créanciers par catégorie** Travailleurs, fisc, ONSS, bailleur, fournisseurs.](creanciers-categories.md){ .ifa-subtile }
 [**Reconnaissance de dette** Validité en Belgique, prescription, impayé et faillite du débiteur.](reconnaissance-de-dette.md){ .ifa-subtile }
+[**Action paulienne** Attaquer l'acte par lequel votre débiteur a organisé son insolvabilité.](action-paulienne.md){ .ifa-subtile }
 [**Vérifier une faillite** BCE, Moniteur belge et Regsol : savoir si votre débiteur est en faillite.](savoir-si-une-entreprise-est-en-faillite.md){ .ifa-subtile }
 [**Fonds de fermeture** Ce que le FFE paie aux travailleurs, plafonds et démarches.](fonds-de-fermeture-des-entreprises.md){ .ifa-subtile }
 </div>

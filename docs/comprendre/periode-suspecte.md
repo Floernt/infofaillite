@@ -44,6 +44,8 @@ Le Livre XX réserve toutefois une voie distincte, que l'on rattache à l'action
 
 C'est cependant **une voie exigeante** : le curateur doit prouver la fraude. Le texte ne la définit pas. La jurisprudence et la doctrine, dans le prolongement de l'action paulienne du droit civil, exigent en règle que le débiteur ait eu conscience du préjudice causé à ses créanciers et, pour les actes à titre onéreux, que le tiers cocontractant ait participé à cette fraude ou en ait eu connaissance. Cette charge probatoire est sensiblement plus lourde que pour l'article XX.111, où il suffit de démontrer que l'acte tombe dans une catégorie visée par la loi. En pratique, l'article XX.114 sert surtout lorsque la période suspecte ne suffit pas — soit parce que l'acte est antérieur de plusieurs années à la faillite, soit parce qu'aucun report n'a pu être obtenu.
 
+L'action paulienne du droit civil, ses conditions et ses effets en dehors de la faillite sont détaillés dans [l'action paulienne en droit belge](../creanciers/action-paulienne.md).
+
 ---
 
 ## Les nullités de plein droit

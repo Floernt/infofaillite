@@ -403,6 +403,15 @@ Elle prouve la créance, mais ne donne ni priorité ni droit de saisir. Dès le 
 
 </details>
 
+<details class="ifa-faq" id="action-paulienne" data-profils="creancier" markdown>
+<summary>Qu'est-ce que l'action paulienne ?</summary>
+
+L'action par laquelle un créancier fait déclarer inopposable à son égard un acte de son débiteur accompli en fraude de ses droits, par exemple la donation d'un immeuble à un proche (article 5.243 du Code civil, en vigueur depuis le 1er janvier 2023). Sa créance doit être née avant l'acte ; pour un acte à titre onéreux, il doit aussi prouver que le tiers savait ou devait savoir qu'il nuisait aux créanciers. L'acte reste valable entre les parties. Si le débiteur est en faillite, c'est l'article XX.114 du CDE qui s'applique, au profit de la masse.
+
+[Pour aller plus loin : l'action paulienne en droit belge](../creanciers/action-paulienne.md){ .ifa-more }
+
+</details>
+
 <details class="ifa-faq" id="mise-en-demeure-debiteur-faillite" data-profils="creancier" markdown>
 <summary>Faut-il envoyer une mise en demeure à une entreprise en faillite ?</summary>
 
@@ -766,9 +775,20 @@ Pas tout. Pour un indépendant en personne physique, patrimoine privé et profes
 
 Restent hors de la masse les biens insaisissables (vêtements, literie, mobilier indispensable), les revenus et biens acquis après le jugement pour une cause postérieure, et les indemnités qui réparent un préjudice personnel (article XX.110, § 3, du CDE).
 
-L'indépendant qui a fait devant notaire une déclaration d'insaisissabilité de sa résidence principale, sur la base de la loi du 25 avril 2007, peut la protéger contre les créanciers professionnels dont la créance est née après cette déclaration. Sa portée dans la faillite mérite d'être vérifiée au cas par cas.
+L'indépendant qui a fait devant notaire une déclaration d'insaisissabilité de sa résidence principale, sur la base de la loi du 25 avril 2007, la protège contre les créanciers professionnels dont la créance est née après la transcription de cette déclaration. Elle survit à la faillite et le curateur ne peut pas y renoncer, mais elle ne joue pas contre les dettes privées, les dettes antérieures ni l'impôt des personnes physiques, dette mixte (Cass., 19 mars 2026).
 
 [Pour aller plus loin : le dessaisissement](../comprendre/dessaisissement.md){ .ifa-more }
+
+[Pour aller plus loin : la déclaration d'insaisissabilité et la faillite](../faillis/declaration-d-insaisissabilite.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="declaration-insaisissabilite-faillite" data-profils="independant dirigeant" markdown>
+<summary>La déclaration d'insaisissabilité protège-t-elle ma maison en cas de faillite ?</summary>
+
+En partie. La déclaration notariée de la loi du 25 avril 2007 continue à produire ses effets après la faillite, et le curateur ne peut pas y renoncer (articles 77 et 78). Elle n'écarte toutefois que les dettes professionnelles nées après sa transcription. Le curateur peut encore faire valoir sur la maison les dettes privées, les dettes antérieures, les dettes nées d'une infraction et les dettes mixtes, dont l'impôt des personnes physiques (Cass., 19 mars 2026, F.24.0073.N).
+
+[Pour aller plus loin : la déclaration d'insaisissabilité et la faillite](../faillis/declaration-d-insaisissabilite.md){ .ifa-more }
 
 </details>
 

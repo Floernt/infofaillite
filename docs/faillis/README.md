@@ -54,6 +54,7 @@ Que la faillite vise votre entreprise individuelle ou votre société, certaines
 [**L'interdiction de gérer** Quand elle est prononcée, combien de temps elle dure.](interdiction.md){ .ifa-subtile }
 [**Faillite personnelle ?** Le terme n'existe pas en Belgique : qui peut faire faillite.](faillite-personnelle.md){ .ifa-subtile }
 [**Excusabilité du failli** L'ancien régime, remplacé par l'effacement en 2018.](excusabilite-du-failli.md){ .ifa-subtile }
+[**Déclaration d'insaisissabilité** Ce qu'elle protège de votre maison, y compris en faillite.](declaration-d-insaisissabilite.md){ .ifa-subtile }
 </div>
 
 ---

@@ -80,7 +80,7 @@ Le dessaisissement prend fin avec le jugement de clôture de la faillite. À ce 
 
 **Puis-je hériter pendant ma faillite ?** Un héritage ouvert avant le jugement de faillite entre en principe dans la masse. Un héritage ouvert après le jugement vous appartient personnellement, mais des discussions juridiques sont possibles selon les circonstances. En cas de doute, consultez un avocat.
 
-**Le curateur peut-il vendre ma résidence principale ?** Oui, en principe, si elle est saisissable. La protection de la résidence principale dans le cadre de la faillite est possible dans des conditions très strictes, mais reste rare en pratique. Si vous êtes dans cette situation, consultez [vos droits pendant la procédure de faillite](../faillis/droits.md).
+**Le curateur peut-il vendre ma résidence principale ?** Oui, en principe, si elle est saisissable. La protection de la résidence principale dans le cadre de la faillite est possible dans des conditions très strictes, mais reste rare en pratique. Si vous êtes dans cette situation, consultez [vos droits pendant la procédure de faillite](../faillis/droits.md). Une déclaration d'insaisissabilité faite devant notaire survit à la faillite, mais ne vous protège que contre les dettes professionnelles nées après sa transcription : voir [la déclaration d'insaisissabilité et la faillite](../faillis/declaration-d-insaisissabilite.md).
 
 ---
 
