@@ -6,7 +6,7 @@ description: 'Info faillites en Belgique : le guide clair de la faillite pour fa
 keywords: info faillites, faillites info, faillite belgique, faillites belgique, insolvabilité
   belgique, faillis droits obligations, créanciers faillite, curateur faillite, dessaisissement,
   effacement dettes, déclaration créance, tribunal entreprise
-updated: '2026-12-09'
+updated: '2026-12-10'
 template: home.html
 hide:
 - navigation

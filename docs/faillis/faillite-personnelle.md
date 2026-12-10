@@ -10,7 +10,7 @@ published: '2026-12-09'
 public:
 - independant
 - dirigeant
-updated: '2026-12-09'
+updated: '2026-12-10'
 ---
 # Faillite personnelle en Belgique : le terme existe-t-il, et qui peut faire faillite ?
 

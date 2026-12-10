@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-09'
+updated: '2026-12-10'
 ---
 # Questions fréquentes sur la faillite
 
@@ -1216,6 +1216,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
     },
     {
       "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#action-paulienne",
+      "name": "Qu'est-ce que l'action paulienne ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'action par laquelle un créancier fait déclarer inopposable à son égard un acte de son débiteur accompli en fraude de ses droits, par exemple la donation d'un immeuble à un proche (article 5.243 du Code civil, en vigueur depuis le 1er janvier 2023). Sa créance doit être née avant l'acte ; pour un acte à titre onéreux, il doit aussi prouver que le tiers savait ou devait savoir qu'il nuisait aux créanciers. L'acte reste valable entre les parties. Si le débiteur est en faillite, c'est l'article XX.114 du CDE qui s'applique, au profit de la masse."
+      }
+    },
+    {
+      "@type": "Question",
       "@id": "https://infofaillite.be/faq/#mise-en-demeure-debiteur-faillite",
       "name": "Faut-il envoyer une mise en demeure à une entreprise en faillite ?",
       "acceptedAnswer": {
@@ -1490,7 +1499,16 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "name": "Le failli perd-il tout, y compris son logement ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pas tout. Pour un indépendant en personne physique, patrimoine privé et professionnel ne forment qu'un : les biens existants au jour de la faillite, logement compris, entrent en principe dans la masse. Il en va de même des héritages et donations dont la cause est antérieure au jugement, même s'ils sont perçus après. Restent hors de la masse les biens insaisissables (vêtements, literie, mobilier indispensable), les revenus et biens acquis après le jugement pour une cause postérieure, et les indemnités qui réparent un préjudice personnel (article XX.110, § 3, du CDE). L'indépendant qui a fait devant notaire une déclaration d'insaisissabilité de sa résidence principale, sur la base de la loi du 25 avril 2007, peut la protéger contre les créanciers professionnels dont la créance est née après cette déclaration. Sa portée dans la faillite mérite d'être vérifiée au cas par cas."
+        "text": "Pas tout. Pour un indépendant en personne physique, patrimoine privé et professionnel ne forment qu'un : les biens existants au jour de la faillite, logement compris, entrent en principe dans la masse. Il en va de même des héritages et donations dont la cause est antérieure au jugement, même s'ils sont perçus après. Restent hors de la masse les biens insaisissables (vêtements, literie, mobilier indispensable), les revenus et biens acquis après le jugement pour une cause postérieure, et les indemnités qui réparent un préjudice personnel (article XX.110, § 3, du CDE). L'indépendant qui a fait devant notaire une déclaration d'insaisissabilité de sa résidence principale, sur la base de la loi du 25 avril 2007, la protège contre les créanciers professionnels dont la créance est née après la transcription de cette déclaration. Elle survit à la faillite et le curateur ne peut pas y renoncer, mais elle ne joue pas contre les dettes privées, les dettes antérieures ni l'impôt des personnes physiques, dette mixte (Cass., 19 mars 2026)."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#declaration-insaisissabilite-faillite",
+      "name": "La déclaration d'insaisissabilité protège-t-elle ma maison en cas de faillite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En partie. La déclaration notariée de la loi du 25 avril 2007 continue à produire ses effets après la faillite, et le curateur ne peut pas y renoncer (articles 77 et 78). Elle n'écarte toutefois que les dettes professionnelles nées après sa transcription. Le curateur peut encore faire valoir sur la maison les dettes privées, les dettes antérieures, les dettes nées d'une infraction et les dettes mixtes, dont l'impôt des personnes physiques (Cass., 19 mars 2026, F.24.0073.N)."
       }
     },
     {
