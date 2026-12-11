@@ -46,7 +46,7 @@ periode-suspecte:
 
 dettes-anterieures:
   label: Intérêts, saisies et suspension des poursuites
-  pages: [comprendre/dettes-avant-faillite.md]
+  pages: [comprendre/dettes-avant-faillite.md, creanciers/saisie-conservatoire.md]
 
 declaration-creance:
   label: Déclaration de créance

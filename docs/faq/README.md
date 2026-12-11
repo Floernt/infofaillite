@@ -509,6 +509,15 @@ La créance doit être déclarée dans la faillite, et c'est le curateur qui pai
 
 </details>
 
+<details class="ifa-faq" id="saisie-conservatoire-avant-faillite" data-profils="creancier" markdown>
+<summary>Puis-je bloquer les comptes de mon débiteur avant d'avoir un jugement ?</summary>
+
+Oui, par une saisie conservatoire, si la situation requiert célérité et si la créance est certaine, exigible et chiffrable au moins provisoirement (articles 1413 et 1415 du Code judiciaire). L'autorisation se demande par requête au juge des saisies, qui statue dans les huit jours. La saisie-arrêt sur compte bancaire peut aussi être pratiquée par huissier sur la base d'un titre authentique ou privé (article 1445). Elle vaut trois ans. Si le débiteur fait faillite avant le paiement, elle est suspendue (article XX.120 du CDE) et ne donne aucune priorité.
+
+[Pour aller plus loin : la saisie conservatoire en Belgique](../creanciers/saisie-conservatoire.md){ .ifa-more }
+
+</details>
+
 <details class="ifa-faq" id="creance-hypothecaire-declaration" data-profils="creancier" markdown>
 <summary>Ma créance est garantie par une hypothèque : dois-je quand même la déclarer ?</summary>
 
