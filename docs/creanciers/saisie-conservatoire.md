@@ -3,12 +3,13 @@ title: 'Saisie conservatoire en Belgique : conditions et durée'
 description: 'Saisie conservatoire en Belgique : conditions, requête au juge des saisies,
   saisie-arrêt sur compte bancaire, durée de trois ans, effet de la faillite.'
 keywords: saisie conservatoire, saisie conservatoire belgique, saisie-arrêt, saisie
-  arrêt conservatoire, saisie conservatoire compte bancaire, saisie conservatoire conditions,
-  saisie conservatoire durée, juge des saisies, requête unilatérale saisie, article 1413
-  code judiciaire, saisie conservatoire faillite, article XX.120
+  arrêt conservatoire, saisie conservatoire compte bancaire, saisie conservatoire
+  conditions, saisie conservatoire durée, juge des saisies, requête unilatérale saisie,
+  article 1413 code judiciaire, saisie conservatoire faillite, article XX.120
 published: '2026-12-11'
 public:
 - creancier
+updated: '2026-12-11'
 ---
 # Saisie conservatoire en Belgique : comment geler les biens de votre débiteur ?
 

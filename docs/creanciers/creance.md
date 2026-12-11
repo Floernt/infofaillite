@@ -6,7 +6,7 @@ keywords: créance, créance définition, créancier, débiteur, dette et créan
   impayée, créance certaine liquide et exigible, créance chirographaire, créance privilégiée,
   prescription créance belgique, cession de créance, recouvrement de créances belgique
 published: '2026-12-04'
-updated: '2026-12-06'
+updated: '2026-12-11'
 ---
 # Qu'est-ce qu'une créance en droit belge ?
 

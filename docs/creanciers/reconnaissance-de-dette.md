@@ -9,7 +9,7 @@ keywords: reconnaissance de dette, reconnaissance de dette belgique, reconnaissa
 published: '2026-12-04'
 public:
 - creancier
-updated: '2026-12-06'
+updated: '2026-12-11'
 ---
 # Reconnaissance de dette en Belgique : est-elle valable et que vaut-elle en cas de faillite ?
 
