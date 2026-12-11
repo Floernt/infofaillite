@@ -6,6 +6,15 @@ Journal chronologique, append-only. Chaque entrée commence par `## [YYYY-MM-DD]
 
 ---
 
+## [2026-12-11] seo | Page de fond : la saisie conservatoire en Belgique
+
+Sujet choisi sur données le 11/12 (côté FH : Ubersuggest BE locId 2056 vérifié, fr, sans rafraîchissement ; Google Trends BE 12 mois ancré sur « faillite » = moyenne 41, les deux requêtes ≈ 0 ; première page google.be lue dans Chrome). Grappe voisine de la faillite, sans page dédiée sur le site (inventaire du sitemap : 50 % au mieux, saisie-sur-salaire et dettes-avant-faillite). Droit lu sur Justel le 11/12. Passe anti-IA (script + relecture), zéro tiret cadratin.
+
+- `creanciers/saisie-conservatoire` (nouvelle) : « saisie conservatoire » Ubersuggest 70/mois, difficulté 18, stable (50-70) ; « saisie arrêt » 90/mois, difficulté 18, stable (70-140). Première page : aperçu IA (FSMA, actualitesdroitbelge, Justifit), Droits Quotidiens, service-public.fr et Légifrance (droit français), FSMA, KU Leuven (PDF), actualitesdroitbelge (2016), Justifit (2021), Legalstart, Litige.fr. Aucun ne traite la faillite du débiteur. Apports : Code judiciaire articles 1395, 1413 à 1420, 1424 à 1426, 1430, 1433, 1445, 1447 (3°, recherche des comptes bancaires depuis le 7/06/2024), 1451, 1452, 1456 à 1459, 1490, 1491, 1493 ; CDE XX.110, XX.111, 3°, XX.117, XX.120 (suspension de toutes les saisies), XX.121 ; tableau des formes de saisie, procédure en six étapes, exemple chiffré avec variante faillite.
+- Maillage : menu (Je suis créancier), grille de la rubrique, FAQ (+1, 78 questions), thème « Intérêts, saisies et suspension des poursuites », llms.txt, liens entrants depuis creance, reconnaissance-de-dette, dettes-avant-faillite.
+- `build_actualites.py` relancé pour le thème ; les notes de Florian remises à l'identique avant commit (le déploiement les régénère).
+- Encadré d'expérience de l'avocat : non inséré (rien d'inventé).
+
 ## [2026-12-10] seo | Deux pages de fond : déclaration d'insaisissabilité et faillite, action paulienne
 
 Sujets choisis sur données le 10/12 (côté FH : Ubersuggest BE locId 2056 fr, sans rafraîchissement ; Google Trends BE 12 mois ancré sur « faillite » = moyenne 41,2 ; Search Console 3 mois : aucune impression sur ces requêtes ; première page google.be lue dans Chrome). La longue traîne « faillite + X » est épuisée (tout à 10-20/mois) : les deux sujets sont voisins, sans page dédiée sur le site. Droit lu sur Justel et Juportal le 10/12. Passe anti-IA et relecture, zéro tiret cadratin.

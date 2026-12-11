@@ -6,7 +6,7 @@ keywords: créance, créance définition, créancier, débiteur, dette et créan
   impayée, créance certaine liquide et exigible, créance chirographaire, créance privilégiée,
   prescription créance belgique, cession de créance, recouvrement de créances belgique
 published: '2026-12-04'
-updated: '2026-12-06'
+updated: '2026-12-11'
 ---
 # Qu'est-ce qu'une créance en droit belge ?
 
@@ -77,7 +77,7 @@ C'est une créance dont l'existence n'est pas sérieusement discutable (**certai
 Où ces conditions jouent-elles ?
 
 - **Saisie-exécution** : elle n'est possible « qu'en vertu d'un titre exécutoire et pour choses liquides et certaines » (article 1494 du Code judiciaire).
-- **Saisie conservatoire** : elle suppose une créance « certaine et exigible, liquide ou susceptible d'une estimation provisoire » (article 1415).
+- **Saisie conservatoire** : elle suppose une créance « certaine et exigible, liquide ou susceptible d'une estimation provisoire » (article 1415). Conditions, requête et durée : voir [la saisie conservatoire en Belgique](saisie-conservatoire.md).
 - **Recouvrement par huissier des dettes non contestées** : la dette doit être certaine et exigible à la date de la sommation (article 1394/20).
 - **Citation en faillite** : le Code de droit économique permet à un créancier de citer son débiteur en faillite (article XX.100). Il doit alors montrer que le débiteur a cessé ses paiements de manière persistante et que son crédit est ébranlé (article XX.99). Une créance douteuse ou contestée prouve mal ces conditions. La page [qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.md) détaille cette voie.
 

@@ -9,7 +9,7 @@ keywords: reconnaissance de dette, reconnaissance de dette belgique, reconnaissa
 published: '2026-12-04'
 public:
 - creancier
-updated: '2026-12-06'
+updated: '2026-12-11'
 ---
 # Reconnaissance de dette en Belgique : est-elle valable et que vaut-elle en cas de faillite ?
 
@@ -96,7 +96,7 @@ Une reconnaissance sous signature privée ne permet pas de saisir. Il faut obten
 4. **Entre entreprises, passez par le recouvrement de dettes non contestées.** L'huissier signifie une sommation de payer dans le mois ; sans paiement ni contestation, son procès-verbal est rendu exécutoire (articles 1394/20, 1394/21 et 1394/24 du Code judiciaire). La loi vise expressément les dettes reconnues. Elle exclut les débiteurs non inscrits à la Banque-Carrefour des Entreprises, donc les particuliers, et les débiteurs en faillite.
 5. **Sinon, demandez une injonction de payer.** Cette procédure sur requête est ouverte quand la demande « paraît justifiée [...] par un écrit émanant du débiteur ». Devant le juge de paix, elle est limitée à **1 860 euros** ; devant le tribunal de l'entreprise, entre entreprises, elle n'a pas de plafond (article 1338). Une sommation de payer dans les quinze jours doit la précéder (article 1339).
 6. **À défaut, citez le débiteur.** Entre entreprises, c'est le [tribunal de l'entreprise](../comprendre/tribunal-de-l-entreprise.md), quel que soit le montant (articles 573 et 590). Contre un particulier, le juge de paix est compétent jusqu'à **5 000 euros** (article 590) ; au-delà, le tribunal de première instance.
-7. **En cas d'urgence, demandez une saisie conservatoire**, pour une créance certaine et exigible, liquide ou susceptible d'une estimation provisoire (articles 1413 et 1415).
+7. **En cas d'urgence, demandez une [saisie conservatoire](saisie-conservatoire.md)**, pour une créance certaine et exigible, liquide ou susceptible d'une estimation provisoire (articles 1413 et 1415).
 8. **Faites exécuter le jugement** par huissier : signification, commandement, saisie. Voir [les dettes avant la faillite : intérêts, frais et saisies](../comprendre/dettes-avant-faillite.md).
 
 Avec un acte notarié, les étapes 4 à 6 disparaissent : l'acte est déjà un titre exécutoire.

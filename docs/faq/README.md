@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-10'
+updated: '2026-12-11'
 ---
 # Questions fréquentes sur la faillite
 
@@ -506,6 +506,15 @@ Non. La faillite organise un règlement collectif : les créanciers ne peuvent p
 La créance doit être déclarée dans la faillite, et c'est le curateur qui paie les créanciers selon leur rang. Le créancier hypothécaire de premier rang conserve, à certaines conditions, la possibilité de faire vendre l'immeuble grevé. Les dettes que le failli personne physique contracte après le jugement restent, elles, recouvrables sur ses nouveaux biens et revenus.
 
 [Pour aller plus loin : les droits des créanciers selon leur catégorie](../creanciers/creanciers-categories.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="saisie-conservatoire-avant-faillite" data-profils="creancier" markdown>
+<summary>Puis-je bloquer les comptes de mon débiteur avant d'avoir un jugement ?</summary>
+
+Oui, par une saisie conservatoire, si la situation requiert célérité et si la créance est certaine, exigible et chiffrable au moins provisoirement (articles 1413 et 1415 du Code judiciaire). L'autorisation se demande par requête au juge des saisies, qui statue dans les huit jours. La saisie-arrêt sur compte bancaire peut aussi être pratiquée par huissier sur la base d'un titre authentique ou privé (article 1445). Elle vaut trois ans. Si le débiteur fait faillite avant le paiement, elle est suspendue (article XX.120 du CDE) et ne donne aucune priorité.
+
+[Pour aller plus loin : la saisie conservatoire en Belgique](../creanciers/saisie-conservatoire.md){ .ifa-more }
 
 </details>
 
@@ -1302,6 +1311,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Non. La faillite organise un règlement collectif : les créanciers ne peuvent plus poursuivre individuellement le recouvrement de leurs créances antérieures sur les biens de la masse. Les saisies pratiquées avant le jugement sont suspendues (article XX.120 du CDE), sauf exceptions, par exemple lorsque la vente forcée était déjà fixée et publiée : elle a alors lieu pour le compte de la masse. La créance doit être déclarée dans la faillite, et c'est le curateur qui paie les créanciers selon leur rang. Le créancier hypothécaire de premier rang conserve, à certaines conditions, la possibilité de faire vendre l'immeuble grevé. Les dettes que le failli personne physique contracte après le jugement restent, elles, recouvrables sur ses nouveaux biens et revenus."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#saisie-conservatoire-avant-faillite",
+      "name": "Puis-je bloquer les comptes de mon débiteur avant d'avoir un jugement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, par une saisie conservatoire, si la situation requiert célérité et si la créance est certaine, exigible et chiffrable au moins provisoirement (articles 1413 et 1415 du Code judiciaire). L'autorisation se demande par requête au juge des saisies, qui statue dans les huit jours. La saisie-arrêt sur compte bancaire peut aussi être pratiquée par huissier sur la base d'un titre authentique ou privé (article 1445). Elle vaut trois ans. Si le débiteur fait faillite avant le paiement, elle est suspendue (article XX.120 du CDE) et ne donne aucune priorité."
       }
     },
     {

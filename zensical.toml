@@ -86,6 +86,7 @@ nav = [
     { "Créanciers par catégorie" = "creanciers/creanciers-categories.md" },
     { "Reconnaissance de dette" = "creanciers/reconnaissance-de-dette.md" },
     { "Action paulienne" = "creanciers/action-paulienne.md" },
+    { "Saisie conservatoire" = "creanciers/saisie-conservatoire.md" },
     { "Vérifier une faillite" = "creanciers/savoir-si-une-entreprise-est-en-faillite.md" },
     { "Fonds de fermeture" = "creanciers/fonds-de-fermeture-des-entreprises.md" },
   ] },

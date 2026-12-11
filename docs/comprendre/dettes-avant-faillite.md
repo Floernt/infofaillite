@@ -6,7 +6,7 @@ keywords: dettes qui augmentent belgique, intérêts de retard dette, frais de r
   belgique, saisie sur salaire belgique, quotité insaisissable, saisie-arrêt salaire,
   indépendant complémentaire dettes, huissier saisie belgique
 published: '2026-08-31'
-updated: '2026-12-06'
+updated: '2026-12-11'
 ---
 # Les dettes avant la faillite : intérêts, frais et saisies
 
@@ -61,7 +61,7 @@ En cas de **réorganisation judiciaire publique**, le moratoire général protè
 
 Un créancier ne peut pas saisir sur simple facture impayée. Il lui faut un **titre exécutoire** : le plus souvent un jugement, mais aussi un acte notarié, ou encore une contrainte pour les créanciers publics qui bénéficient de ce mécanisme. Sans titre, aucune mesure d'exécution n'est possible. Une [reconnaissance de dette](../creanciers/reconnaissance-de-dette.md) prouve la dette, mais elle ne suffit pas pour saisir, sauf si elle a été passée devant notaire.
 
-Deux catégories de saisies doivent être distinguées. La **saisie conservatoire** ne fait que geler le bien : elle empêche le débiteur d'en disposer, mais ne débouche sur aucune vente. Elle peut être autorisée par un juge avant même l'obtention d'un jugement au fond, lorsque la créance paraît certaine et qu'il y a urgence. La **saisie-exécution**, elle, suppose un titre exécutoire et conduit à la vente du bien au profit du créancier.
+Deux catégories de saisies doivent être distinguées. La **saisie conservatoire** ne fait que geler le bien : elle empêche le débiteur d'en disposer, mais ne débouche sur aucune vente. Elle peut être autorisée par un juge avant même l'obtention d'un jugement au fond, lorsque la créance paraît certaine et qu'il y a urgence (voir [la saisie conservatoire en Belgique](../creanciers/saisie-conservatoire.md)). La **saisie-exécution**, elle, suppose un titre exécutoire et conduit à la vente du bien au profit du créancier.
 
 ### Le commandement de payer et la signification
 

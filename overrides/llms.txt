@@ -48,6 +48,7 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Reconnaissance de dette (validité en Belgique, prescription, faillite du débiteur) : https://infofaillite.be/creanciers/reconnaissance-de-dette/
   - Mise en demeure (forme, délai, intérêts, mentions de l'article 2244, rappel au consommateur, débiteur en faillite, mise en demeure du curateur) : https://infofaillite.be/creanciers/mise-en-demeure/
   - Action paulienne (article 5.243 du Code civil, conditions, effets, action oblique, article XX.114 en faillite) : https://infofaillite.be/creanciers/action-paulienne/
+  - Saisie conservatoire (articles 1413 à 1460 du Code judiciaire, célérité, juge des saisies, saisie-arrêt sur compte bancaire, durée de trois ans, suspension en faillite par l'article XX.120) : https://infofaillite.be/creanciers/saisie-conservatoire/
 - Comprendre la procédure : https://infofaillite.be/comprendre/
   - Définition de la faillite : https://infofaillite.be/comprendre/definition-faillite/
   - La loi sur les faillites et ses réformes (2018, 2023, 2026) : https://infofaillite.be/comprendre/loi-sur-les-faillites/
