@@ -4,6 +4,12 @@ __pycache__/
 *.pyc
 .claude/
 
-# Dépôt de matière première pour les actualités (seul le README est versionné)
-depot/*
-!depot/README.md
+# Dépôt de matière première pour les actualités (non versionné)
+depot/
+
+# Fichiers internes : hors du dépôt public, sauvegardés dans .git-interne (alias « git interne »)
+.git-interne/
+CLAUDE.md
+log.md
+superpowers/
+logo/

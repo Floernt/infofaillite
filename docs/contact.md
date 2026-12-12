@@ -14,7 +14,7 @@ Ce guide est rédigé et maintenu par **Florian Ernotte**, avocat, praticien du 
 - suggérer un sujet à traiter ou une question à ajouter aux FAQ,
 
 
-<!-- To change the address: encode new local-part and domain in base64 and update data-u / data-d. See superpowers/specs/2026-05-12-anti-spam-contact-email-design.md -->
+<!-- To change the address: encode new local-part and domain in base64 and update data-u / data-d. -->
 **Courriel** : <span id="contact-email" data-u="Zmxvcmlhbg==" data-d="YXZyb3kuYmU="></span>
 <noscript>Écrivez à <strong>florian</strong> [arobase] <strong>avroy</strong> [point] be.</noscript>
 
