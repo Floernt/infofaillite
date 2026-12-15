@@ -9,6 +9,36 @@ public:
 - independant
 - dirigeant
 updated: '2026-12-04'
+reponse: L'aveu de faillite se dépose en ligne sur Regsol, dans le mois qui suit la cessation de paiements. C'est une obligation légale dès que l'entreprise est en état de faillite. Un retard peut être retenu comme faute grave et exposer à un refus d'effacement, à une interdiction de gérer ou à une action en responsabilité.
+chiffres:
+- valeur: 1 mois
+  libelle: pour déposer l'aveu après la cessation de paiements
+- valeur: 5 jours
+  libelle: pour la publication du jugement au Moniteur belge
+- valeur: 15 jours
+  libelle: pour former tierce opposition après la signification
+- valeur: 30 jours
+  libelle: au plus après le jugement pour déclarer les créances
+retenir:
+- 'Trois conditions cumulatives : une entreprise, une cessation de paiements persistante, un crédit ébranlé.'
+- 'Le délai d''un mois court de la cessation de paiements : notez la date et gardez la trace des signes qui l''établissent.'
+- Avant le dépôt, ne videz pas les comptes, ne vendez pas à des proches et ne payez pas un créancier au détriment des autres.
+- 'Après le jugement, ne touchez plus aux comptes ni aux biens : toute opération peut être qualifiée de détournement d''actif.'
+- 'Prévenez les proches qui se sont portés caution : la faillite ne les libère pas.'
+faq:
+- q: Quel est le délai pour faire aveu de faillite ?
+  r: L'aveu doit être déposé dans le mois qui suit la cessation de paiements. Ce délai court de la date à laquelle l'entreprise a cessé ses paiements de manière persistante, d'où l'intérêt de dater et de documenter cette cessation.
+- q: Où dépose-t-on l'aveu de faillite ?
+  r: 'En ligne, dans le registre central de la solvabilité (Regsol), sauf impossibilité. Il n''y a pas de déplacement au greffe. Le tribunal compétent est celui de l''entreprise du centre des intérêts principaux : le siège pour une société, le lieu d''activité principal pour l''indépendant.'
+- q: Faut-il un avocat pour faire aveu de faillite ?
+  r: Non, un avocat n'est pas obligatoire. Son assistance est toutefois recommandée, notamment pour dater la cessation de paiements et rédiger l'exposé des causes, qui pèsera sur l'appréciation de la bonne foi.
+- q: Que risque-t-on en déposant l'aveu trop tard ?
+  r: Un retard peut être retenu comme une faute grave et caractérisée ayant contribué à la faillite. Il expose l'indépendant à un refus d'effacement de ses dettes et, indépendant comme dirigeant, à une interdiction de gérer ou à une action en responsabilité.
+sources:
+- titre: Regsol, registre central de la solvabilité
+  lien: https://www.regsol.be
+- titre: Livre XX du Code de droit économique, via le Moniteur belge
+  lien: https://www.ejustice.just.fgov.be/cgi/welcome.pl
 ---
 # Faire aveu de faillite en six étapes
 

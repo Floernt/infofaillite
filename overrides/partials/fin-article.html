@@ -1,0 +1,74 @@
+{#-
+  Fin d'article : à retenir, questions fréquentes (avec le JSON-LD FAQPage), sources, auteur, à lire aussi.
+  Front matter facultatif : `retenir` (liste de phrases), `faq` (liste de {q, r}), `sources` (liste de {titre, lien}).
+  L'auteur et « à lire aussi » s'affichent sur toutes les pages de fond et les notes.
+-#}
+{% set _m = page.meta if (page and page.meta) else {} %}
+{% if _m.retenir %}
+<section class="ifa-recap" aria-labelledby="retenir-titre">
+  <h2 id="retenir-titre">À retenir</h2>
+  <ul>
+    {% for r in _m.retenir %}<li>{{ r }}</li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if _m.faq %}
+<section class="ifa-faq" aria-labelledby="faq-titre">
+  <h2 id="faq-titre">Questions fréquentes</h2>
+  {% for f in _m.faq %}
+    <details class="ifa-faq__item">
+      <summary>{{ f.q }}<i aria-hidden="true"></i></summary>
+      <p>{{ f.r }}</p>
+    </details>
+  {% endfor %}
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr-BE",
+     "mainEntity": [{% for f in _m.faq %}{"@type": "Question", "name": {{ f.q | tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ f.r | tojson }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+  </script>
+</section>
+{% endif %}
+
+{% if _m.sources %}
+<section class="ifa-sources" aria-labelledby="sources-titre">
+  <h2 id="sources-titre">Sources</h2>
+  <ul>
+    {% for s in _m.sources %}
+      <li>{% if s.lien %}<a href="{{ s.lien }}" target="_blank" rel="noopener">{{ s.titre }}</a>{% else %}{{ s.titre }}{% endif %}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if _is_fond or _is_note %}
+<aside class="ifa-author" aria-label="L'auteur">
+  <img src="https://avroy.be/wp-content/uploads/2026/03/Avroy-avocats-3-scaled.jpg" alt="Florian Ernotte, avocat" width="88" height="88" loading="lazy" decoding="async">
+  <div>
+    <span class="ifa-author__label">Rédigé par</span>
+    <strong>Florian Ernotte</strong>
+    <p>Avocat, praticien du droit de l'insolvabilité. Il rédige et met à jour ce guide à partir du Livre XX du Code de droit économique et de la documentation des tribunaux de l'entreprise.</p>
+    <a href="{{ 'a-propos/' | url }}">Sa méthode et ses sources</a>
+  </div>
+</aside>
+{% endif %}
+
+{% if page and page.parent and (_is_fond or _is_note) %}
+  {% set _sib = [] %}
+  {% for x in page.parent.children %}
+    {% if x.is_page and x.url != page.url and x.meta and x.meta.description and not (x.meta.draft) %}{% if _sib.append(x) %}{% endif %}{% endif %}
+  {% endfor %}
+  {% if _sib %}
+  <section class="ifa-next" aria-labelledby="suite-titre">
+    <h2 id="suite-titre">À lire ensuite</h2>
+    <div class="ifa-next__grid">
+      {% for x in _sib[:3] %}
+        <a class="ifa-next__card" href="{{ x.url | url }}">
+          <span class="ifa-next__rub">{{ page.parent.title }}</span>
+          <strong>{{ (x.meta.title if x.meta.title else x.title) | striptags }}</strong>
+          <span class="ifa-next__more">Lire le guide</span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+{% endif %}

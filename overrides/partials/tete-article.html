@@ -1,0 +1,22 @@
+{#-
+  Tête d'article (front matter facultatif) : la réponse courte, puis les chiffres clés.
+  `reponse` : une à trois phrases qui répondent à la question du titre (c'est ce que les moteurs et les IA citent).
+  `chiffres` : liste de {valeur, libelle}, uniquement des chiffres que la page établit elle-même.
+-#}
+{% if page and page.meta and (page.meta.reponse or page.meta.chiffres) %}
+<div class="ifa-lede">
+  {% if page.meta.reponse %}
+    <div class="ifa-answer">
+      <span class="ifa-answer__label">La réponse courte</span>
+      <p>{{ page.meta.reponse }}</p>
+    </div>
+  {% endif %}
+  {% if page.meta.chiffres %}
+    <ul class="ifa-figures">
+      {% for c in page.meta.chiffres %}
+        <li><strong>{{ c.valeur }}</strong><span>{{ c.libelle }}</span></li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</div>
+{% endif %}

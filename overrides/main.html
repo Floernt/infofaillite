@@ -180,7 +180,8 @@
         </div>
       {% endif %}
       {% if page.meta and page.meta.updated and not _is_note %}
-        <div class="ifa-pagehead__meta">Mise à jour le {{ format_fr(page.meta.updated) }}{% if _is_fond %} · Par <a href="{{ 'a-propos/' | url }}">Florian Ernotte</a>, avocat{% endif %}</div>
+        {% set _min = ((((page.content | striptags | split(' ')) | list | length) // 210) + 1) %}
+        <div class="ifa-pagehead__meta">Mise à jour le {{ format_fr(page.meta.updated) }}{% if _is_fond %} · Par <a href="{{ 'a-propos/' | url }}">Florian Ernotte</a>, avocat{% endif %}{% if _is_fond and _min > 1 %} · {{ _min }} min de lecture{% endif %}</div>
       {% endif %}
     </div>
   </section>
@@ -209,6 +210,7 @@
       {% endif %}
     </div>
   {% endif %}
+  {% include "partials/tete-article.html" %}
   {% if _has_h1 %}
     {%- for part in _h1_parts -%}
       {%- if not loop.first -%}
@@ -219,6 +221,7 @@
   {% else %}
     {{ page.content }}
   {% endif %}
+  {% include "partials/fin-article.html" %}
   {% include "partials/feedback.html" %}
   {% include "partials/contact.html" %}
   {% include "partials/comments.html" %}

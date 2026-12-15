@@ -113,7 +113,8 @@
     }
   });
 
-  if (faqItems.length > 0) {
+  var dejaFaq = Array.prototype.some.call(document.querySelectorAll('script[type="application/ld+json"]'), function (n) { return /"FAQPage"/.test(n.textContent); });
+  if (faqItems.length > 0 && !dejaFaq) {
     injectSchema({
       "@context": "https://schema.org",
       "@type": "FAQPage",

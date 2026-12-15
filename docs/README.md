@@ -74,6 +74,21 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 </div>
 </div>
 
+<section class="ifa-about" aria-labelledby="about-titre">
+<div class="ifa-about__intro">
+<span class="ifa-kicker">De quoi parle ce guide ?</span>
+<h2 id="about-titre">La faillite en Belgique, en clair.</h2>
+<p>La faillite est la procédure par laquelle le tribunal de l'entreprise constate qu'une entreprise ne s'en sortira plus. Ce guide suit la loi, article par article : ce que doit faire le failli, ce que peut attendre le créancier, ce que fait le curateur, et dans quels délais.</p>
+<p>Vous êtes en état de faillite lorsque trois conditions sont réunies en même temps.</p>
+<a class="ifa-pill ifa-pill--solid" href="comprendre/definition-faillite/">Lire la définition complète</a>
+</div>
+<ol class="ifa-conds">
+<li><b>01</b><strong>Une entreprise</strong><span>L'indépendant, même à titre complémentaire, et la profession libérale sont des entreprises au sens de la loi.</span></li>
+<li><b>02</b><strong>Des paiements cessés</strong><span>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</span></li>
+<li><b>03</b><strong>Un crédit ébranlé</strong><span>La confiance des partenaires s'est perdue : paiement comptant exigé, lignes de banque retirées, saisies qui se multiplient.</span></li>
+</ol>
+</section>
+
 <div class="ifa-band" markdown>
 
 ## Quelle est votre situation ?
@@ -127,6 +142,63 @@ Chaque rubrique répond aux questions que l'on se pose réellement, dans l'ordre
 </div>
 </div>
 </div>
+
+<section class="ifa-phases" aria-labelledby="phases-titre">
+<div class="ifa-phases__head">
+<span class="ifa-kicker">Le déroulement</span>
+<h2 id="phases-titre">Une procédure en cinq phases.</h2>
+<p>Du jugement à la clôture, la durée varie de quelques mois à plusieurs années selon la taille du dossier.</p>
+</div>
+<ol class="ifa-steps">
+<li><b>1</b><strong>Jugement</strong><span>Aveu ou citation, prononcé de la faillite</span><em>Jour J</em></li>
+<li><b>2</b><strong>Mesures urgentes</strong><span>Descente, inventaire provisoire, blocage des comptes</span><em>J+1 à J+15</em></li>
+<li><b>3</b><strong>Inventaire et déclarations</strong><span>Inventaire complet, déclarations de créances</span><em>J+15 à J+60</em></li>
+<li><b>4</b><strong>Vérification des créances</strong><span>Trois procès-verbaux de vérification</span><em>J+35 à 12 mois</em></li>
+<li><b>5</b><strong>Liquidation et clôture</strong><span>Ventes, répartition, jugement de clôture</span><em>6 mois à 4 ans</em></li>
+</ol>
+<ul class="ifa-deadlines">
+<li><strong>1 mois</strong><span>pour faire aveu de faillite après la cessation de paiements</span></li>
+<li><strong>30 jours</strong><span>pour déclarer sa créance, conseillé aux créanciers</span></li>
+<li><strong>1 mois</strong><span>après le procès-verbal pour former un contredit</span></li>
+</ul>
+<p class="ifa-phases__more"><a class="ifa-pill ifa-pill--line" href="comprendre/deroulement-chronologique/">Voir le déroulement complet</a> <a class="ifa-pill ifa-pill--line" href="delais/">Tous les délais</a></p>
+</section>
+
+<section class="ifa-homefaq" aria-labelledby="hfaq-titre">
+<div class="ifa-homefaq__head">
+<span class="ifa-kicker">Questions fréquentes</span>
+<h2 id="hfaq-titre">Les questions qu'on se pose d'abord.</h2>
+<a class="ifa-pill ifa-pill--line" href="faq/">Toutes les questions</a>
+</div>
+<div class="ifa-homefaq__list">
+<details class="ifa-faq__item"><summary>Quand une entreprise est-elle en état de faillite ?<i aria-hidden="true"></i></summary><p>Lorsqu'elle réunit trois conditions : c'est une entreprise, elle a cessé ses paiements de manière persistante et son crédit est ébranlé. L'indépendant, même à titre complémentaire, et la profession libérale sont des entreprises au sens de la loi.</p></details>
+<details class="ifa-faq__item"><summary>Quel est le délai pour faire aveu de faillite ?<i aria-hidden="true"></i></summary><p>L'aveu doit être déposé dans le mois qui suit la cessation de paiements, en ligne sur Regsol. C'est une obligation légale dès que l'entreprise est en état de faillite.</p></details>
+<details class="ifa-faq__item"><summary>Que risque-t-on en déposant l'aveu trop tard ?<i aria-hidden="true"></i></summary><p>Un retard peut être retenu comme une faute grave et caractérisée ayant contribué à la faillite. Il expose l'indépendant à un refus d'effacement de ses dettes et, indépendant comme dirigeant, à une interdiction de gérer ou à une action en responsabilité.</p></details>
+<details class="ifa-faq__item"><summary>Qui rédige ce guide, et sur quelles sources ?<i aria-hidden="true"></i></summary><p>Florian Ernotte, avocat, à partir du Livre XX du Code de droit économique (articles XX.1 à XX.241) et du vademecum de la faillite édité par la Conférence francophone des tribunaux de l'entreprise (édition 2025).</p></details>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr-BE","mainEntity":[
+{"@type":"Question","name":"Quand une entreprise est-elle en état de faillite ?","acceptedAnswer":{"@type":"Answer","text":"Lorsqu'elle réunit trois conditions : c'est une entreprise, elle a cessé ses paiements de manière persistante et son crédit est ébranlé. L'indépendant, même à titre complémentaire, et la profession libérale sont des entreprises au sens de la loi."}},
+{"@type":"Question","name":"Quel est le délai pour faire aveu de faillite ?","acceptedAnswer":{"@type":"Answer","text":"L'aveu doit être déposé dans le mois qui suit la cessation de paiements, en ligne sur Regsol. C'est une obligation légale dès que l'entreprise est en état de faillite."}},
+{"@type":"Question","name":"Que risque-t-on en déposant l'aveu trop tard ?","acceptedAnswer":{"@type":"Answer","text":"Un retard peut être retenu comme une faute grave et caractérisée ayant contribué à la faillite. Il expose l'indépendant à un refus d'effacement de ses dettes et, indépendant comme dirigeant, à une interdiction de gérer ou à une action en responsabilité."}},
+{"@type":"Question","name":"Qui rédige ce guide, et sur quelles sources ?","acceptedAnswer":{"@type":"Answer","text":"Florian Ernotte, avocat, à partir du Livre XX du Code de droit économique (articles XX.1 à XX.241) et du vademecum de la faillite édité par la Conférence francophone des tribunaux de l'entreprise (édition 2025)."}}]}</script>
+</section>
+
+<section class="ifa-method" aria-labelledby="method-titre">
+<div class="ifa-method__card">
+<img src="https://avroy.be/wp-content/uploads/2026/03/Avroy-avocats-3-scaled.jpg" alt="Florian Ernotte, avocat" width="120" height="120" loading="lazy" decoding="async">
+<div>
+<span class="ifa-kicker">Qui écrit ce guide</span>
+<h2 id="method-titre">Un avocat, des sources officielles.</h2>
+<p>Florian Ernotte, avocat, praticien du droit de l'insolvabilité, rédige et met à jour chaque page à partir de la loi et de la documentation des tribunaux de l'entreprise. Une information claire doit circuler librement : tout le contenu est gratuit.</p>
+<ul>
+<li>Livre XX du Code de droit économique, articles XX.1 à XX.241</li>
+<li>Vademecum de la faillite, Conférence francophone des tribunaux de l'entreprise (2025)</li>
+<li>Faillites déclarées depuis le 1er septembre 2023 (loi du 7 juin 2023)</li>
+</ul>
+<a class="ifa-pill ifa-pill--line" href="a-propos/">Méthode et sources</a>
+</div>
+</div>
+</section>
 
 <div class="ifa-band ifa-banner" markdown>
 
