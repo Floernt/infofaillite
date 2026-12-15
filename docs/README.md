@@ -14,21 +14,27 @@ hide:
 ---
 <div class="ifa-opening" markdown>
 <div class="ifa-hero" markdown>
-<img class="ifa-hero__statue" src="/assets/images/statue-justice.webp" alt="" width="507" height="991" fetchpriority="high" decoding="async">
-<ul class="ifa-hero__stats">
-<li><strong>Livre XX</strong><span>du Code de droit économique</span></li>
-<li><strong>1.130</strong><span>faillites en octobre 2026 (Statbel)</span></li>
-<li><strong>Gratuit</strong><span>article par article</span></li>
-</ul>
+<img class="ifa-hero__statue" src="/assets/images/statue-justice-gris.webp" alt="" width="504" height="988" fetchpriority="high" decoding="async">
 <div class="ifa-hero__text" markdown>
+<span class="ifa-kicker">Livre XX du Code de droit économique</span>
+
 # Info faillites : la faillite en Belgique, <em>expliquée clairement.</em>
 
 Info faillites est un guide gratuit sur la faillite en Belgique, pour les faillis, les dirigeants et les créanciers : vos obligations, vos droits, les délais et le déroulement de la procédure, article par article, selon les règles du Livre XX du Code de droit économique.
 {: .ifa-lead }
 
-[Je suis en faillite](faillis/README.md){ .ifa-pill } [Je suis créancier](creanciers/README.md){ .ifa-pill .ifa-pill--ghost } [Questions fréquentes](faq/README.md){ .ifa-pill .ifa-pill--ghost }
+[Je suis en faillite](faillis/README.md){ .ifa-pill .ifa-pill--solid } [Je suis créancier](creanciers/README.md){ .ifa-pill .ifa-pill--line }
 {: .ifa-ctas }
 </div>
+<a class="ifa-hero__card ifa-hero__card--stat" href="actualites/2026-12-06-faillites-octobre-2026-statbel/">
+<span>Statbel · octobre 2026</span>
+<strong>1.130</strong>
+<em>faillites en Belgique</em>
+</a>
+<a class="ifa-hero__card ifa-hero__card--auteur" href="#contact-cabinet">
+<i>FE</i>
+<span><strong>Florian Ernotte</strong><em>Avocat · Une question ? Écrivez-lui</em></span>
+</a>
 </div>
 <div class="ifa-featured" markdown>
 <span class="ifa-kicker">À la une</span>
