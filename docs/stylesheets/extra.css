@@ -5,7 +5,7 @@
    Bondi Blue #048ba8 (liens), Yellow Green #99c24d (touches), Graphite
    #2f2d2e (texte). Les variantes « -text » sont assombries (mode clair) ou
    éclaircies (mode sombre) pour garder un contraste lisible sur le petit texte.
-   Police : Albert Sans (zensical.toml, [project.theme.font]).
+   Police : Hanken Grotesk (zensical.toml, [project.theme.font]).
    ========================================================================== */
 
 :root,
@@ -1407,3 +1407,30 @@ body { background: var(--ifa-bg); }
 .md-typeset .ifa-feat-track .ifa-feat .ifa-date { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: calc(2 * 1.35em); }
 .md-typeset .ifa-feat-track .ifa-feat h3 { min-height: calc(3 * 1.25em); margin: 1rem 0 auto; }
 .md-typeset .ifa-feat-track .ifa-feat > p:last-child { margin-top: 1.2rem; }
+
+/* ==========================================================================
+   Hero v5 (référence Arounda) : fond gris neutre, titre massif, statue en avant, cartes plates fines
+   ========================================================================== */
+.md-typeset .ifa-hero {
+  background:
+    radial-gradient(42% 62% at 72% 50%, rgba(255, 255, 255, .95) 0%, rgba(255, 255, 255, 0) 70%),
+    linear-gradient(180deg, #f2f1ef 0%, #e4e3e0 100%);
+}
+.md-typeset .ifa-hero h1 {
+  font-size: clamp(2.4rem, 4.6vw, 4.6rem); line-height: .93; font-weight: 800; letter-spacing: -.05em; text-wrap: balance; color: #0c0d10;
+}
+.md-typeset .ifa-hero__text { max-width: min(44rem, 53%); }
+.md-typeset .ifa-hero .ifa-lead { font-size: clamp(.95rem, 1.1vw, 1.05rem); color: #5b5d63; }
+.md-typeset .ifa-hero__statue { right: clamp(5rem, 13vw, 16rem); height: 104%; bottom: -1.5rem; filter: drop-shadow(0 34px 38px rgba(12, 13, 16, .2)); }
+.md-typeset .ifa-hero__card {
+  border-radius: 1.2rem; background: rgba(255, 255, 255, .92); box-shadow: 0 0 0 1px rgba(12, 13, 16, .06), 0 20px 40px -24px rgba(12, 13, 16, .35);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.md-typeset .ifa-hero__card--stat strong { letter-spacing: -.05em; }
+.md-typeset a.ifa-pill--line { box-shadow: inset 0 0 0 1.5px rgba(12, 13, 16, .14); }
+.md-typeset a.ifa-pill--solid { box-shadow: 0 12px 26px -12px rgba(0, 81, 255, .75); }
+.md-typeset .ifa-hero__ask { color: #0c0d10; }
+.md-typeset .ifa-hero__ask::after { color: #0051ff; }
+.md-typeset .ifa-hero__statue { right: clamp(7rem, 17vw, 21rem); height: 96%; bottom: -1rem; }
+.md-typeset .ifa-hero__card--stat { top: 12%; right: clamp(1.2rem, 3vw, 3.4rem); }
+.md-typeset .ifa-hero__card--gratuit { bottom: 12%; right: clamp(1.2rem, 3vw, 3.4rem); }
