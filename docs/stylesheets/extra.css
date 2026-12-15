@@ -2328,3 +2328,32 @@ html { font-size: 100%; }
 .ifa-footer__credit a:hover { text-decoration-color: currentColor; }
 /* Sommaire : le titre reste net quand la liste défile dessous */
 .md-sidebar--secondary .md-nav--secondary > .md-nav__title { position: sticky; top: 0; z-index: 2; background: #fff; }
+
+/* ==========================================================================
+   FAQ : filtres (recherche en tête, profil et thèmes en pastilles). Ces filtres partagent la classe
+   de ceux des actualités ; on remet ici une mise en page propre à la FAQ.
+   ========================================================================== */
+.ifa-filters:has(> .ifa-faq-search) { grid-template-columns: minmax(0, 1fr); gap: .9rem; padding: 1.1rem 1.2rem 1rem; }
+.ifa-faq-search {
+  order: -1; grid-column: 1 / -1; grid-row: auto; width: 100%; height: 3rem; border: 0; border-radius: 14px; outline: none; font: inherit; font-size: .95rem; font-weight: 500; color: #0a1633;
+  padding: 0 1rem 0 2.9rem; background: #f3f5fa url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%235b667d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 1rem center;
+  box-shadow: inset 0 0 0 2px transparent; transition: background-color 160ms var(--ifa-ease), box-shadow 160ms var(--ifa-ease);
+}
+.ifa-faq-search::placeholder { color: #7b869c; font-weight: 400; }
+.ifa-faq-search:focus { background-color: #fff; box-shadow: inset 0 0 0 2px #0051ff, 0 0 0 5px rgba(0, 81, 255, .12); }
+.ifa-filters:has(> .ifa-faq-search) .ifa-filters__row:first-of-type {
+  grid-column: 1 / -1; grid-row: auto; display: flex !important; flex-wrap: wrap !important; gap: .45rem !important; align-items: center; padding: 0 !important; background: none; border-radius: 0; overflow: visible !important;
+}
+.ifa-filters:has(> .ifa-faq-search) .ifa-filters__row:first-of-type .ifa-filters__label { display: inline-block; margin-right: .3rem; font-size: .85rem !important; font-weight: 700; color: #0a1633 !important; }
+.ifa-filters:has(> .ifa-faq-search) .ifa-filters__row:first-of-type .ifa-tag,
+.ifa-filters:has(> .ifa-faq-search) .ifa-filters__row:first-of-type button.ifa-tag {
+  padding: .32rem .8rem !important; border-radius: 999px !important; background: #fff !important; color: #2c3547 !important; font-size: .82rem !important; font-weight: 600; box-shadow: inset 0 0 0 1px #dfe5f1;
+}
+.ifa-filters:has(> .ifa-faq-search) .ifa-filters__row:first-of-type .ifa-tag:hover:not([aria-pressed="true"]) { box-shadow: inset 0 0 0 1px #0051ff; background: #f4f7ff !important; }
+.ifa-filters:has(> .ifa-faq-search) .ifa-filters__row:first-of-type .ifa-tag[aria-pressed="true"] { background: #0051ff !important; color: #fff !important; box-shadow: none; }
+.ifa-filters:has(> .ifa-faq-search) .ifa-filters__more { order: 5; }
+.ifa-faq-count, .ifa-filters__empty.ifa-faq-count { margin: .6rem 0 0 !important; padding: 0 .2rem !important; background: none !important; font-style: normal !important; font-size: .9rem; font-weight: 600; color: #5b667d; }
+.ifa-filters input.ifa-faq-search { height: 3rem !important; border: 0 !important; border-radius: 14px !important; font-size: .95rem !important; padding: 0 1rem 0 2.9rem !important; background-color: #f3f5fa !important; box-shadow: none !important; }
+.ifa-filters input.ifa-faq-search:focus { background-color: #fff !important; box-shadow: inset 0 0 0 2px #0051ff, 0 0 0 5px rgba(0, 81, 255, .12) !important; }
+.ifa-filters input.ifa-faq-search::placeholder { font-size: .95rem; }
+.ifa-filters input.ifa-faq-search { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%235b667d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") !important; background-repeat: no-repeat !important; background-position: 1rem center !important; background-size: 1.1rem !important; }
