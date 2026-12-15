@@ -8,6 +8,16 @@ public:
 - dirigeant
 published: '2026-03-05'
 updated: '2026-12-10'
+hero:
+  kicker: Je suis en faillite
+  lede: "Le jugement vient d'être prononcé. Selon que vous êtes indépendant ou dirigeant de société, les conséquences et les démarches ne sont pas les mêmes. Voici par où commencer."
+  actions:
+    - {label: "Je suis indépendant", href: "/faillis/#independant", primary: true}
+    - {label: "Je dirige une société", href: "/faillis/societe-en-faillite/"}
+  facts:
+    - {value: "1 mois", label: "pour faire aveu de faillite"}
+    - {value: "Automatique", label: "l'effacement des dettes, depuis le 1er septembre 2023"}
+    - {value: "Gratuit", label: "rédigé par un avocat"}
 ---
 # Je suis en faillite : par où commencer ?
 

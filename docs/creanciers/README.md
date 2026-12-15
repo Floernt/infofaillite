@@ -5,6 +5,16 @@ keywords: créancier faillite belgique, déclarer créance faillite, délai 30 j
   dividende faillite, rang créanciers belgique
 published: '2026-03-05'
 updated: '2026-12-11'
+hero:
+  kicker: Je suis créancier
+  lede: "Votre client, locataire ou partenaire est en faillite. Vous êtes créancier de la masse : voici les démarches, les délais et vos droits, dans l'ordre."
+  actions:
+    - {label: "Déclarer ma créance", href: "/creanciers/declarer-creance/", primary: true}
+    - {label: "Vérifier une faillite", href: "/creanciers/savoir-si-une-entreprise-est-en-faillite/"}
+  facts:
+    - {value: "30 jours", label: "au plus pour déclarer sa créance (XX.104)"}
+    - {value: "1 an", label: "pour agir en admission, sauf exceptions (XX.165)"}
+    - {value: "3 vérifications", label: "à environ 35-60 jours, 6 mois et 12 mois"}
 ---
 # Je suis créancier d'une entreprise en faillite
 

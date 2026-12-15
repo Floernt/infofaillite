@@ -9,6 +9,16 @@ public:
 - creancier
 published: '2026-11-12'
 updated: '2026-12-01'
+hero:
+  kicker: Guides
+  lede: "Une procédure, déroulée dans l'ordre où vous la vivrez : ce qui se passe, ce qu'il faut préparer, ce qui vous attend ensuite."
+  actions:
+    - {label: "Faire aveu de faillite", href: "/guides/aveu-de-faillite/", primary: true}
+    - {label: "Reprendre une activité", href: "/guides/reprendre-une-activite/"}
+  facts:
+    - {value: "6 étapes", label: "par guide, de la première démarche à la dernière"}
+    - {value: "Livre XX", label: "toutes les règles sont citées"}
+    - {value: "Gratuit", label: "rédigé par un avocat"}
 ---
 # Guides pas à pas
 

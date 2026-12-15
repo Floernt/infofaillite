@@ -18,3 +18,16 @@
   em.textContent = fin;
   h.appendChild(em);
 })();
+
+/* Chiffres vivants du hero des actualités et de la FAQ */
+(function () {
+  var n = function (s) { return document.querySelectorAll(s).length; };
+  document.querySelectorAll(".ifa-ph__facts [data-count]").forEach(function (el) {
+    var k = el.getAttribute("data-count"), v = 0;
+    if (k === "notes") v = n(".ifa-note");
+    else if (k === "jurisprudence") v = n('.ifa-note[data-type="jurisprudence"]');
+    else if (k === "legislation") v = n('.ifa-note[data-type="legislation"]');
+    else if (k === "faq") v = n("details.ifa-faq");
+    el.textContent = v ? String(v) : "";
+  });
+})();

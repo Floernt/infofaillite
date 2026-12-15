@@ -5,6 +5,16 @@ keywords: procédure de faillite belgique, déroulement faillite, curateur, juge
   période suspecte, clôture faillite, Livre XX Code de droit économique
 published: '2026-10-28'
 updated: '2026-12-06'
+hero:
+  kicker: La procédure
+  lede: "Du jugement déclaratif à la clôture : qui intervient, ce qui se passe, dans quels délais, et ce que la loi permet d'éviter. Le Livre XX du Code de droit économique, expliqué clairement."
+  actions:
+    - {label: "Le déroulement pas à pas", href: "/comprendre/deroulement-chronologique/", primary: true}
+    - {label: "Le rôle du curateur", href: "/comprendre/acteurs/"}
+  facts:
+    - {value: "Livre XX", label: "du Code de droit économique"}
+    - {value: "5 phases", label: "du jugement à la clôture"}
+    - {value: "9 tribunaux", label: "de l'entreprise en Belgique"}
 ---
 # Comprendre la procédure de faillite
 

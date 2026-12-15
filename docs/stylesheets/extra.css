@@ -1905,34 +1905,96 @@ html { font-size: 112.5%; }
 .md-content__inner:has(> .ifa-note) { overflow-x: clip; }
 .md-typeset .ifa-note { overflow-x: clip; }
 
-/* ==========================================================================
-   Hero de page : même langage que l'accueil (fond gris chaud, capitales,
-   fin du titre en bleu, statue). Mode sombre : on garde le bandeau bleu.
-   ========================================================================== */
-[data-md-color-scheme="default"] .ifa-pagehead {
-  position: relative; isolation: isolate; overflow: hidden; border-radius: 0; box-shadow: none; border-bottom: 1px solid #cfcdc8;
-  background: radial-gradient(40% 90% at 82% 45%, rgba(255, 255, 255, .85) 0%, rgba(255, 255, 255, 0) 72%), #dcdbd6;
-}
-[data-md-color-scheme="default"] .ifa-pagehead__inner { position: relative; z-index: 1; padding: clamp(1.6rem, 3.4vw, 2.8rem) clamp(1rem, 3vw, 3rem) clamp(1.6rem, 3.4vw, 2.6rem); min-height: 13rem; }
-[data-md-color-scheme="default"] .ifa-pagehead h1 {
-  max-width: 24ch !important; margin: .2rem 0 .9rem; color: #0c0d10; text-transform: uppercase; font-size: clamp(1.7rem, 3.4vw, 2.9rem) !important;
-  line-height: 1.1 !important; font-weight: 800; letter-spacing: -.02em; word-spacing: .1em;
-}
-[data-md-color-scheme="default"] .ifa-pagehead h1 em { font-style: normal; color: #0051ff; }
-[data-md-color-scheme="default"] .ifa-pagehead__lede { margin: 0 0 1rem; max-width: 46ch; font-size: 1rem; line-height: 1.55; color: #3a3637; display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-[data-md-color-scheme="default"] .ifa-pagehead .ifa-crumbs, [data-md-color-scheme="default"] .ifa-pagehead .ifa-crumbs a { color: #5d5859; }
-[data-md-color-scheme="default"] .ifa-pagehead .ifa-crumbs a:hover { color: #0051ff; }
-[data-md-color-scheme="default"] .ifa-pagehead .ifa-pagehead__meta, [data-md-color-scheme="default"] .ifa-pagehead .ifa-public__label { color: #5d5859; }
-[data-md-color-scheme="default"] .ifa-pagehead .ifa-pagehead__meta a { color: #0c0d10; }
-[data-md-color-scheme="default"] .ifa-pagehead .ifa-public__tag { background: #fff !important; color: #0c0d10 !important; box-shadow: 0 0 0 1px #cfcdc8; -webkit-backdrop-filter: none; backdrop-filter: none; }
-[data-md-color-scheme="default"] .ifa-pagehead .ifa-type, [data-md-color-scheme="default"] .ifa-pagehead .ifa-tag { color: #0051ff; background: #fff; }
-.ifa-pagehead__statue { display: none; }
-[data-md-color-scheme="default"] .ifa-pagehead__statue {
-  display: block; position: absolute; z-index: 0; right: clamp(1rem, 9vw, 10rem); top: -2.2rem; height: 175%; width: auto; max-width: none; pointer-events: none;
-  filter: drop-shadow(0 24px 30px rgba(10, 22, 51, .22));
-}
-@media (max-width: 860px) { [data-md-color-scheme="default"] .ifa-pagehead__statue { display: none; } }
-@media (max-width: 640px) { [data-md-color-scheme="default"] .ifa-pagehead h1 { font-size: 1.55rem !important; } [data-md-color-scheme="default"] .ifa-pagehead__inner { min-height: 0; } }
-
 /* Lien actif du menu : pas de cadre au clic, un fond léger au clavier */
 .ifa-mainnav__link:focus-visible { outline: 0; background: #eef3ff; border-radius: 10px; }
+
+/* ==========================================================================
+   Hero de page (15/12/2026) : un vrai hero, une statue et des chiffres propres à chaque rubrique.
+   Mode sombre : on garde le bandeau bleu.
+   ========================================================================== */
+.ifa-pagehead__statue { display: none; }
+.ifa-ph__kicker, .ifa-ph__lede, .ifa-ph__actions, .ifa-ph__facts { display: none; }
+[data-md-color-scheme="default"] .ifa-ph {
+  --ph-bg: #dcdbd6; --ph-glow: rgba(255, 255, 255, .9);
+  position: relative; isolation: isolate; overflow: hidden; border-radius: 0; box-shadow: none; border-bottom: 1px solid #cfcdc8;
+  background: radial-gradient(38% 80% at 80% 50%, var(--ph-glow) 0%, rgba(255, 255, 255, 0) 72%), var(--ph-bg);
+}
+[data-md-color-scheme="default"] .ifa-ph--creanciers, [data-md-color-scheme="default"] .ifa-ph--faq { --ph-bg: #d7dce7; --ph-glow: rgba(255, 255, 255, .95); }
+[data-md-color-scheme="default"] .ifa-ph--comprendre { --ph-bg: #e0dcd1; }
+[data-md-color-scheme="default"] .ifa-ph--guides { --ph-bg: #d9dbd9; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__inner {
+  position: relative; z-index: 2; max-width: 1600px; margin-inline: auto; display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+  min-height: clamp(20rem, 38vh, 26rem); padding: clamp(1.8rem, 4vw, 3rem) clamp(1rem, 3vw, 3rem);
+}
+[data-md-color-scheme="default"] .ifa-ph--hub .ifa-pagehead__inner { min-height: clamp(30rem, 66vh, 41rem); padding-block: clamp(2.2rem, 5vw, 4rem); }
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__inner > * { max-width: min(46rem, 100%); }
+[data-md-color-scheme="default"] .ifa-ph h1 {
+  margin: .2rem 0 1rem; color: #0c0d10; text-transform: uppercase; font-size: clamp(1.9rem, 3.7vw, 3.1rem) !important; line-height: 1.08 !important;
+  font-weight: 800; letter-spacing: -.03em; word-spacing: .05em; max-width: 21ch !important;
+}
+[data-md-color-scheme="default"] .ifa-ph--hub h1 { font-size: clamp(2.1rem, 4.2vw, 3.5rem) !important; }
+[data-md-color-scheme="default"] .ifa-ph h1 em { font-style: normal; color: #0051ff; }
+.ifa-ph__kicker { font-size: .74rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #0051ff; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-ph__kicker { display: inline-block; margin-top: .6rem; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-ph__lede { display: block; margin: 0 0 1.5rem; font-size: 1.12rem; line-height: 1.55; color: #3a3637; max-width: 38rem; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-ph__actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-bottom: 1.8rem; }
+.ifa-ph__cta {
+  display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.5rem; border-radius: 999px; background: #fff; color: #0c0d10 !important;
+  font-weight: 700; font-size: .95rem; text-decoration: none !important; box-shadow: 0 0 0 1px #cfcdc8;
+  transition: transform 160ms var(--ifa-ease), box-shadow 160ms var(--ifa-ease), background-color 160ms var(--ifa-ease);
+}
+.ifa-ph__cta--primary { background: #0051ff; color: #fff !important; box-shadow: 0 14px 28px -16px rgba(0, 81, 255, .7); }
+@media (hover: hover) and (pointer: fine) { .ifa-ph__cta:hover { transform: translateY(-2px); } .ifa-ph__cta--primary:hover { background: #0044d6; } }
+.ifa-ph__cta:active { transform: scale(.97); }
+[data-md-color-scheme="default"] .ifa-ph .ifa-ph__facts { display: flex; flex-wrap: wrap; gap: 1.2rem 0; list-style: none; margin: 0; padding: 0; max-width: 100%; }
+.ifa-ph__facts li { margin: 0; padding: 0 1.6rem; border-left: 1px solid #b9b7b1; max-width: 15rem; }
+.ifa-ph__facts li:first-child { padding-left: 0; border-left: 0; }
+.ifa-ph__facts strong { display: block; font-size: 1.55rem; line-height: 1.1; font-weight: 800; letter-spacing: -.02em; color: #0c0d10; font-variant-numeric: tabular-nums; }
+.ifa-ph__facts span { display: block; margin-top: .25rem; font-size: .8rem; line-height: 1.35; color: #5d5859; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-crumbs, [data-md-color-scheme="default"] .ifa-ph .ifa-crumbs a { color: #5d5859; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-crumbs a:hover { color: #0051ff; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__meta, [data-md-color-scheme="default"] .ifa-ph .ifa-public__label { color: #5d5859; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__meta a { color: #0c0d10; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-public__tag { background: #fff !important; color: #0c0d10 !important; box-shadow: 0 0 0 1px #cfcdc8; -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-type, [data-md-color-scheme="default"] .ifa-ph .ifa-tag { color: #0051ff; background: #fff; }
+
+/* Statues : buste chromé (cadré en gros plan) ou statue entière posée sur le bord bas */
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__statue { display: block; position: absolute; z-index: 1; width: auto; max-width: none; pointer-events: none; }
+[data-md-color-scheme="default"] .ifa-ph--bust .ifa-pagehead__statue { right: clamp(1rem, 9vw, 11rem); top: -2.5rem; height: 170%; filter: drop-shadow(0 28px 34px rgba(10, 22, 51, .24)); }
+[data-md-color-scheme="default"] .ifa-ph--full .ifa-pagehead__statue { right: clamp(2rem, 11vw, 13rem); bottom: 0; top: auto; height: 108%; filter: drop-shadow(0 24px 30px rgba(10, 22, 51, .2)); }
+[data-md-color-scheme="default"] .ifa-ph--hub.ifa-ph--bust .ifa-pagehead__statue { height: 140%; top: -1rem; }
+[data-md-color-scheme="default"] .ifa-ph--hub.ifa-ph--full .ifa-pagehead__statue { height: 104%; }
+[data-md-color-scheme="default"] .ifa-ph--flip .ifa-pagehead__statue { transform: scaleX(-1); }
+[data-md-color-scheme="default"] .ifa-ph--flip .ifa-pagehead__inner { align-items: flex-start; }
+@media (max-width: 960px) {
+  [data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__statue { opacity: .22; right: -2rem; }
+  [data-md-color-scheme="default"] .ifa-ph--hub .ifa-pagehead__inner { min-height: 0; }
+  .ifa-ph__facts li { padding: 0 1rem; }
+}
+@media (max-width: 640px) {
+  [data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__statue { display: none; }
+  [data-md-color-scheme="default"] .ifa-ph h1, [data-md-color-scheme="default"] .ifa-ph--hub h1 { font-size: 1.7rem !important; }
+  .ifa-ph__facts strong { font-size: 1.25rem; }
+}
+
+/* Accueil : le titre ne passe plus sous la statue (police plus large que celle d'origine) */
+.md-typeset .ifa-hero h1 { font-size: clamp(2rem, 3.7vw, 3.1rem); letter-spacing: -.035em; word-spacing: .04em; }
+.md-typeset .ifa-hero .ifa-hero__text { max-width: min(50rem, 62%); }
+
+/* Logo et menu : pas de cadre au clic */
+.ifa-brand:focus { outline: none; }
+.ifa-brand:focus-visible { outline: 2px solid #0051ff; outline-offset: 4px; border-radius: 6px; }
+[data-md-color-scheme="default"] .ifa-ph--hub.ifa-ph--full .ifa-pagehead__statue { height: 94%; bottom: 1.2rem; }
+[data-md-color-scheme="default"] .ifa-ph--full:not(.ifa-ph--hub) .ifa-pagehead__statue { height: 96%; bottom: 0; }
+/* Alignement : logo, hero et contenu partent du même bord gauche */
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__inner { max-width: 1440px; }
+.md-content__inner:has(> .ifa-subtiles), .md-content__inner:has(> .ifa-tiles), .md-content__inner:has(> .ifa-note) { max-width: min(100%, 1340px) !important; padding-inline: clamp(1rem, 3vw, 3rem); }
+@media (max-width: 640px) {
+  [data-md-color-scheme="default"] .ifa-ph .ifa-ph__lede { font-size: .98rem; margin-bottom: 1.1rem; }
+  [data-md-color-scheme="default"] .ifa-ph .ifa-ph__actions { margin-bottom: 1.2rem; }
+  [data-md-color-scheme="default"] .ifa-ph .ifa-ph__facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; width: 100%; }
+  .ifa-ph__facts li { padding: 0 .6rem; }
+  .ifa-ph__facts strong { font-size: 1.05rem; }
+  .ifa-ph__facts span { font-size: .7rem; }
+  .ifa-ph__cta { min-height: 2.8rem; padding: 0 1.2rem; font-size: .9rem; }
+}
