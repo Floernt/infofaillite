@@ -68,6 +68,41 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 
 [Lire la note](actualites/2026-12-06-faillites-octobre-2026-statbel.md){ .ifa-more }
 </div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">05.08.2026 · Tribunal de l'entreprise de Gand, division Gand (2e ch.)</span>
+
+### [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md)
+
+[Lire la note](actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
+
+### [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
+
+[Lire la note](actualites/2026-11-30-guide-aveu-faillite-dirigeant.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">29.02.2024 · Loi du 29 février 2024 introduisant le livre II du Code pénal</span>
+
+### [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](actualites/2026-11-26-nouveau-code-penal-banqueroute.md)
+
+[Lire la note](actualites/2026-11-26-nouveau-code-penal-banqueroute.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">27.11.2025 · Cour constitutionnelle</span>
+
+### [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](actualites/2026-11-19-publication-moniteur-voies-de-recours.md)
+
+[Lire la note](actualites/2026-11-19-publication-moniteur-voies-de-recours.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">16.01.2026 · Statbel, « 11.665 faillites en 2025 : résultats régionaux contrastés »</span>
+
+### [La Belgique a compté 11.665 faillites en 2025, son plus haut niveau depuis 2013](actualites/2026-11-12-faillites-2025-statbel.md)
+
+[Lire la note](actualites/2026-11-12-faillites-2025-statbel.md){ .ifa-more }
+</div>
 
 [Toutes les actualités](actualites/README.md){ .ifa-more }
 <!-- actualites:auto:end -->
@@ -82,28 +117,28 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 <p>Une entreprise est en état de faillite lorsque trois conditions sont réunies en même temps.</p>
 </div>
 </div>
-<div class="ifa-equation">
-<div class="ifa-eq__card">
-<svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M14 10h5a1 1 0 0 1 1 1v10"/><path d="M8 8h2M8 12h2M8 16h2M3 21h18"/></svg>
-<strong>Une entreprise</strong>
-<span>L'indépendant, même à titre complémentaire, et la profession libérale sont des entreprises au sens de la loi.</span>
-</div>
-<span class="ifa-eq__op" aria-hidden="true">+</span>
-<div class="ifa-eq__card">
-<svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true"><path d="M16 7.5A5 5 0 1 0 16 16.5"/><path d="M6 10.5h8M6 13.5h8"/><path d="M4 4l16 16"/></svg>
-<strong>Des paiements cessés</strong>
-<span>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</span>
-</div>
-<span class="ifa-eq__op" aria-hidden="true">+</span>
-<div class="ifa-eq__card">
-<svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg>
-<strong>Un crédit ébranlé</strong>
-<span>La confiance des partenaires s'est perdue : paiement comptant exigé, lignes de banque retirées, saisies qui se multiplient.</span>
-</div>
-<span class="ifa-eq__op ifa-eq__op--eq" aria-hidden="true">=</span>
-<a class="ifa-eq__result" href="comprendre/definition-faillite/">
-<strong>En état de faillite</strong>
-<span>Lire la définition complète</span>
+<div class="ifa-panels" data-ifa-panels>
+<article class="ifa-panel is-active" tabindex="0">
+<span class="ifa-panel__n" aria-hidden="true">1</span>
+<span class="ifa-panel__v" aria-hidden="true">Une entreprise</span>
+<svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M14 10h5a1 1 0 0 1 1 1v10"/><path d="M8 8h2M8 12h2M8 16h2M3 21h18"/></svg>
+<div class="ifa-panel__body"><h3>Une entreprise</h3><p>L'indépendant, même à titre complémentaire, et la profession libérale sont des entreprises au sens de la loi.</p></div>
+</article>
+<article class="ifa-panel" tabindex="0">
+<span class="ifa-panel__n" aria-hidden="true">2</span>
+<span class="ifa-panel__v" aria-hidden="true">Des paiements cessés</span>
+<svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M16 7.5A5 5 0 1 0 16 16.5"/><path d="M6 10.5h8M6 13.5h8"/><path d="M4 4l16 16"/></svg>
+<div class="ifa-panel__body"><h3>Des paiements cessés</h3><p>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</p></div>
+</article>
+<article class="ifa-panel" tabindex="0">
+<span class="ifa-panel__n" aria-hidden="true">3</span>
+<span class="ifa-panel__v" aria-hidden="true">Un crédit ébranlé</span>
+<svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg>
+<div class="ifa-panel__body"><h3>Un crédit ébranlé</h3><p>La confiance des partenaires s'est perdue : paiement comptant exigé, lignes de banque retirées, saisies qui se multiplient.</p></div>
+</article>
+<a class="ifa-panel ifa-panel--result" href="comprendre/definition-faillite/">
+<span class="ifa-panel__n" aria-hidden="true">=</span>
+<div class="ifa-panel__body"><h3>En état de faillite</h3><p>Les trois conditions sont réunies : l'entreprise est en état de faillite.</p><span class="ifa-panel__go">Lire la définition complète</span></div>
 </a>
 </div>
 </section>

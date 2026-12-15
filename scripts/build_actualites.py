@@ -48,7 +48,7 @@ TYPES = {
 REQUIRED_FIELDS = ("title", "date", "type", "themes", "resume")
 MAX_RELATED_ON_PAGE = 5
 MAX_SAME_THEME = 3
-MAX_HOME = 3
+MAX_HOME = 8
 
 _FRONT_MATTER_RE = re.compile(r"\A---\s*\n(.*?\n)---\s*\n", re.DOTALL)
 _ISO_DATE_RE = re.compile(r"\A\d{4}-\d{2}-\d{2}\Z")
