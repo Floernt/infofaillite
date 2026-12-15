@@ -14,6 +14,18 @@ Vous pouvez aussi [parcourir les notes par thème](themes.md).
 <!-- actualites:auto:start -->
 ## 2026
 
+<div class="ifa-note" data-type="jurisprudence" data-themes="periode-suspecte delais" markdown>
+
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-note__meta">Publiée le 15 décembre 2026 · Cour constitutionnelle, 24 septembre 2026</span>
+
+### [Date de cessation de paiement : appel en 15 jours](2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md)
+
+La Cour constitutionnelle juge que le délai de quinze jours pour interjeter appel d'un jugement qui fixe ou modifie la date de cessation de paiement, calculé à partir de sa publication au Moniteur belge (article XX.108, § 3, dernier alinéa), est compatible avec le droit d'accès au juge, du moins pour une partie qui avait déjà formé tierce opposition. Elle ne répond pas à la question de savoir si le curateur devrait aussi signifier ce jugement au failli.
+
+[Période suspecte et nullités](themes.md#periode-suspecte){ .ifa-tag } [Délais de procédure](themes.md#delais){ .ifa-tag }
+
+</div>
+
 <div class="ifa-note" data-type="pratique" data-themes="reprise-activite droits-failli delais" markdown>
 
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-note__meta">Publiée le 10 décembre 2026 · INASTI, « Je suis obligé d'interrompre mon activité ou de l'arrêter à cause de difficultés économiques. Et maintenant? », 1 septembre 2026</span>

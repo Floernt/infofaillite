@@ -44,3 +44,4 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 - [Liquidation déficitaire ou faillite](liquidation-deficitaire.md) : fermer une société endettée sans faillite, contrôles du tribunal et risques du dirigeant.
 - [Liquidation judiciaire en Belgique](liquidation-judiciaire.md) : ce que recouvre ce terme français, la dissolution judiciaire et son liquidateur, le passage à la faillite.
 - [Cessation d'activité ou faillite](cessation-d-activite.md) : l'indépendant qui arrête avec des dettes, démarches BCE, TVA et caisse sociale, faillite possible après l'arrêt.
+- [Radiation BCE](radiation-bce.md) : délai d'un mois, radiation d'office après une faillite ou une liquidation, conséquences et dettes qui subsistent.

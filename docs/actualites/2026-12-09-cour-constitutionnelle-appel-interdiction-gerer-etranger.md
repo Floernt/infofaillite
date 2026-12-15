@@ -87,7 +87,7 @@ Pour un dirigeant concerné, le délai d'appel est un délai de rigueur : voir a
 
 ## Sur le même thème
 
+- [Date de cessation de paiement : appel en 15 jours](2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md) — jurisprudence, 15 décembre 2026
+- [En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](2026-12-10-droit-passerelle-faillite-2026.md) — pratique, 10 décembre 2026
 - [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
-- [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](2026-11-19-publication-moniteur-voies-de-recours.md) — jurisprudence, 19 novembre 2026
-- [Interdiction professionnelle après faillite : une condamnation pénale antérieure n'empêche pas le tribunal de l'entreprise de sanctionner le dirigeant](2026-10-28-interdiction-non-bis-in-idem-condamnation-penale.md) — jurisprudence, 28 octobre 2026
 <!-- actualites:auto:end -->

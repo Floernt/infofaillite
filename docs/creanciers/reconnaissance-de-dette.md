@@ -82,7 +82,7 @@ La reconnaissance ne crée pas de délai propre : elle **interrompt** celui de l
 
 Pour un prêt, le délai est en principe de **dix ans**, celui des actions personnelles (article 2262bis). Les intérêts et tout ce qui est payable par année ou à des termes plus courts se prescrivent par **cinq ans** (article 2277).
 
-Après la prescription, il n'y a plus rien à interrompre ; le débiteur peut seulement renoncer à la prescription acquise (articles 2220 et 2221), ce que le juge apprécie. Autre moyen d'interrompre : la **mise en demeure** envoyée par un avocat ou un huissier, par recommandé avec accusé de réception et avec les mentions de l'article 2244, § 2. Elle ouvre un nouveau délai d'un an et ne joue qu'une fois.
+Après la prescription, il n'y a plus rien à interrompre ; le débiteur peut seulement renoncer à la prescription acquise (articles 2220 et 2221), ce que le juge apprécie. Autre moyen d'interrompre : la **mise en demeure** envoyée par un avocat ou un huissier, par recommandé avec accusé de réception et avec les mentions de l'article 2244, § 2. Elle ouvre un nouveau délai d'un an et ne joue qu'une fois. Les délais par type de dette et l'effet de la faillite sont détaillés dans [la prescription d'une dette](prescription-dette.md).
 
 ---
 

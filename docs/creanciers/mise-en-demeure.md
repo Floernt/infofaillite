@@ -64,7 +64,7 @@ Pour valoir mise en demeure, l'écrit doit dire **ce qui est dû, pourquoi, et q
 - le délai laissé au débiteur ;
 - la suite que vous donnerez à défaut de paiement (procédure, résolution).
 
-Si vous voulez qu'elle **interrompe la prescription**, les exigences sont plus strictes. L'article 2244, § 2, de l'ancien Code civil réserve cet effet à la mise en demeure envoyée **par l'avocat du créancier, par un huissier de justice** désigné à cette fin ou par un mandataire admis à plaider en vertu de l'article 728, § 3, du Code judiciaire, **par recommandé avec accusé de réception**, à un débiteur domicilié ou établi en Belgique. Elle doit contenir « de façon complète et explicite » huit mentions :
+Si vous voulez qu'elle **interrompe la prescription**, les exigences sont plus strictes. L'article 2244, § 2, de l'ancien Code civil réserve cet effet à la mise en demeure envoyée **par l'avocat du créancier, par un huissier de justice** désigné à cette fin ou par un mandataire admis à plaider en vertu de l'article 728, § 3, du Code judiciaire, **par recommandé avec accusé de réception**, à un débiteur domicilié ou établi en Belgique. Elle doit contenir « de façon complète et explicite » huit mentions : Les délais de prescription selon la dette sont repris dans [la prescription d'une dette](prescription-dette.md).
 
 | N° | Mention exigée par l'article 2244, § 2 |
 |---|---|

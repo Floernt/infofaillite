@@ -129,7 +129,7 @@ En règle générale, une créance née d'un contrat se prescrit par **dix ans**
 
 La prescription peut être **interrompue**, ce qui fait repartir le délai. Interrompent la prescription : la citation en justice, le commandement, la sommation de payer de la procédure de recouvrement par huissier et la saisie (article 2244, § 1er), ainsi que la reconnaissance de la dette par le débiteur (article 2248). Une **mise en demeure** envoyée par recommandé avec accusé de réception par l'avocat du créancier ou par un huissier l'interrompt aussi, mais une seule fois, et fait courir un nouveau délai d'un an (article 2244, § 2).
 
-Ne confondez pas la prescription avec le délai de déclaration dans une faillite : celui-ci est fixé par le jugement et ne dépasse pas trente jours (article XX.104) ; les autres délais de la procédure sont réunis sur la page [les délais importants](../delais.md).
+Ne confondez pas la prescription avec le délai de déclaration dans une faillite : celui-ci est fixé par le jugement et ne dépasse pas trente jours (article XX.104) ; les autres délais de la procédure sont réunis sur la page [les délais importants](../delais.md). Le détail des délais par type de dette, des actes interruptifs et de l'effet de la faillite figure dans [la prescription d'une dette](prescription-dette.md).
 
 ---
 
