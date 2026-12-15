@@ -5,7 +5,7 @@
    Bondi Blue #048ba8 (liens), Yellow Green #99c24d (touches), Graphite
    #2f2d2e (texte). Les variantes « -text » sont assombries (mode clair) ou
    éclaircies (mode sombre) pour garder un contraste lisible sur le petit texte.
-   Police : Inter (zensical.toml, [project.theme.font]).
+   Police : Plus Jakarta Sans (zensical.toml, [project.theme.font]).
    ========================================================================== */
 
 :root,
@@ -1689,3 +1689,42 @@ body { background: var(--ifa-bg); }
 }
 .md-typeset .ifa-hero__statue { right: clamp(1.5rem, 8vw, 11rem); }
 .md-typeset .ifa-hero h1 { font-size: clamp(2.1rem, min(4.5vw, 8vh), 5.2rem); }
+
+/* --- En-tête plus lisible : texte plus grand, plus contrasté, rien de coupé ---- */
+.ifa-header__inner { min-height: 4.4rem; gap: 1rem; }
+.ifa-brand { font-size: 1.45rem; }
+.ifa-mainnav { gap: .1rem; margin-left: 1.4rem; }
+.ifa-mainnav__link {
+  padding: 0 .8rem; font-size: .9rem; font-weight: 600; letter-spacing: -.005em;
+  color: var(--ifa-heading); border-top-width: 4px; border-bottom-width: 4px;
+}
+.ifa-mainnav__link:hover { border-bottom-color: #9db8ff; }
+.ifa-mainnav__link--active, .ifa-mainnav__link--active:hover { color: #0051ff; border-bottom-color: #0051ff; }
+.ifa-header__cta { font-size: .9rem; padding: .65rem 1.2rem; }
+.ifa-header .md-search__button { height: 2.6rem; font-size: .88rem; color: var(--ifa-fg); }
+@media screen and (max-width: 100em) {
+  .ifa-header .md-search__button { width: 2.6rem; padding: 0; justify-content: center; font-size: 0; }
+  .ifa-header .md-search__button::before { margin: 0; }
+  .ifa-header .md-search__button::after { display: none; }
+}
+@media screen and (min-width: 76.25em) and (max-width: 88em) {
+  .ifa-mainnav__link { padding: 0 .55rem; font-size: .86rem; }
+}
+
+/* Réglages Plus Jakarta Sans : titres moins serrés, barre qui tient sans coupure */
+.md-typeset h1, .md-typeset h2, .md-typeset h3, .md-typeset .ifa-hero h1 { letter-spacing: -.02em; word-spacing: .12em; }
+.ifa-brand { font-size: 1.3rem; letter-spacing: -.04em; }
+.ifa-mainnav { margin-left: .8rem; }
+.ifa-mainnav__link { padding: 0 .55rem; font-size: .84rem; }
+.ifa-header__inner { gap: .6rem; }
+.ifa-header .md-search { flex: 0 0 auto; width: auto; }
+.ifa-header .md-search__button { width: 2.6rem; min-width: 2.6rem; padding: 0; justify-content: center; overflow: hidden; }
+.ifa-header__cta { font-size: .84rem; padding: .6rem 1rem; flex: 0 0 auto; }
+@media screen and (min-width: 100.01em) {
+  .ifa-mainnav__link { padding: 0 .8rem; font-size: .9rem; }
+}
+.ifa-header .md-search__button::before { left: 50%; top: 50%; margin: -10px 0 0 -10px; }
+@media screen and (max-width: 92em) {
+  .ifa-header__cta { display: none; }
+  .ifa-mainnav__link { padding: 0 .5rem; }
+}

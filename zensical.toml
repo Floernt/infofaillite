@@ -358,7 +358,7 @@ toggle.name = "Passer en mode clair"
 # a monospaced font used in code blocks.
 # ----------------------------------------------------------------------------
 [project.theme.font]
-text = "Inter"
+text = "Plus Jakarta Sans"
 #code = "Jetbrains Mono"
 
 # ----------------------------------------------------------------------------
