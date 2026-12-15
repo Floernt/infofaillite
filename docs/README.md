@@ -84,19 +84,19 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 </div>
 <div class="ifa-equation">
 <div class="ifa-eq__card">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M14 10h5a1 1 0 0 1 1 1v10"/><path d="M8 8h2M8 12h2M8 16h2M3 21h18"/></svg>
+<svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M14 10h5a1 1 0 0 1 1 1v10"/><path d="M8 8h2M8 12h2M8 16h2M3 21h18"/></svg>
 <strong>Une entreprise</strong>
 <span>L'indépendant, même à titre complémentaire, et la profession libérale sont des entreprises au sens de la loi.</span>
 </div>
 <span class="ifa-eq__op" aria-hidden="true">+</span>
 <div class="ifa-eq__card">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7.5A5 5 0 1 0 16 16.5"/><path d="M6 10.5h8M6 13.5h8"/><path d="M4 4l16 16"/></svg>
+<svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true"><path d="M16 7.5A5 5 0 1 0 16 16.5"/><path d="M6 10.5h8M6 13.5h8"/><path d="M4 4l16 16"/></svg>
 <strong>Des paiements cessés</strong>
 <span>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</span>
 </div>
 <span class="ifa-eq__op" aria-hidden="true">+</span>
 <div class="ifa-eq__card">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg>
+<svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg>
 <strong>Un crédit ébranlé</strong>
 <span>La confiance des partenaires s'est perdue : paiement comptant exigé, lignes de banque retirées, saisies qui se multiplient.</span>
 </div>
