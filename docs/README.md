@@ -148,46 +148,38 @@ Vos droits, vos obligations et les délais de la faillite, article par article. 
 
 Chaque rubrique répond aux questions que l'on se pose réellement, dans l'ordre où elles se posent.
 
-<div class="ifa-tiles" markdown>
-<div class="ifa-tile ifa-tile--orange" markdown>
-<div class="ifa-tile__cover" markdown>
-<span class="ifa-kicker">Failli ou dirigeant</span>
-
+<div class="ifa-sits" markdown>
+<div class="ifa-sit ifa-sit--faillis" markdown>
 ### [Je suis en faillite](faillis/README.md)
-</div>
+
+Le jugement vient d'être prononcé. Indépendant ou dirigeant, voici ce qu'il faut faire, et dans quel ordre.
 
 - [Que faire la première semaine ?](faillis/checklist-premiere-semaine.md)
 - [Indépendant : mes dettes seront-elles effacées ?](faillis/effacement.md)
 - [Ma société est en faillite : suis-je responsable ?](faillis/responsabilite-dirigeant.md)
 </div>
-<div class="ifa-tile ifa-tile--bondi" markdown>
-<div class="ifa-tile__cover" markdown>
-<span class="ifa-kicker">Créancier</span>
-
+<div class="ifa-sit ifa-sit--creanciers" markdown>
 ### [Je suis créancier](creanciers/README.md)
-</div>
+
+Un client ou un partenaire est en faillite. Déclarez votre créance à temps et suivez son sort.
 
 - [Comment déclarer ma créance ?](creanciers/declarer-creance.md)
 - [Ma caution est-elle protégée ?](creanciers/suretes-cautions.md)
 - [Quand serai-je payé ?](creanciers/paiement-dividendes.md)
 </div>
-<div class="ifa-tile ifa-tile--yale" markdown>
-<div class="ifa-tile__cover" markdown>
-<span class="ifa-kicker">Les règles</span>
-
+<div class="ifa-sit ifa-sit--comprendre" markdown>
 ### [Comprendre la procédure](comprendre/README.md)
-</div>
+
+Qui intervient, ce qui se passe du jugement à la clôture, et ce que la loi permet d'éviter.
 
 - [Qu'est-ce qu'une faillite ?](comprendre/definition-faillite.md)
 - [Quel est le rôle du curateur ?](comprendre/acteurs.md)
 - [Existe-t-il des alternatives ?](comprendre/procedures-alternatives.md)
 </div>
-<div class="ifa-tile ifa-tile--green" markdown>
-<div class="ifa-tile__cover" markdown>
-<span class="ifa-kicker">Jurisprudence et doctrine</span>
+<div class="ifa-sit ifa-sit--actualites" markdown>
+### [Actualités du droit](actualites/README.md)
 
-### [Actualités](actualites/README.md)
-</div>
+Jurisprudence, doctrine et réformes du Livre XX, commentées et reliées au guide.
 
 - [Toutes les notes](actualites/README.md)
 - [Les notes par thème](actualites/themes.md)

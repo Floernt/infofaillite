@@ -253,6 +253,6 @@
   {% endif %}
   {% include "partials/fin-article.html" %}
   {% include "partials/feedback.html" %}
-  {% include "partials/contact.html" %}
+  {% if page.url != "contact/" %}{% include "partials/contact.html" %}{% endif %}
   {% include "partials/comments.html" %}
 {% endblock %}

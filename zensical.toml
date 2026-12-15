@@ -144,7 +144,7 @@ extra_css = ["stylesheets/extra.css"]
 # The path provided should be relative to the "docs_dir".
 #
 # Read more: https://zensical.org/docs/customization/#additional-javascript
-extra_javascript = ["javascripts/clicky.js", "javascripts/schema.js", "javascripts/actualites.js", "javascripts/faq.js", "javascripts/contact.js", "javascripts/anim.js", "javascripts/une.js", "javascripts/recherche.js", "javascripts/pagehead.js"]
+extra_javascript = ["javascripts/clicky.js", "javascripts/schema.js", "javascripts/actualites.js", "javascripts/faq.js", "javascripts/contact.js", "javascripts/anim.js", "javascripts/une.js", "javascripts/recherche.js", "javascripts/pagehead.js", "javascripts/filtres.js"]
 
 # ----------------------------------------------------------------------------
 # Section for configuring theme options

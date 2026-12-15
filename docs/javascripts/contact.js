@@ -28,7 +28,7 @@
       .then(function (x) {
         if (!x.ok) { montrer((x.j && x.j.erreur) || "L'envoi a échoué. Réessayez dans un instant."); btn.disabled = false; btn.textContent = texte; return; }
         form.classList.add("is-sent"); ok.hidden = false; btn.hidden = true;
-        Array.prototype.forEach.call(form.querySelectorAll("label, .ifa-contact__row"), function (e) { e.hidden = true; });
+        Array.prototype.forEach.call(form.querySelectorAll("label, fieldset, .ifa-contact__row, .ifa-cp__row"), function (e) { e.hidden = true; });
       })
       .catch(function () { montrer("Le serveur ne répond pas. Réessayez dans un instant."); btn.disabled = false; btn.textContent = texte; });
   });
@@ -42,4 +42,11 @@
   window.addEventListener("scroll", flottant, { passive: true });
   window.addEventListener("resize", flottant);
   document.addEventListener("DOMContentLoaded", flottant);
+})();
+
+/* Courriel du cabinet décodé côté navigateur (anti-collecte) */
+(function () {
+  document.querySelectorAll("[data-ifa-mail]").forEach(function (a) {
+    try { a.href = "mailto:" + atob(a.dataset.u) + "@" + atob(a.dataset.d); } catch (e) {}
+  });
 })();
