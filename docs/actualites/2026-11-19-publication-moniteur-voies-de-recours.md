@@ -27,7 +27,7 @@ description: Cour constitutionnelle, arrêt 155/2025 du 27 novembre 2025 - Menti
 keywords: publication jugement de faillite Moniteur belge, tierce opposition date
   de cessation de paiement, article XX.107, article XX.108, Cour constitutionnelle
   155/2025, voies de recours
-updated: '2026-12-09'
+updated: '2026-12-15'
 ---
 # La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge
 
@@ -69,6 +69,7 @@ Jusqu'à l'intervention du législateur, et au plus tard jusqu'au 31 décembre 2
 
 ## Sur le même thème
 
+- [Date de cessation de paiement : appel en 15 jours](2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md) — jurisprudence, 15 décembre 2026
+- [En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](2026-12-10-droit-passerelle-faillite-2026.md) — pratique, 10 décembre 2026
 - [Interdiction de gérer : appel prolongé à l'étranger](2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md) — jurisprudence, 9 décembre 2026
-- [Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md) — jurisprudence, 28 octobre 2026
 <!-- actualites:auto:end -->

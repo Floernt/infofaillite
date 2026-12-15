@@ -3,7 +3,7 @@ description: Les actualités du droit belge de la faillite classées par thème 
   créances, curateur, interdiction de gérer, période suspecte
 keywords: faillite belgique thèmes, jurisprudence effacement dettes, actualité déclaration
   de créance, interdiction de gérer jurisprudence
-updated: '2026-12-10'
+updated: '2026-12-15'
 ---
 # Les actualités par thème
 
@@ -35,6 +35,7 @@ Dans le guide : [Le curateur de faillite et le juge-commissaire](../comprendre/a
 
 Dans le guide : [La période suspecte et les nullités en faillite](../comprendre/periode-suspecte.md)
 
+- [Date de cessation de paiement : appel en 15 jours](2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md) — jurisprudence, 15 décembre 2026
 - [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](2026-11-19-publication-moniteur-voies-de-recours.md) — jurisprudence, 19 novembre 2026
 - [Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md) — jurisprudence, 28 octobre 2026
 
@@ -131,6 +132,7 @@ Dans le guide : [Les procédures alternatives à la faillite](../comprendre/proc
 
 Dans le guide : [Les délais importants à ne pas manquer](../delais.md) · [Le déroulement chronologique de la faillite](../comprendre/deroulement-chronologique.md)
 
+- [Date de cessation de paiement : appel en 15 jours](2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md) — jurisprudence, 15 décembre 2026
 - [En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](2026-12-10-droit-passerelle-faillite-2026.md) — pratique, 10 décembre 2026
 - [Interdiction de gérer : appel prolongé à l'étranger](2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md) — jurisprudence, 9 décembre 2026
 - [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](2026-11-19-publication-moniteur-voies-de-recours.md) — jurisprudence, 19 novembre 2026

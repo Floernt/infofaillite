@@ -8,7 +8,7 @@ keywords: liquidation déficitaire, liquidation déficitaire belgique, liquidati
 published: '2026-12-01'
 public:
 - dirigeant
-updated: '2026-12-04'
+updated: '2026-12-15'
 ---
 # Liquidation déficitaire ou faillite : comment fermer une société endettée ?
 
@@ -112,5 +112,6 @@ Florian Ernotte, avocat en droit de l'insolvabilité, accompagne les dirigeants 
 - [Votre société est en faillite : ce qui change pour vous](../faillis/societe-en-faillite.md)
 - [Votre responsabilité personnelle de dirigeant](../faillis/responsabilite-dirigeant.md)
 - [La période suspecte et les nullités](periode-suspecte.md)
+- [La radiation BCE après une liquidation ou une faillite](radiation-bce.md)
 - [Code des sociétés et des associations, livre 2, titre 8 (Justel)](https://www.ejustice.just.fgov.be/eli/loi/2019/03/23/2019A40586/justel)
 - [Code de droit économique, livre XX (Justel)](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel)

@@ -48,6 +48,7 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Reconnaissance de dette (validité en Belgique, prescription, faillite du débiteur) : https://infofaillite.be/creanciers/reconnaissance-de-dette/
   - Mise en demeure (forme, délai, intérêts, mentions de l'article 2244, rappel au consommateur, débiteur en faillite, mise en demeure du curateur) : https://infofaillite.be/creanciers/mise-en-demeure/
   - Action paulienne (article 5.243 du Code civil, conditions, effets, action oblique, article XX.114 en faillite) : https://infofaillite.be/creanciers/action-paulienne/
+  - Prescription d'une dette (délais de 6 mois à 10 ans, articles 2244 et 2262bis, obligation naturelle, faillite et article XX.165) : https://infofaillite.be/creanciers/prescription-dette/
   - Saisie conservatoire (articles 1413 à 1460 du Code judiciaire, célérité, juge des saisies, saisie-arrêt sur compte bancaire, durée de trois ans, suspension en faillite par l'article XX.120) : https://infofaillite.be/creanciers/saisie-conservatoire/
 - Comprendre la procédure : https://infofaillite.be/comprendre/
   - Définition de la faillite : https://infofaillite.be/comprendre/definition-faillite/
@@ -62,9 +63,10 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Tribunal de l'entreprise (compétences, neuf tribunaux et divisions, tribunal compétent pour une faillite) : https://infofaillite.be/comprendre/tribunal-de-l-entreprise/
   - Saisie sur salaire (montants insaisissables, calcul, procédure, effet de la faillite) : https://infofaillite.be/comprendre/saisie-sur-salaire/
   - Cessation d'activité ou faillite (indépendant qui arrête avec des dettes) : https://infofaillite.be/comprendre/cessation-d-activite/
+  - Radiation BCE (délai d'un mois, radiation d'office après faillite ou liquidation, articles III.42 et III.52, conséquences) : https://infofaillite.be/comprendre/radiation-bce/
   - Faillite rapportée (opposition, tierce opposition, appel contre le jugement de faillite) : https://infofaillite.be/comprendre/faillite-rapportee/
   - Guide pas à pas : faire aveu de faillite en six étapes : https://infofaillite.be/guides/aveu-de-faillite/
-- Questions fréquentes (71 questions, par profil et par thème) : https://infofaillite.be/faq/
+- Questions fréquentes (80 questions, par profil et par thème) : https://infofaillite.be/faq/
 - Pages utiles :
   - Délais importants : https://infofaillite.be/delais/
   - Glossaire : https://infofaillite.be/glossaire/

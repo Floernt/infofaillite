@@ -4,7 +4,7 @@ description: Comprendre la procédure de faillite en Belgique - Définition, act
 keywords: procédure de faillite belgique, déroulement faillite, curateur, juge-commissaire,
   période suspecte, clôture faillite, Livre XX Code de droit économique
 published: '2026-10-28'
-updated: '2026-12-06'
+updated: '2026-12-15'
 ---
 # Comprendre la procédure de faillite
 
@@ -44,3 +44,4 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 - [Liquidation déficitaire ou faillite](liquidation-deficitaire.md) : fermer une société endettée sans faillite, contrôles du tribunal et risques du dirigeant.
 - [Liquidation judiciaire en Belgique](liquidation-judiciaire.md) : ce que recouvre ce terme français, la dissolution judiciaire et son liquidateur, le passage à la faillite.
 - [Cessation d'activité ou faillite](cessation-d-activite.md) : l'indépendant qui arrête avec des dettes, démarches BCE, TVA et caisse sociale, faillite possible après l'arrêt.
+- [Radiation BCE](radiation-bce.md) : délai d'un mois, radiation d'office après une faillite ou une liquidation, conséquences et dettes qui subsistent.
