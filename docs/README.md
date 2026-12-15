@@ -121,19 +121,22 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 <span class="ifa-panel__n" aria-hidden="true">1</span>
 <span class="ifa-panel__v" aria-hidden="true">Une entreprise</span>
 <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M14 10h5a1 1 0 0 1 1 1v10"/><path d="M8 8h2M8 12h2M8 16h2M3 21h18"/></svg>
-<div class="ifa-panel__body"><h3>Une entreprise</h3><p>L'indépendant, même à titre complémentaire, et la profession libérale sont des entreprises au sens de la loi.</p></div>
+<div class="ifa-panel__body"><h3>Une entreprise</h3><p>Sont des entreprises au sens de la loi :</p>
+<ul class="ifa-panel__signs"><li>L'indépendant, même à titre complémentaire</li><li>La profession libérale</li></ul></div>
 </article>
 <article class="ifa-panel" tabindex="0">
 <span class="ifa-panel__n" aria-hidden="true">2</span>
 <span class="ifa-panel__v" aria-hidden="true">Des paiements cessés</span>
 <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M16 7.5A5 5 0 1 0 16 16.5"/><path d="M6 10.5h8M6 13.5h8"/><path d="M4 4l16 16"/></svg>
-<div class="ifa-panel__body"><h3>Des paiements cessés</h3><p>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</p></div>
+<div class="ifa-panel__body"><h3>Des paiements cessés</h3><p>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</p>
+<ul class="ifa-panel__signs"><li>Factures fournisseurs impayées depuis plusieurs mois</li><li>Loyers et salaires en retard</li><li>TVA et cotisations sociales en souffrance</li><li>Compte bancaire à découvert permanent</li></ul></div>
 </article>
 <article class="ifa-panel" tabindex="0">
 <span class="ifa-panel__n" aria-hidden="true">3</span>
 <span class="ifa-panel__v" aria-hidden="true">Un crédit ébranlé</span>
 <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg>
-<div class="ifa-panel__body"><h3>Un crédit ébranlé</h3><p>La confiance des partenaires s'est perdue : paiement comptant exigé, lignes de banque retirées, saisies qui se multiplient.</p></div>
+<div class="ifa-panel__body"><h3>Un crédit ébranlé</h3><p>La confiance des partenaires s'est perdue : paiement comptant exigé, lignes de banque retirées, saisies qui se multiplient.</p>
+<ul class="ifa-panel__signs"><li>Les fournisseurs exigent le paiement comptant</li><li>La banque retire ses lignes</li><li>Mises en demeure, commandements et saisies se multiplient</li></ul></div>
 </article>
 <a class="ifa-panel ifa-panel--result" href="comprendre/definition-faillite/">
 <span class="ifa-panel__n" aria-hidden="true">=</span>

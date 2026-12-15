@@ -1466,3 +1466,83 @@ body { background: var(--ifa-bg); }
   .md-typeset .ifa-hero__statue { right: -18%; height: 70%; opacity: .55; -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 100%); mask-image: linear-gradient(180deg, #000 0%, transparent 100%); }
   .md-typeset a.ifa-hero__card--gratuit { display: none; }
 }
+
+/* ==========================================================================
+   Hero : jamais de texte sur la statue. La statue suit la largeur de l'écran ; en dessous de 60 em elle passe sous le texte, en pleine vue.
+   ========================================================================== */
+.md-typeset .ifa-hero__statue { height: min(100%, 50vw); }
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-hero { min-height: 0; display: block; }
+  .md-typeset .ifa-hero__inner { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6rem; min-height: 0; padding: 2.2rem clamp(1.2rem, 5vw, 2.4rem) 2.4rem; }
+  .md-typeset .ifa-hero__text { max-width: 100%; }
+  .md-typeset .ifa-hero h1 { font-size: clamp(2rem, 8.4vw, 3.4rem); }
+  .md-typeset .ifa-hero__statue {
+    position: relative; right: auto; bottom: auto; height: auto; width: min(24rem, 82%); align-self: center; opacity: 1; margin: 0;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 100%); mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 100%);
+  }
+  .md-typeset .ifa-hero__card, .md-typeset a.ifa-hero__card--auteur, .md-typeset a.ifa-hero__card--gratuit { position: static; display: flex; max-width: none; }
+  .md-typeset a.ifa-hero__card--gratuit { display: block; text-align: left; }
+  .md-typeset .ifa-hero__card--stat { flex-direction: column; align-items: flex-start; }
+}
+
+/* ==========================================================================
+   Sobriété : moins d'effets décoratifs (ombres lumineuses, dégradés, verre, lévitations, étiquettes en capitales)
+   ========================================================================== */
+:root, [data-md-color-scheme="default"] { --ifa-radius: .8rem; }
+/* coins moins ronds, filets fins à la place des ombres */
+.md-typeset .ifa-note, .md-typeset .ifa-featured .ifa-feat, .md-typeset a.ifa-subtile, .md-typeset .ifa-tile, .md-typeset .ifa-answer, .md-typeset ul.ifa-figures li,
+.md-typeset .ifa-faq__item, .md-typeset details.ifa-faq__item, .md-typeset a.ifa-next__card, .md-typeset .ifa-author, .md-typeset .ifa-method__card, .md-typeset .ifa-recap,
+.md-typeset .ifa-stairs li, .md-typeset .ifa-deadlines li, .md-typeset .ifa-panel, .md-typeset .ifa-urgent, .md-typeset .ifa-hero__card, .md-typeset .ifa-cartouche,
+.md-typeset .admonition, .md-typeset details, .md-typeset table:not([class]), .ifa-filters, .ifa-sidecta, .ifa-contact__card, .md-sidebar--primary .md-nav--primary,
+.md-sidebar--secondary .md-nav--secondary, .md-typeset a.ifa-eq__result { border-radius: .8rem; }
+.md-typeset .ifa-contact__form, .ifa-contact__form { border-radius: .7rem; }
+.md-typeset .ifa-note, .md-typeset .ifa-featured .ifa-feat, .md-typeset a.ifa-subtile, .md-typeset .ifa-tile, .md-typeset ul.ifa-figures li, .md-typeset .ifa-faq__item,
+.md-typeset a.ifa-next__card, .md-typeset .ifa-stairs li, .md-typeset .ifa-deadlines li, .md-sidebar--primary .md-nav--primary, .md-sidebar--secondary .md-nav--secondary,
+.ifa-filters, .md-typeset .ifa-feat { box-shadow: 0 0 0 1px var(--ifa-line); }
+.md-typeset .ifa-note:hover, .md-typeset .ifa-featured .ifa-feat:hover, .md-typeset a.ifa-subtile:hover, .md-typeset a.ifa-next__card:hover, .md-typeset .ifa-tile:hover { box-shadow: 0 0 0 1.5px #0051ff; transform: none; }
+.md-typeset .ifa-hero__card { box-shadow: 0 0 0 1px rgba(12, 13, 16, .08); -webkit-backdrop-filter: none; backdrop-filter: none; background: #f4f3f0; }
+.md-typeset a.ifa-hero__card--auteur, .md-typeset a.ifa-hero__card--gratuit { background: none; box-shadow: none; }
+.ifa-header, [data-md-color-scheme="slate"] .ifa-header { -webkit-backdrop-filter: none; backdrop-filter: none; background: #fff; }
+.ifa-filters { -webkit-backdrop-filter: none; backdrop-filter: none; background: #fff; }
+/* pas de halo lumineux sous les boutons */
+.md-typeset a.ifa-pill--solid, .ifa-pill--solid, .ifa-header__cta, .ifa-floatcta, .md-typeset .ifa-btn, .md-typeset a.ifa-pill--line { box-shadow: none; }
+.md-typeset a.ifa-pill--line { box-shadow: inset 0 0 0 1.5px rgba(12, 13, 16, .18); }
+.ifa-sidecta__btn { box-shadow: none; }
+.ifa-floatcta { box-shadow: 0 0 0 1px rgba(255, 255, 255, .25); }
+/* aplats à la place des dégradés */
+.ifa-pagehead { background: #0b3bd6; border-radius: 0; }
+.ifa-sidecta, .ifa-contact__card { background: #0b3bd6; box-shadow: none; }
+.md-typeset .ifa-band.ifa-banner, .md-typeset .ifa-urgent { background: #0c0d10; --ifa-band-bg: #0c0d10; }
+.md-typeset a.ifa-panel--result, .md-typeset a.ifa-eq__result { background: #0b3bd6; box-shadow: none; }
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note { background: #0c0d10; }
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note:hover { background: #0b3bd6; }
+.md-typeset .ifa-tile--orange .ifa-tile__cover { background: #0b3bd6; }
+.md-typeset .ifa-tile--bondi .ifa-tile__cover { background: #0c0d10; }
+.md-typeset .ifa-tile--yale .ifa-tile__cover { background: #3a3d44; }
+.md-typeset .ifa-tile--green .ifa-tile__cover { background: #dfe6f8; color: #0c0d10; }
+.md-typeset .ifa-hero { background: #dcdbd6; }
+/* plus de lévitation ni d'oscillation */
+.ifa-js .ifa-hero__card.ifa-rv.is-in { animation: none; }
+.md-typeset .ifa-note:hover, .md-typeset a.ifa-eq__result:hover, .md-typeset .ifa-timeline li:hover { transform: none; }
+.ifa-js .ifa-rv { transform: translateY(10px); }
+/* étiquettes en petites capitales : en casse normale */
+.md-typeset .ifa-answer__label, .md-typeset .ifa-author__label, .md-typeset .ifa-next__rub, .ifa-filters__label, .md-typeset .ifa-panel__go, .md-typeset .ifa-tile__cover .ifa-kicker {
+  text-transform: none; letter-spacing: 0; font-size: .8rem; font-weight: 700;
+}
+/* escalier : numéro en texte, sans pastille ronde */
+.md-typeset .ifa-stairs li::before { position: static; width: auto; height: auto; border-radius: 0; background: none; color: #0051ff; display: block; font-size: .85rem; font-weight: 700; letter-spacing: 0; margin-bottom: .2rem; content: counter(ifa-stair, decimal-leading-zero); }
+.md-typeset .ifa-stairs li { padding-top: 1.2rem; }
+
+/* Panneaux des conditions : moins de vide, signes concrets sous la définition */
+.md-typeset .ifa-panels { height: 24rem; }
+.md-typeset .ifa-panel__body { max-width: 36rem; }
+.md-typeset .ifa-panel.is-active .ifa-panel__body { max-height: 18rem; }
+.md-typeset .ifa-panel__body h3 { font-size: 1.7rem; }
+.md-typeset ul.ifa-panel__signs { list-style: none; margin: 1rem 0 0 !important; padding: 1rem 0 0; border-top: 1px solid var(--ifa-line); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem 1.4rem; }
+.md-typeset .ifa-panel__signs li { margin: 0; padding-left: 1rem; position: relative; font-size: .82rem; line-height: 1.4; color: var(--ifa-heading); }
+.md-typeset .ifa-panel__signs li::before { content: ""; position: absolute; left: 0; top: .55em; width: .45rem; height: 2px; background: #0051ff; }
+.md-typeset .ifa-panel__n { font-size: 3.6rem; }
+@media screen and (max-width: 60em) { .md-typeset .ifa-panels { height: auto; } .md-typeset ul.ifa-panel__signs { grid-template-columns: minmax(0, 1fr); } }
+.md-typeset .ifa-hero__inner > p { display: contents; margin: 0; }
+@media screen and (max-width: 60em) { .md-typeset .ifa-hero__card--stat { order: 5; } .md-typeset a.ifa-hero__card--gratuit { order: 6; padding: 0 !important; } }
+.md-typeset .ifa-panel.is-active { box-shadow: 0 0 0 1.5px #0051ff; }
