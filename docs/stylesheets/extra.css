@@ -1998,3 +1998,25 @@ html { font-size: 112.5%; }
   .ifa-ph__facts span { font-size: .7rem; }
   .ifa-ph__cta { min-height: 2.8rem; padding: 0 1.2rem; font-size: .9rem; }
 }
+
+/* ==========================================================================
+   Fin des sur-titres en capitales espacées (motif d'IA) : sur-titres retirés,
+   étiquettes en casse normale, intertitres sobres.
+   Le seul texte en capitales qui reste est le titre du hero, comme sur l'accueil.
+   ========================================================================== */
+.ifa-ph__kicker, .ifa-pagehead .ifa-kicker { display: none !important; }
+.ifa-kicker, .md-typeset .ifa-kicker { text-transform: none; letter-spacing: 0; font-size: .9rem; font-weight: 600; }
+/* Intertitres des rubriques et des actualités : un vrai titre, sans filet ni capitales */
+.md-content__inner:has(> .ifa-subtiles) > h2, .md-content__inner:has(> .ifa-tiles) > h2, .md-content__inner:has(> .ifa-note) > h2 {
+  display: block; margin: 2.4rem 0 1rem; font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; text-transform: none; color: #0a1633; word-spacing: .05em;
+}
+.md-content__inner:has(> .ifa-subtiles) > h2::after, .md-content__inner:has(> .ifa-tiles) > h2::after { display: none; }
+/* Sommaire, filtres, pastilles, recherche, pied de page */
+.md-sidebar--secondary .md-nav__title { font-size: .95rem; font-weight: 800; letter-spacing: 0; text-transform: none; color: #0a1633; }
+.ifa-filters__label { font-size: .85rem; font-weight: 700; letter-spacing: 0; text-transform: none; color: #3f485c; }
+.md-typeset .ifa-type, .md-typeset .ifa-note .ifa-type, .md-typeset .ifa-note:hover .ifa-type, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note .ifa-type { font-size: .76rem; letter-spacing: 0; text-transform: none; font-weight: 700; }
+.ifa-footer__title { text-transform: none; letter-spacing: 0; font-size: .95rem; }
+.md-typeset .ifa-tile__cover .ifa-kicker { font-size: .85rem; letter-spacing: 0; text-transform: none; font-weight: 600; }
+.md-typeset .ifa-filters__label, .ifa-filters .ifa-filters__label { text-transform: none !important; letter-spacing: 0 !important; font-size: .85rem !important; }
+.md-nav__title .md-ellipsis, .md-footer__direction, .md-footer small { text-transform: none !important; letter-spacing: 0 !important; }
+.md-typeset .ifa-hero__card--auteur strong, .md-typeset .ifa-hero__card--auteur u, .md-typeset .ifa-hero a.ifa-hero__card--auteur * { text-transform: none !important; letter-spacing: 0 !important; }

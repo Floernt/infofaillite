@@ -15,7 +15,7 @@
     ".f input::placeholder{color:#7b869c;font-weight:400}",
     ".k{padding:8px 0 14px}",
     ".b{margin:0 10px!important;gap:2px!important;line-height:1.4!important}",
-    ".A{color:#7b869c!important;font-size:12px!important;font-weight:600;letter-spacing:.06em!important;text-transform:uppercase;padding:10px 24px 6px!important;margin:0!important}",
+    ".A{color:#7b869c!important;font-size:12px!important;font-weight:600;letter-spacing:0!important;text-transform:none;padding:10px 24px 6px!important;margin:0!important}",
     ".a{padding:13px 14px!important;border-radius:14px!important}",
     ".a.h:before,.a:hover:before{background:#f1f5ff!important}",
     ".x{font-size:16px!important;font-weight:700;line-height:1.35;color:#0a1633;letter-spacing:-.01em;word-spacing:.08em}",
@@ -29,7 +29,7 @@
     ".i{background:#f6f8fd!important;width:220px}",
     ".i.l{width:0!important}",
     ".F{font-size:15px!important;font-weight:700!important;color:#0a1633}",
-    ".I{font-size:12px!important;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.6!important}",
+    ".I{font-size:13px!important;font-weight:700;letter-spacing:0;text-transform:none;opacity:.7!important}",
     ".o{font-size:13px!important}",
     ".r svg{stroke:#0a1633}",
     "@media (max-width:680px){.n{width:100%!important;height:100%!important;border-radius:0!important}}"
