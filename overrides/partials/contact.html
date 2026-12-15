@@ -1,0 +1,47 @@
+{#-
+  Bloc de contact posé au pied de chaque page (guides, notes, rubriques, accueil) : la demande part par le poste
+  d'infofaillite.be (docs/javascripts/contact.js) vers l'avocat. Aucun numéro de téléphone affiché.
+-#}
+<section class="ifa-contact" id="contact-cabinet" aria-labelledby="contact-titre">
+  <div class="ifa-contact__card">
+    <div class="ifa-contact__intro">
+      <h2 id="contact-titre">Parlez-en à un avocat.</h2>
+      <p>Ce guide informe, il ne remplace pas l'analyse de votre dossier. Décrivez votre situation : Florian Ernotte, avocat, vous répond par courriel.</p>
+      <ul class="ifa-contact__points">
+        <li>Une réponse écrite, pas un démarchage</li>
+        <li>Vos informations ne servent qu'à vous répondre</li>
+        <li>Le conseil personnalisé est payant, l'information du site reste gratuite</li>
+      </ul>
+      <div class="ifa-contact__who">
+        <img src="https://avroy.be/wp-content/uploads/2026/03/Avroy-avocats-3-scaled.jpg" alt="" width="56" height="56" loading="lazy" decoding="async">
+        <span><strong>Florian Ernotte</strong><em>Avocat, droit de l'insolvabilité</em></span>
+      </div>
+    </div>
+    <form class="ifa-contact__form" data-ifa-contact novalidate>
+      <div class="ifa-contact__row">
+        <label>Nom<input name="nom" type="text" autocomplete="name" required maxlength="120"></label>
+        <label>Adresse électronique<input name="courriel" type="email" autocomplete="email" required maxlength="160"></label>
+      </div>
+      <div class="ifa-contact__row">
+        <label><span>Téléphone <small>(facultatif)</small></span><input name="telephone" type="tel" autocomplete="tel" maxlength="40"></label>
+        <label>Vous êtes
+          <select name="profil">
+            <option value="">Choisir</option>
+            <option>Failli ou indépendant en difficulté</option>
+            <option>Dirigeant de société</option>
+            <option>Créancier</option>
+            <option>Travailleur</option>
+            <option>Autre</option>
+          </select>
+        </label>
+      </div>
+      <label>Votre question<textarea name="message" rows="4" required maxlength="3000" placeholder="Où en êtes-vous ? Quelle décision devez-vous prendre ?"></textarea></label>
+      <input class="ifa-contact__piege" type="text" name="site_web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="ifa-contact__accord"><input type="checkbox" name="consentement" required> J'accepte que le cabinet utilise ces informations pour me répondre.</label>
+      <p class="ifa-contact__erreur" role="alert" hidden></p>
+      <button class="ifa-pill ifa-pill--solid" type="submit">Envoyer ma question</button>
+      <p class="ifa-contact__ok" role="status" hidden><strong>Merci, votre question est partie.</strong> Florian Ernotte vous répond par courriel.</p>
+    </form>
+  </div>
+</section>
+<a class="ifa-floatcta" href="#contact-cabinet" data-ifa-floatcta>Poser une question</a>

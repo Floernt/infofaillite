@@ -148,7 +148,17 @@
 {% block tabs %}{% endblock %}
 
 {% block hero %}
-  <section class="ifa-pagehead">
+  {% set _hero = page.meta.hero if (page.meta and page.meta.hero) else none %}
+  {% set _slug = (page.url | split('/') | first) if page.url else '' %}
+  {#- Une statue et une teinte par rubrique ; les notes d'actualité reprennent celles de la rubrique -#}
+  {% if _is_note or _slug == 'actualites' %}{% set _img = 'statue-chrome-alpha' %}{% set _flip = false %}{% set _kind = 'bust' %}
+  {% elif _slug == 'faillis' %}{% set _img = 'statue-justice-gris' %}{% set _flip = false %}{% set _kind = 'full' %}
+  {% elif _slug == 'creanciers' %}{% set _img = 'statue-justice' %}{% set _flip = false %}{% set _kind = 'full' %}
+  {% elif _slug == 'comprendre' %}{% set _img = 'statue-chrome-alpha' %}{% set _flip = true %}{% set _kind = 'bust' %}
+  {% elif _slug == 'guides' %}{% set _img = 'statue-justice-gris' %}{% set _flip = true %}{% set _kind = 'full' %}
+  {% else %}{% set _img = 'statue-justice' %}{% set _flip = true %}{% set _kind = 'full' %}
+  {% endif %}
+  <section class="ifa-pagehead ifa-ph ifa-ph--{{ _slug if _slug else 'page' }}{% if _hero %} ifa-ph--hub{% endif %}{% if _flip %} ifa-ph--flip{% endif %} ifa-ph--{{ _kind }}">
     <div class="md-grid ifa-pagehead__inner">
       <nav class="ifa-crumbs" aria-label="Fil d'Ariane">
         <a href="{{ base_url }}/">Accueil</a>
@@ -160,18 +170,37 @@
           <a href="{{ 'actualites/' | url }}">Actualités</a>
         {% endif %}
       </nav>
-      {% if _section %}
-        <span class="ifa-kicker">{{ _section.title }}</span>
-      {% elif _is_note %}
-        <span class="ifa-kicker">{{ _types[page.meta.type] | d(page.meta.type) }}</span>
-      {% endif %}
-      {% if _has_h1 %}
-        {{ _h1_parts | first }}</h1>
+      {% if _hero %}
+        <span class="ifa-ph__kicker">{{ _hero.kicker }}</span>
+        {% if _has_h1 %}{{ _h1_parts | first }}</h1>{% else %}<h1>{{ page.title }}</h1>{% endif %}
+        <p class="ifa-ph__lede">{{ _hero.lede }}</p>
+        <div class="ifa-ph__actions">
+          {% for a in _hero.actions %}
+            <a class="ifa-ph__cta{% if a.primary %} ifa-ph__cta--primary{% endif %}" href="{{ a.href }}">{{ a.label }}</a>
+          {% endfor %}
+        </div>
+        <ul class="ifa-ph__facts">
+          {% for f in _hero.facts %}
+            <li>
+              {% if f.count %}<strong data-count="{{ f.count }}">&nbsp;</strong>{% else %}<strong>{{ f.value }}</strong>{% endif %}
+              <span>{{ f.label }}</span>
+            </li>
+          {% endfor %}
+        </ul>
       {% else %}
-        <h1>{{ page.meta.title if (page.meta and page.meta.title) else page.title }}</h1>
+        {% if _section %}
+          <span class="ifa-ph__kicker">{{ _section.title }}</span>
+        {% elif _is_note %}
+          <span class="ifa-ph__kicker">{{ _types[page.meta.type] | d(page.meta.type) }}</span>
+        {% endif %}
+        {% if _has_h1 %}
+          {{ _h1_parts | first }}</h1>
+        {% else %}
+          <h1>{{ page.meta.title if (page.meta and page.meta.title) else page.title }}</h1>
+        {% endif %}
       {% endif %}
       {#- Profil de lecteur concerné (front matter `public`) -#}
-      {% if page.meta and page.meta.public %}
+      {% if page.meta and page.meta.public and not _hero %}
         <div class="ifa-public">
           <span class="ifa-public__label">Cette page concerne :</span>
           {% for p in page.meta.public %}
@@ -179,10 +208,12 @@
           {% endfor %}
         </div>
       {% endif %}
-      {% if page.meta and page.meta.updated and not _is_note %}
-        <div class="ifa-pagehead__meta">Mise à jour le {{ format_fr(page.meta.updated) }}{% if _is_fond %} · Par <a href="{{ 'a-propos/' | url }}">Florian Ernotte</a>, avocat{% endif %}</div>
+      {% if page.meta and page.meta.updated and not _is_note and not _hero %}
+        {% set _min = ((((page.content | striptags | split(' ')) | list | length) // 210) + 1) %}
+        <div class="ifa-pagehead__meta">Mise à jour le {{ format_fr(page.meta.updated) }}{% if _is_fond %} · Par <a href="{{ 'a-propos/' | url }}">Florian Ernotte</a>, avocat{% endif %}{% if _is_fond and _min > 1 %} · {{ _min }} min de lecture{% endif %}</div>
       {% endif %}
     </div>
+    <img class="ifa-pagehead__statue" src="{{ ('assets/images/' ~ _img ~ '.webp') | url }}" alt="" width="928" height="1152" loading="eager" decoding="async">
   </section>
 {% endblock %}
 
@@ -209,6 +240,7 @@
       {% endif %}
     </div>
   {% endif %}
+  {% include "partials/tete-article.html" %}
   {% if _has_h1 %}
     {%- for part in _h1_parts -%}
       {%- if not loop.first -%}
@@ -219,6 +251,8 @@
   {% else %}
     {{ page.content }}
   {% endif %}
+  {% include "partials/fin-article.html" %}
   {% include "partials/feedback.html" %}
+  {% if page.url != "contact/" %}{% include "partials/contact.html" %}{% endif %}
   {% include "partials/comments.html" %}
 {% endblock %}

@@ -5,7 +5,7 @@
    Bondi Blue #048ba8 (liens), Yellow Green #99c24d (touches), Graphite
    #2f2d2e (texte). Les variantes « -text » sont assombries (mode clair) ou
    éclaircies (mode sombre) pour garder un contraste lisible sur le petit texte.
-   Police : Albert Sans (zensical.toml, [project.theme.font]).
+   Police : Plus Jakarta Sans (zensical.toml, [project.theme.font]).
    ========================================================================== */
 
 :root,
@@ -147,8 +147,8 @@ body { background: var(--ifa-bg); }
 .ifa-mainnav__link {
   display: flex;
   align-items: center;
-  padding: 0 .6rem;
-  font-size: .8rem;
+  padding: 0 .5rem;
+  font-size: .78rem;
   font-weight: 600;
   color: var(--ifa-fg);
   white-space: nowrap;
@@ -414,6 +414,85 @@ body { background: var(--ifa-bg); }
 @media screen and (max-width: 60em) {
   .md-typeset .ifa-opening { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
 }
+
+/* --- Hero plein écran (référence Arounda, pâte Okoma) : pas de cadre, statue grise devant le titre, cartes flottantes ---- */
+.md-typeset .ifa-opening { display: block; padding: 0 0 2rem; }
+.md-main__inner:has(.ifa-home) { margin-top: 0; }
+.md-main__inner:has(.ifa-home) .md-content__inner { margin-top: 0; padding-top: 0; }
+.ifa-home .md-content__inner::before { display: none; }
+/* Largeur de lecture des pages de contenu : environ 75 caractères par ligne */
+.md-content:not(.ifa-home) .md-content__inner { max-width: 46rem; margin-inline: auto; }
+/* Le conteneur du site passe à 80rem : en-tête, hero et contenu partagent le même alignement */
+.md-grid { max-width: 80rem; }
+.md-typeset .ifa-hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  width: 100vw; margin-left: calc(50% - 50vw);
+  min-height: max(40rem, calc(100vh - 3.6rem));
+  display: flex; align-items: center;
+  color: var(--ifa-heading);
+  background:
+    radial-gradient(45% 70% at 76% 48%, #ffffff 0%, rgba(255, 255, 255, 0) 70%),
+    radial-gradient(60% 80% at 0% 100%, #dfe8fb 0%, rgba(223, 232, 251, 0) 60%),
+    linear-gradient(160deg, #f7f9fe 0%, #e8eefb 100%);
+}
+.md-typeset .ifa-hero__inner {
+  position: relative; width: 100%; max-width: 80rem; margin: 0 auto; min-height: inherit;
+  padding: 2rem clamp(1.4rem, 4vw, 4rem) 6.5rem; display: flex; align-items: center;
+}
+.md-typeset .ifa-hero__text { position: relative; z-index: 1; max-width: min(46rem, 62%); }
+.md-typeset .ifa-hero__statue {
+  position: absolute; z-index: 2; right: clamp(2rem, 11vw, 12rem); bottom: -3rem; height: calc(100% + 1rem); max-height: 62rem; width: auto; max-width: none; margin: 0;
+  filter: drop-shadow(0 30px 40px rgba(10, 22, 51, .22)); pointer-events: none;
+}
+.md-typeset .ifa-hero .ifa-kicker { color: #0051ff; display: inline-block; margin-bottom: 1.1rem; font-size: .72rem; }
+.md-typeset .ifa-hero h1 {
+  color: var(--ifa-heading); font-size: clamp(2.1rem, 4.3vw, 4.1rem); line-height: .97; font-weight: 800;
+  letter-spacing: -.04em; text-transform: uppercase; margin: 0 0 1.4rem;
+}
+.md-typeset .ifa-hero h1 em { font-style: normal; color: #0051ff; }
+.md-typeset .ifa-hero .ifa-lead { color: var(--ifa-fg-muted); font-size: clamp(.95rem, 1.15vw, 1.1rem); max-width: 48ch; margin: 0; }
+.md-typeset .ifa-hero .ifa-ctas { gap: .7rem; margin-top: 1.7rem; }
+.md-typeset a.ifa-pill {
+  display: inline-flex; align-items: center; min-height: 3.2rem; padding: 0 1.6rem; border-radius: 999px;
+  font-weight: 700; font-size: 1rem; text-decoration: none; cursor: pointer; border: 0;
+  transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
+}
+.md-typeset a.ifa-pill--solid, .ifa-pill--solid { background: #0051ff; color: #fff; box-shadow: 0 14px 30px -12px rgba(0, 81, 255, .75); }
+.md-typeset a.ifa-pill--solid:hover { background: #0044d6; color: #fff; transform: translateY(-1px); text-decoration: none; }
+.md-typeset a.ifa-pill--line { background: #fff; color: var(--ifa-heading); box-shadow: inset 0 0 0 1.5px #cdd6ea; }
+.md-typeset a.ifa-pill--line:hover { background: #f4f7fd; text-decoration: none; transform: translateY(-1px); }
+.md-typeset .ifa-hero__card {
+  position: absolute; z-index: 3; display: flex; align-items: center; gap: .9rem; padding: 1rem 1.25rem; border-radius: 1.3rem;
+  background: rgba(255, 255, 255, .88); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  box-shadow: 0 22px 46px -20px rgba(10, 22, 51, .4), 0 0 0 1px rgba(255, 255, 255, .9) inset; color: var(--ifa-heading); text-decoration: none;
+  transition: transform .2s ease;
+}
+.md-typeset .ifa-hero__card:hover { transform: translateY(-3px); text-decoration: none; }
+.md-typeset .ifa-hero__card--stat { top: 3.2rem; right: clamp(1.4rem, 4vw, 4rem); flex-direction: column; align-items: flex-start; gap: .1rem; min-width: 12rem; }
+.md-typeset .ifa-hero__card--stat span { font-size: .74rem; font-weight: 700; color: var(--ifa-fg-muted); }
+.md-typeset .ifa-hero__card--stat strong { font-size: 2.8rem; line-height: 1; letter-spacing: -.04em; color: #0051ff; }
+.md-typeset .ifa-hero__card--stat em { font-style: normal; font-size: .82rem; color: var(--ifa-fg-muted); }
+.md-typeset .ifa-hero__card--auteur { left: clamp(1.4rem, 4vw, 4rem); bottom: 2.4rem; }
+.md-typeset .ifa-hero__card--auteur i {
+  display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: #0a1633; color: #fff;
+  font-style: normal; font-weight: 800; font-size: .85rem; letter-spacing: .04em;
+}
+.md-typeset .ifa-hero__card--auteur strong { display: block; font-size: 1rem; line-height: 1.2; }
+.md-typeset .ifa-hero__card--auteur em { display: block; font-style: normal; font-size: .76rem; color: var(--ifa-fg-muted); }
+.md-typeset .ifa-hero__card--gratuit { right: clamp(1.4rem, 4vw, 4rem); bottom: 2.4rem; flex-direction: column; align-items: flex-start; gap: .1rem; max-width: 15rem; }
+.md-typeset .ifa-hero__card--gratuit span { font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #0051ff; }
+.md-typeset .ifa-hero__card--gratuit strong { font-size: 1.15rem; line-height: 1.15; }
+.md-typeset .ifa-hero__card--gratuit em { font-style: normal; font-size: .74rem; color: var(--ifa-fg-muted); }
+.md-typeset .ifa-opening .ifa-featured { margin-top: 2.4rem; }
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-hero { min-height: 44rem; align-items: flex-start; }
+  .md-typeset .ifa-hero__inner { padding-bottom: 9rem; align-items: flex-start; }
+  .md-typeset .ifa-hero__statue { right: -22%; height: 56%; opacity: .45; z-index: 0; }
+  .md-typeset .ifa-hero__text { max-width: 100%; }
+  .md-typeset .ifa-hero__card--stat, .md-typeset .ifa-hero__card--gratuit { display: none; }
+  .md-typeset .ifa-hero__card--auteur { right: 1.4rem; }
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset a.ifa-pill, .md-typeset .ifa-hero__card { transition: none; } }
 
 /* Bandes pleine largeur dans le contenu */
 .md-typeset .ifa-band {
@@ -719,3 +798,1529 @@ body { background: var(--ifa-bg); }
   .md-typeset .ifa-opening { padding-top: 1.2rem; }
   .ifa-pagehead__inner { padding-top: 1.2rem; padding-bottom: 1.4rem; }
 }
+
+/* ==========================================================================
+   Habillage cobalt (pâte Okoma) sur tout le site : accent cobalt, cartes arrondies, bandeaux de page, formulaire de contact.
+   Placé en fin de feuille pour l'emporter sur la palette d'origine (jaune d'or → cobalt).
+   ========================================================================== */
+:root, [data-md-color-scheme="default"] {
+  --ifa-orange: #0051ff;
+  --ifa-orange-text: #0041cc;
+  --ifa-orange-soft: #eaf1ff;
+  --ifa-heading: #0a1633;
+  --ifa-bg-soft: #f4f7fd;
+  --ifa-line: #e1e7f3;
+  --ifa-footer-bg: #07154a;
+  --md-accent-fg-color: #0051ff;
+  --md-accent-fg-color--transparent: rgba(0, 81, 255, .1);
+  --md-typeset-a-color: #0041cc;
+  --md-primary-fg-color: #0a1633;
+  --ifa-radius: 1.25rem;
+}
+[data-md-color-scheme="slate"] {
+  --ifa-orange: #4d8dff;
+  --ifa-orange-text: #8db3ff;
+  --ifa-orange-soft: #14224a;
+  --md-accent-fg-color: #4d8dff;
+  --md-typeset-a-color: #8db3ff;
+}
+
+/* En-tête : verre clair, bouton de contact en pastille */
+.ifa-header { background: rgba(255, 255, 255, .86); -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px); box-shadow: 0 1px 0 var(--ifa-line); }
+[data-md-color-scheme="slate"] .ifa-header { background: rgba(22, 29, 41, .85); }
+.ifa-header__cta {
+  align-self: center; margin-left: .2rem; padding: .5rem .95rem; border-radius: 999px; background: #0051ff; color: #fff !important;
+  font-weight: 700; font-size: .78rem; white-space: nowrap; box-shadow: 0 8px 20px -10px rgba(0, 81, 255, .8); transition: transform .15s ease, background .15s ease;
+}
+.ifa-header__cta:hover { background: #0044d6; transform: translateY(-1px); }
+@media screen and (max-width: 76.1875em) { .ifa-header__cta { display: none; } }
+
+/* Bandeau de chaque page : cobalt profond, texte blanc, bas arrondi */
+.ifa-pagehead {
+  background: radial-gradient(60% 120% at 85% 0%, #2f7bff 0%, rgba(47, 123, 255, 0) 60%), linear-gradient(120deg, #0a2fb8 0%, #0051ff 100%);
+  border-bottom: 0; border-radius: 0 0 2rem 2rem; color: #fff;
+}
+.ifa-pagehead h1 { color: #fff; font-weight: 800; }
+.ifa-pagehead .ifa-crumbs, .ifa-pagehead .ifa-crumbs a, .ifa-pagehead .ifa-pagehead__meta, .ifa-pagehead .ifa-public__label { color: rgba(255, 255, 255, .78); }
+.ifa-pagehead .ifa-crumbs a:hover { color: #fff; }
+.ifa-pagehead .ifa-kicker { color: #cfe0ff; }
+.ifa-pagehead .ifa-pagehead__meta a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.ifa-pagehead .ifa-public__tag { background: rgba(255, 255, 255, .18) !important; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .35); }
+.ifa-pagehead .ifa-type, .ifa-pagehead .ifa-tag { color: #fff; }
+
+/* Cartes et blocs arrondis */
+.md-typeset .admonition, .md-typeset details { border-radius: var(--ifa-radius); border: 0; box-shadow: 0 0 0 1px var(--ifa-line), 0 14px 30px -22px rgba(10, 22, 51, .3); overflow: hidden; }
+.md-typeset table:not([class]) { border-radius: var(--ifa-radius); overflow: hidden; border: 0; box-shadow: 0 0 0 1px var(--ifa-line); }
+.md-typeset table:not([class]) th { background: #eaf1ff; color: var(--ifa-heading); border: 0; }
+.md-typeset .ifa-cartouche { border-radius: var(--ifa-radius); }
+.md-typeset .ifa-subtiles { border: 0; gap: .8rem; margin: 1.4rem 0 2.2rem; }
+.md-typeset a.ifa-subtile {
+  border: 0; border-radius: var(--ifa-radius); padding: 1.3rem 1.3rem 1.4rem;
+  box-shadow: 0 0 0 1px var(--ifa-line), 0 16px 34px -24px rgba(10, 22, 51, .35); transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+.md-typeset a.ifa-subtile:hover { transform: translateY(-3px); background: #fff; box-shadow: 0 0 0 1.5px #0051ff, 0 22px 40px -22px rgba(0, 81, 255, .5); }
+.md-typeset a.ifa-subtile::before { color: #0051ff; }
+.md-typeset .ifa-featured { border-top: 0; }
+.md-typeset .ifa-feat { border-bottom: 0; background: #fff; border-radius: var(--ifa-radius); padding: 1.1rem 1.3rem; margin-top: .7rem; box-shadow: 0 0 0 1px var(--ifa-line), 0 14px 30px -24px rgba(10, 22, 51, .3); }
+.md-typeset .ifa-band { --ifa-band-bg: #f4f7fd; }
+.md-typeset .ifa-type { background: #fff; }
+.md-typeset .ifa-more::after, .md-typeset .ifa-arrow::after { color: #0051ff; }
+
+/* Boutons existants en pastille cobalt */
+.md-typeset .ifa-btn { border-radius: 999px; background: #0051ff; color: #fff; padding: .7rem 1.3rem; box-shadow: 0 10px 24px -10px rgba(0, 81, 255, .7); }
+.md-typeset .ifa-btn--ghost { background: transparent; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .55); }
+
+/* Menu de rubrique et sommaire : indicateur cobalt */
+.md-nav__link--active, .md-nav__item--active > .md-nav__link { color: #0051ff !important; }
+
+/* Pied de page : cobalt nuit */
+.ifa-footer, .md-footer { background: var(--ifa-footer-bg); }
+
+/* Contact : carte cobalt au pied de chaque page */
+.ifa-contact { padding: 2.2rem 0 1rem; clear: both; container-type: inline-size; }
+.ifa-contact__card {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.6rem; padding: clamp(1.3rem, 3.4vw, 2.4rem); border-radius: 1.6rem; color: #fff;
+  background: radial-gradient(55% 90% at 90% 0%, #2f7bff 0%, rgba(47, 123, 255, 0) 65%), linear-gradient(130deg, #0a2fb8 0%, #0051ff 100%);
+  box-shadow: 0 30px 60px -34px rgba(0, 41, 140, .7);
+}
+.md-typeset .ifa-contact__kicker { display: block; font-size: .7rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #cfe0ff; }
+.md-typeset .ifa-contact h2 { margin: .5rem 0 .7rem; font-size: clamp(1.6rem, 3.2vw, 2.3rem); line-height: 1.05; font-weight: 800; letter-spacing: -.035em; color: #fff; }
+.md-typeset .ifa-contact h2 .headerlink { display: none; }
+.md-typeset .ifa-contact p { color: rgba(255, 255, 255, .88); font-size: .92rem; }
+.md-typeset .ifa-contact__points { list-style: none; margin: 1rem 0 0 !important; padding: 0; display: grid; gap: .5rem; }
+.md-typeset .ifa-contact__points li { margin: 0; padding-left: 1.5rem; position: relative; font-size: .82rem; color: rgba(255, 255, 255, .9); }
+.md-typeset .ifa-contact__points li::before { content: ""; position: absolute; left: 0; top: .35rem; width: .9rem; height: .9rem; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px rgba(255, 255, 255, .22); }
+.ifa-contact__form { background: #fff; color: var(--ifa-fg); border-radius: 1.4rem; padding: 1.3rem; display: grid; gap: .8rem; box-shadow: 0 24px 50px -28px rgba(2, 12, 90, .7); }
+.ifa-contact__row { display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+@container (min-width: 34rem) { .ifa-contact__row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@container (min-width: 62rem) { .ifa-contact__card { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2rem; border-radius: 2rem; } }
+.ifa-contact__form label { display: grid; gap: .3rem; font-size: .72rem; font-weight: 700; color: var(--ifa-heading); }
+.ifa-contact__form small { font-weight: 500; color: var(--ifa-fg-muted); }
+.ifa-contact__form input[type=text], .ifa-contact__form input[type=email], .ifa-contact__form input[type=tel], .ifa-contact__form select, .ifa-contact__form textarea {
+  width: 100%; font: inherit; font-size: .9rem; font-weight: 500; color: var(--ifa-fg); background: #f4f7fd; border: 1.5px solid transparent; border-radius: .8rem;
+  padding: .7rem .85rem; outline: none; transition: border-color .15s ease, background .15s ease;
+}
+.ifa-contact__form textarea { resize: vertical; min-height: 6rem; }
+.ifa-contact__form input:focus, .ifa-contact__form select:focus, .ifa-contact__form textarea:focus { border-color: #0051ff; background: #fff; }
+.ifa-contact__form .ifa-contact__accord { display: flex; align-items: flex-start; gap: .55rem; font-weight: 500; font-size: .74rem; color: var(--ifa-fg-muted); }
+.ifa-contact__accord input { margin-top: .15rem; accent-color: #0051ff; }
+.ifa-contact__piege { position: absolute !important; left: -9999px !important; width: 1px !important; height: 1px !important; opacity: 0 !important; }
+.ifa-contact__form .ifa-pill { justify-content: center; width: 100%; min-height: 3rem; border: 0; font: inherit; font-weight: 700; border-radius: 999px; cursor: pointer; background: #0051ff; color: #fff; }
+.ifa-contact__form .ifa-pill:hover { background: #0044d6; }
+.ifa-contact__form .ifa-pill:disabled { opacity: .6; cursor: wait; }
+.ifa-contact__erreur { margin: 0; padding: .6rem .8rem; border-radius: .7rem; background: #fdecec; color: #9b1c1c; font-size: .78rem; }
+.ifa-contact__ok { margin: 0; padding: 1rem; border-radius: .9rem; background: #eaf8ef; color: #1b5e3a; font-size: .9rem; }
+.ifa-floatcta {
+  position: fixed; right: 1.1rem; bottom: 1.1rem; z-index: 5; padding: .85rem 1.3rem; border-radius: 999px; background: #0051ff; color: #fff !important;
+  font-weight: 700; font-size: .85rem; text-decoration: none !important; box-shadow: 0 18px 36px -14px rgba(0, 81, 255, .8);
+  opacity: 0; transform: translateY(14px); pointer-events: none; transition: opacity .2s ease, transform .2s ease;
+}
+.ifa-floatcta.is-on { opacity: 1; transform: none; pointer-events: auto; }
+@media screen and (max-width: 60em) {
+  .ifa-floatcta { left: 1rem; right: 1rem; text-align: center; bottom: .9rem; }
+}
+@media (prefers-reduced-motion: reduce) { .ifa-floatcta, .ifa-header__cta, .md-typeset a.ifa-subtile { transition: none; } }
+
+/* Tuiles de situation : dégradés cobalt, coins arrondis */
+.md-typeset .ifa-tile { border: 0; border-radius: var(--ifa-radius); box-shadow: 0 0 0 1px var(--ifa-line), 0 16px 34px -24px rgba(10, 22, 51, .35); }
+.md-typeset .ifa-tile:hover { box-shadow: 0 0 0 1.5px #0051ff, 0 24px 44px -24px rgba(0, 81, 255, .55); }
+.md-typeset .ifa-tile--orange .ifa-tile__cover { background: linear-gradient(135deg, #0051ff, #2f7bff); color: #fff; }
+.md-typeset .ifa-tile--bondi .ifa-tile__cover { background: linear-gradient(135deg, #0a2fb8, #0051ff); color: #fff; }
+.md-typeset .ifa-tile--yale .ifa-tile__cover { background: linear-gradient(135deg, #0a1633, #12307f); color: #fff; }
+.md-typeset .ifa-tile--green .ifa-tile__cover { background: linear-gradient(135deg, #dbe7ff, #b9d0ff); color: #0a1633; }
+.ifa-public__tag--independant, .ifa-public__tag--dirigeant, .ifa-public__tag--creancier, .ifa-public__tag--travailleur, .ifa-public__tag--caution { background: #0a1633; }
+.md-typeset .ifa-banner { border-radius: 2rem; }
+
+/* ==========================================================================
+   Gabarit d'article (formule Okoma) : réponse courte, chiffres clés, à retenir, FAQ, sources, auteur, à lire ensuite
+   ========================================================================== */
+.md-typeset .ifa-lede { margin: .4rem 0 2rem; display: grid; gap: 1rem; }
+.md-typeset .ifa-answer {
+  padding: 1.2rem 1.4rem; border-radius: var(--ifa-radius); background: linear-gradient(135deg, #eaf1ff 0%, #f6f9ff 100%);
+  box-shadow: inset 0 0 0 1px #d6e2ff;
+}
+.md-typeset .ifa-answer__label { display: block; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #0041cc; margin-bottom: .35rem; }
+.md-typeset .ifa-answer p { margin: 0; font-size: 1.02rem; line-height: 1.55; color: var(--ifa-heading); font-weight: 500; }
+.md-typeset ul.ifa-figures { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .7rem; }
+.md-typeset ul.ifa-figures li { margin: 0; padding: .95rem 1rem; border-radius: 1rem; background: #fff; box-shadow: 0 0 0 1px var(--ifa-line), 0 14px 28px -22px rgba(10, 22, 51, .35); }
+.md-typeset .ifa-figures strong { display: block; font-size: 1.7rem; line-height: 1; letter-spacing: -.04em; color: #0051ff; }
+.md-typeset .ifa-figures span { display: block; margin-top: .4rem; font-size: .74rem; line-height: 1.3; color: var(--ifa-fg-muted); }
+
+.md-typeset .ifa-recap { margin: 2.6rem 0 0; padding: 1.4rem 1.6rem; border-radius: var(--ifa-radius); background: #0a1633; color: #fff; }
+.md-typeset .ifa-recap h2 { margin: 0 0 .7rem; font-size: 1.25rem; color: #fff; border: 0; padding: 0; }
+.md-typeset .ifa-recap h2 .headerlink { display: none; }
+.md-typeset .ifa-recap ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .55rem; }
+.md-typeset .ifa-recap li { margin: 0; padding-left: 1.6rem; position: relative; font-size: .9rem; line-height: 1.5; color: rgba(255, 255, 255, .92); }
+.md-typeset .ifa-recap li::before { content: ""; position: absolute; left: 0; top: .42rem; width: .75rem; height: .75rem; border-radius: 50%; background: #4d8dff; box-shadow: 0 0 0 4px rgba(77, 141, 255, .25); }
+
+.md-typeset .ifa-faq { margin: 2.6rem 0 0; }
+.md-typeset .ifa-faq h2 { margin: 0 0 .8rem; }
+.md-typeset .ifa-faq h2 .headerlink, .md-typeset .ifa-sources h2 .headerlink, .md-typeset .ifa-next h2 .headerlink { display: none; }
+.md-typeset .ifa-faq__item { margin: 0 0 .6rem; border-radius: 1rem; background: #fff; box-shadow: 0 0 0 1px var(--ifa-line); overflow: hidden; }
+.md-typeset .ifa-faq__item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.2rem; cursor: pointer; list-style: none;
+  font-weight: 700; color: var(--ifa-heading); font-size: .98rem; line-height: 1.35;
+}
+.md-typeset .ifa-faq__item summary::-webkit-details-marker { display: none; }
+.md-typeset .ifa-faq__item summary i { flex: none; position: relative; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: #eaf1ff; transition: transform .2s ease; }
+.md-typeset .ifa-faq__item summary i::before, .md-typeset .ifa-faq__item summary i::after { content: ""; position: absolute; left: 50%; top: 50%; background: #0051ff; transform: translate(-50%, -50%); }
+.md-typeset .ifa-faq__item summary i::before { width: .8rem; height: 1.5px; }
+.md-typeset .ifa-faq__item summary i::after { width: 1.5px; height: .8rem; }
+.md-typeset .ifa-faq__item[open] summary i { transform: rotate(45deg); }
+.md-typeset .ifa-faq__item p { margin: 0; padding: 0 1.2rem 1.1rem; font-size: .92rem; line-height: 1.6; color: var(--ifa-fg); }
+
+.md-typeset .ifa-sources { margin: 2rem 0 0; padding-top: 1.2rem; border-top: 1px solid var(--ifa-line); }
+.md-typeset .ifa-sources h2 { margin: 0 0 .5rem; font-size: 1rem; }
+.md-typeset .ifa-sources ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .3rem; }
+.md-typeset .ifa-sources li { margin: 0; font-size: .86rem; }
+
+.md-typeset .ifa-author {
+  display: flex; gap: 1.1rem; align-items: flex-start; margin: 2rem 0 0; padding: 1.2rem; border-radius: var(--ifa-radius);
+  background: #f4f7fd; box-shadow: inset 0 0 0 1px #e1e7f3;
+}
+.md-typeset .ifa-author img { flex: none; width: 5.5rem; height: 5.5rem; border-radius: 50%; object-fit: cover; object-position: top; margin: 0; }
+.md-typeset .ifa-author__label { display: block; font-size: .66rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #0041cc; }
+.md-typeset .ifa-author strong { display: block; font-size: 1.1rem; color: var(--ifa-heading); }
+.md-typeset .ifa-author p { margin: .25rem 0 .4rem; font-size: .84rem; color: var(--ifa-fg-muted); }
+.md-typeset .ifa-author a { font-weight: 700; font-size: .84rem; }
+
+.md-typeset .ifa-next { margin: 2.6rem 0 0; }
+.md-typeset .ifa-next h2 { margin: 0 0 .9rem; }
+.md-typeset .ifa-next__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: .8rem; }
+.md-typeset a.ifa-next__card {
+  display: grid; gap: .45rem; align-content: space-between; min-height: 8.5rem; padding: 1.1rem 1.2rem; border-radius: var(--ifa-radius);
+  background: #fff; color: var(--ifa-fg); text-decoration: none; box-shadow: 0 0 0 1px var(--ifa-line), 0 16px 32px -24px rgba(10, 22, 51, .35);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.md-typeset a.ifa-next__card:hover { transform: translateY(-3px); box-shadow: 0 0 0 1.5px #0051ff, 0 22px 40px -22px rgba(0, 81, 255, .5); text-decoration: none; }
+.md-typeset .ifa-next__rub { font-size: .66rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #0041cc; }
+.md-typeset .ifa-next__card strong { font-size: 1rem; line-height: 1.25; color: var(--ifa-heading); }
+.md-typeset .ifa-next__more { font-size: .8rem; font-weight: 700; color: #0051ff; }
+.md-typeset .ifa-next__more::after { content: "\00a0→"; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-answer { background: #14224a; box-shadow: inset 0 0 0 1px #243a78; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-answer p, [data-md-color-scheme="slate"] .md-typeset .ifa-figures li, [data-md-color-scheme="slate"] .md-typeset .ifa-faq__item, [data-md-color-scheme="slate"] .md-typeset a.ifa-next__card { background: var(--ifa-surface); color: var(--ifa-fg); }
+@media (prefers-reduced-motion: reduce) { .md-typeset .ifa-faq__item summary i, .md-typeset a.ifa-next__card { transition: none; } }
+/* La FAQ n'est pas un encadré du thème : on retire son trombone, son chevron et ses marges */
+.md-typeset details.ifa-faq__item { padding: 0; border: 0; margin: 0 0 .6rem; }
+.md-typeset details.ifa-faq__item > summary { margin: 0; padding: 1rem 1.2rem; background: transparent; }
+.md-typeset details.ifa-faq__item > summary::before, .md-typeset details.ifa-faq__item > summary::after { display: none !important; content: none !important; }
+.md-typeset details.ifa-faq__item > summary i::before, .md-typeset details.ifa-faq__item > summary i::after { display: block !important; content: "" !important; }
+.md-typeset details.ifa-faq__item > p { margin: 0; padding: 0 1.2rem 1.1rem; }
+
+/* ==========================================================================
+   Sections de l'accueil : de quoi parle le guide, les cinq phases, les questions, l'auteur
+   ========================================================================== */
+.md-typeset .ifa-about, .md-typeset .ifa-phases, .md-typeset .ifa-homefaq, .md-typeset .ifa-method { padding: clamp(2.6rem, 6vw, 5rem) 0; }
+.md-typeset .ifa-about h2, .md-typeset .ifa-phases h2, .md-typeset .ifa-homefaq h2, .md-typeset .ifa-method h2 {
+  margin: .5rem 0 .9rem; font-size: clamp(1.8rem, 3.6vw, 2.8rem); line-height: 1.02; font-weight: 800; letter-spacing: -.04em; color: var(--ifa-heading); border: 0; padding: 0;
+}
+.md-typeset .ifa-about .ifa-kicker, .md-typeset .ifa-phases .ifa-kicker, .md-typeset .ifa-homefaq .ifa-kicker, .md-typeset .ifa-method .ifa-kicker { color: #0041cc; }
+.md-typeset .ifa-about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(1.6rem, 5vw, 5rem); align-items: center; }
+.md-typeset .ifa-about p { color: var(--ifa-fg-muted); font-size: 1.02rem; max-width: 52ch; }
+.md-typeset .ifa-about .ifa-pill { margin-top: .6rem; }
+.md-typeset ol.ifa-conds { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; counter-reset: none; }
+.md-typeset .ifa-conds li {
+  display: grid; grid-template-columns: 3rem minmax(0, 1fr); column-gap: 1rem; row-gap: .15rem; margin: 0; padding: 1.2rem 1.3rem; border-radius: 1.3rem; background: #fff;
+  box-shadow: 0 0 0 1px var(--ifa-line), 0 18px 36px -26px rgba(10, 22, 51, .4);
+}
+.md-typeset .ifa-conds b { grid-row: 1 / span 2; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: #0051ff; color: #fff; font-size: .9rem; letter-spacing: .02em; }
+.md-typeset .ifa-conds strong { font-size: 1.12rem; color: var(--ifa-heading); align-self: end; }
+.md-typeset .ifa-conds span { font-size: .9rem; color: var(--ifa-fg-muted); line-height: 1.5; }
+
+.md-typeset .ifa-homefaq { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); gap: clamp(1.6rem, 5vw, 5rem); align-items: start; }
+.md-typeset .ifa-homefaq__head .ifa-pill { margin-top: .4rem; }
+.md-typeset .ifa-homefaq__list details.ifa-faq__item { margin-bottom: .6rem; }
+
+.md-typeset .ifa-method { padding-top: 0; }
+.md-typeset .ifa-method__card {
+  display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.4rem); align-items: center; padding: clamp(1.4rem, 3.4vw, 2.6rem); border-radius: 2rem;
+  background: #f4f7fd; box-shadow: inset 0 0 0 1px #e1e7f3;
+}
+.md-typeset .ifa-method__card img { width: 7.5rem; height: 7.5rem; border-radius: 50%; object-fit: cover; object-position: top; margin: 0; box-shadow: 0 18px 36px -18px rgba(10, 22, 51, .5); }
+.md-typeset .ifa-method h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
+.md-typeset .ifa-method p { color: var(--ifa-fg-muted); max-width: 62ch; }
+.md-typeset .ifa-method ul { margin: .6rem 0 1rem !important; padding: 0; list-style: none; display: grid; gap: .35rem; }
+.md-typeset .ifa-method li { margin: 0; padding-left: 1.3rem; position: relative; font-size: .86rem; }
+.md-typeset .ifa-method li::before { content: ""; position: absolute; left: 0; top: .5rem; width: .55rem; height: .55rem; border-radius: 50%; background: #0051ff; }
+
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-about, .md-typeset .ifa-homefaq { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .ifa-method__card { grid-template-columns: minmax(0, 1fr); }
+}
+.md-typeset .ifa-sources ul, .md-typeset .ifa-recap ul { margin-left: 0 !important; }
+.md-typeset ul.ifa-deadlines, .md-typeset ol.ifa-conds, .md-typeset ul.ifa-figures, .md-typeset ol.ifa-timeline { margin-left: 0 !important; }
+
+/* ==========================================================================
+   Retouches : hero équilibré, phases en parcours, bandeau lisible, contact en deux colonnes
+   ========================================================================== */
+/* Hero : titre plus étroit, statue au centre-droit, cartes sur les bords */
+.md-typeset .ifa-hero__text { max-width: min(38rem, 47%); }
+.md-typeset .ifa-hero h1 { font-size: clamp(1.9rem, 3.3vw, 3.4rem); }
+.md-typeset .ifa-hero__statue { right: clamp(8rem, 20vw, 23rem); height: 96%; bottom: -1rem; }
+.md-typeset .ifa-hero__card--stat { top: 22%; }
+.md-typeset .ifa-hero__card--gratuit { bottom: 22%; }
+
+/* Phases : repères à gauche, parcours à droite, grands chiffres reliés par un fil */
+.md-typeset .ifa-phases { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.25fr); gap: clamp(1.6rem, 5vw, 5rem); align-items: start; }
+.md-typeset .ifa-phases__side { position: sticky; top: 5.5rem; }
+.md-typeset .ifa-phases__side p { color: var(--ifa-fg-muted); max-width: 44ch; }
+.md-typeset ul.ifa-deadlines { list-style: none; margin: 1.6rem 0 0 !important; padding: 0; display: grid; gap: .6rem; }
+.md-typeset .ifa-deadlines li { margin: 0 !important; padding: .9rem 1.1rem; border-radius: 1.1rem; background: #fff; display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); align-items: center; column-gap: 1rem; box-shadow: 0 0 0 1px var(--ifa-line), 0 14px 28px -24px rgba(10, 22, 51, .4); }
+.md-typeset .ifa-deadlines strong { font-size: 1.55rem; line-height: 1; letter-spacing: -.04em; color: #0051ff; }
+.md-typeset .ifa-deadlines span { font-size: .82rem; color: var(--ifa-fg-muted); line-height: 1.35; }
+.md-typeset .ifa-phases__more { margin: 1.4rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+.md-typeset ol.ifa-timeline { list-style: none; margin: 0; padding: 0; position: relative; counter-reset: none; }
+.md-typeset ol.ifa-timeline::before { content: ""; position: absolute; left: 2.35rem; top: 1.6rem; bottom: 1.6rem; width: 2px; background: linear-gradient(180deg, #0051ff, #b9d0ff); border-radius: 2px; }
+.md-typeset .ifa-timeline li {
+  position: relative; margin: 0 0 .8rem; padding: 1.1rem 1.3rem 1.1rem 5.4rem; border-radius: 1.4rem; background: #fff; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1rem; align-items: center;
+  box-shadow: 0 0 0 1px var(--ifa-line), 0 18px 36px -28px rgba(10, 22, 51, .4); transition: transform .2s ease, box-shadow .2s ease;
+}
+.md-typeset .ifa-timeline li:hover { transform: translateX(4px); box-shadow: 0 0 0 1.5px #0051ff, 0 24px 44px -26px rgba(0, 81, 255, .5); }
+.md-typeset .ifa-timeline__n {
+  position: absolute; left: .95rem; top: 50%; transform: translateY(-50%); width: 2.8rem; height: 2.8rem; border-radius: 50%; display: grid; place-items: center;
+  background: #0051ff; color: #fff; font-weight: 800; font-size: .85rem; letter-spacing: .02em; box-shadow: 0 0 0 5px #fff, 0 0 0 6px #d6e2ff;
+}
+.md-typeset .ifa-timeline li:not(:first-child) .ifa-timeline__n { background: #fff; color: #0051ff; box-shadow: 0 0 0 1.5px #0051ff, 0 0 0 6px #fff; }
+.md-typeset .ifa-timeline strong { display: block; font-size: 1.12rem; line-height: 1.2; color: var(--ifa-heading); }
+.md-typeset .ifa-timeline p { margin: .2rem 0 0; font-size: .86rem; color: var(--ifa-fg-muted); }
+.md-typeset .ifa-timeline em { font-style: normal; font-size: .76rem; font-weight: 800; letter-spacing: .03em; color: #0041cc; background: #eaf1ff; padding: .35rem .75rem; border-radius: 999px; white-space: nowrap; }
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-phases { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .ifa-phases__side { position: static; }
+  .md-typeset .ifa-timeline li { grid-template-columns: minmax(0, 1fr); row-gap: .5rem; }
+  .md-typeset .ifa-timeline em { justify-self: start; }
+}
+
+/* Bandeau « Information générale » : fond nuit, texte et boutons lisibles, disposition en deux colonnes */
+.md-typeset .ifa-band.ifa-banner { --ifa-band-bg: linear-gradient(135deg, #0a1633 0%, #0a2a8a 100%); color: #fff; padding: clamp(2.4rem, 5vw, 4rem) 0; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr); column-gap: clamp(1.6rem, 5vw, 5rem); align-items: center; }
+.md-typeset .ifa-banner h2 { color: #fff; grid-column: 1; }
+.md-typeset .ifa-banner > p { color: rgba(255, 255, 255, .86); grid-column: 1; max-width: 62ch; }
+.md-typeset .ifa-banner .ifa-ctas { grid-column: 2; grid-row: 1 / span 2; display: grid; gap: .6rem; margin: 0; }
+.md-typeset .ifa-banner .ifa-btn { display: flex; justify-content: center; align-items: center; min-height: 3rem; padding: 0 1.3rem; background: #fff; color: #0a1633; box-shadow: none; text-align: center; }
+.md-typeset .ifa-banner .ifa-btn--ghost { background: rgba(255, 255, 255, .1); color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .5); }
+.md-typeset .ifa-banner .ifa-btn:hover { filter: none; background: #eaf1ff; color: #0a1633; }
+.md-typeset .ifa-banner .ifa-btn--ghost:hover { background: rgba(255, 255, 255, .2); color: #fff; }
+@media screen and (max-width: 60em) { .md-typeset .ifa-band.ifa-banner { grid-template-columns: minmax(0, 1fr); } .md-typeset .ifa-banner .ifa-ctas { grid-column: 1; grid-row: auto; margin-top: 1.2rem; } }
+
+/* Contact : colonne gauche complète (points cochés, portrait), formulaire aligné */
+.ifa-contact__intro { display: flex; flex-direction: column; }
+.md-typeset .ifa-contact__points { gap: .7rem; margin-top: 1.2rem !important; }
+.md-typeset .ifa-contact__points li { margin: 0 !important; padding-left: 2rem; font-size: .9rem; }
+.md-typeset .ifa-contact__points li::before { width: 1.25rem; height: 1.25rem; top: .1rem; background: rgba(255, 255, 255, .2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / .8rem no-repeat; box-shadow: none; }
+.ifa-contact__who { display: flex; align-items: center; gap: .9rem; margin-top: auto; padding-top: 1.6rem; }
+.ifa-contact__who img { width: 3.5rem; height: 3.5rem; border-radius: 50%; object-fit: cover; object-position: top; box-shadow: 0 0 0 3px rgba(255, 255, 255, .35); margin: 0; }
+.ifa-contact__who strong { display: block; color: #fff; font-size: 1rem; line-height: 1.2; }
+.ifa-contact__who em { display: block; font-style: normal; font-size: .8rem; color: rgba(255, 255, 255, .8); }
+.ifa-contact__form label > span { display: block; }
+.ifa-contact__form label > span small { display: inline; margin-left: .2rem; }
+.md-typeset .ifa-phases__more .ifa-pill { padding: 0 1.1rem; min-height: 2.8rem; font-size: .88rem; white-space: nowrap; }
+
+/* ==========================================================================
+   Pages de contenu : sommaire numéroté + appel à l'action (colonne de droite), menu de rubrique en carte, tuiles, typographie
+   ========================================================================== */
+/* Hero : carte de contact et deux-points du titre */
+.md-typeset .ifa-hero__card--auteur img { width: 3rem; height: 3rem; border-radius: 50%; object-fit: cover; object-position: top; margin: 0; box-shadow: 0 0 0 2px #fff, 0 0 0 3px #d6e2ff; }
+.md-typeset .ifa-colon { color: #0051ff; }
+
+/* Sommaire à droite : carte, numéros, élément actif en pastille (modèle Transac) */
+.md-sidebar--secondary .md-sidebar__scrollwrap { padding: 0; }
+.md-sidebar--secondary .md-nav--secondary {
+  padding: 1.1rem 1rem 1rem; border-radius: 1.4rem; background: #fff; box-shadow: 0 0 0 1px var(--ifa-line), 0 20px 40px -30px rgba(10, 22, 51, .4);
+}
+.md-sidebar--secondary .md-nav__title { padding: 0 .5rem .6rem; margin: 0; font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--ifa-heading); box-shadow: none; background: none; }
+.md-sidebar--secondary .md-nav__title .md-nav__icon { display: none; }
+.md-sidebar--secondary .md-nav--secondary > .md-nav__list { counter-reset: ifa-toc; display: grid; gap: .1rem; }
+.md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item { counter-increment: ifa-toc; margin: 0; padding: 0; }
+.md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav__link {
+  display: grid; grid-template-columns: 1.7rem minmax(0, 1fr); gap: .5rem; align-items: start; margin: 0; padding: .5rem .55rem; border-radius: .8rem;
+  font-size: .78rem; line-height: 1.3; color: var(--ifa-fg-muted); transition: background .15s ease, color .15s ease;
+}
+.md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav__link::before {
+  content: counter(ifa-toc, decimal-leading-zero); font-size: .66rem; font-weight: 800; color: #b3c3e6; font-variant-numeric: tabular-nums; padding-top: .12rem;
+}
+.md-sidebar--secondary .md-nav__link:hover { background: #f4f7fd; color: var(--ifa-heading); }
+.md-sidebar--secondary .md-nav__link--active { background: #eaf1ff; color: var(--ifa-heading) !important; font-weight: 700; }
+.md-sidebar--secondary .md-nav__link--active::before { color: #0051ff !important; }
+.md-sidebar--secondary .md-nav__item .md-nav { display: none; }
+.ifa-sidecta { margin-top: .9rem; padding: 1.2rem 1.2rem 1.3rem; border-radius: 1.4rem; background: linear-gradient(135deg, #0a2fb8 0%, #0051ff 100%); color: #fff; box-shadow: 0 24px 44px -28px rgba(0, 41, 140, .8); }
+.ifa-sidecta strong { display: block; font-size: 1rem; line-height: 1.25; }
+.ifa-sidecta p { margin: .4rem 0 .9rem; font-size: .8rem; line-height: 1.4; color: rgba(255, 255, 255, .85); }
+.ifa-sidecta__btn { display: flex; justify-content: center; align-items: center; min-height: 2.8rem; border-radius: 999px; background: #fff; color: #0a1633 !important; font-weight: 700; font-size: .85rem; text-decoration: none !important; transition: transform .15s ease; }
+.ifa-sidecta__btn:hover { transform: translateY(-1px); }
+
+/* Menu de rubrique à gauche : carte légère, élément actif en pastille */
+.md-sidebar--primary .md-nav--primary { padding: .6rem; border-radius: 1.4rem; background: #fff; box-shadow: 0 0 0 1px var(--ifa-line), 0 20px 40px -30px rgba(10, 22, 51, .35); }
+.md-sidebar--primary .md-nav__link { padding: .42rem .7rem; border-radius: .75rem; font-size: .78rem; line-height: 1.3; color: var(--ifa-fg-muted); }
+.md-sidebar--primary .md-nav__link:hover { background: #f4f7fd; color: var(--ifa-heading); }
+.md-sidebar--primary .md-nav__link--active, .md-sidebar--primary .md-nav__item--active > .md-nav__link { background: #eaf1ff; color: #0041cc !important; font-weight: 700; }
+
+/* Tuiles de rubrique : plus grandes, numéro et flèche */
+.md-typeset .ifa-subtiles { grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; counter-reset: ifa-subtile; }
+.md-typeset a.ifa-subtile { position: relative; padding: 1.3rem 1.3rem 3rem; min-height: 9rem; font-size: .86rem; line-height: 1.5; color: var(--ifa-fg-muted); }
+.md-typeset a.ifa-subtile::before { font-size: .72rem; letter-spacing: .06em; }
+.md-typeset a.ifa-subtile strong { font-size: 1.06rem; margin: .1rem 0 .3rem; }
+.md-typeset a.ifa-subtile::after { content: "→"; position: absolute; left: 1.3rem; bottom: 1rem; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: #eaf1ff; color: #0051ff; font-weight: 700; transition: background .2s ease, color .2s ease, transform .2s ease; }
+.md-typeset a.ifa-subtile:hover::after { background: #0051ff; color: #fff; transform: translateX(3px); }
+
+/* Typographie des pages : titres, puces, liens, séparateurs */
+.md-typeset h2 { margin-top: 2.6rem; font-size: 1.55rem; letter-spacing: -.03em; line-height: 1.15; }
+.md-typeset h3 { margin-top: 1.8rem; }
+.md-typeset ul:not([class]) li::marker { color: #0051ff; }
+.md-typeset hr { margin: 2.2rem 0; border: 0; height: 1px; background: linear-gradient(90deg, #cdd9f3, transparent); }
+.md-content:not(.ifa-home) .md-content__inner > p:first-of-type { font-size: 1.12rem; line-height: 1.6; }
+.md-typeset a:not([class]) { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .ifa-sidecta__btn, .md-sidebar--secondary .md-nav__link, .md-typeset a.ifa-subtile::after { transition: none; } }
+.ifa-sidecta__btn { padding: 0 .6rem; font-size: .8rem; white-space: nowrap; text-align: center; }
+.md-sidebar--primary .md-nav__link, .md-sidebar--primary .md-nav__item { border-left: 0 !important; box-shadow: none; }
+.md-sidebar--primary .md-nav__link--active, .md-sidebar--primary .md-nav__item--active > .md-nav__link { box-shadow: none; }
+
+/* ==========================================================================
+   Accueil v3 : « À la une » à l'horizontale, plus de sur-titres, équation, escalier, bande d'urgence, animations
+   ========================================================================== */
+/* Plus de sur-titres en petites capitales au-dessus des titres */
+.ifa-pagehead .ifa-kicker, .md-typeset .ifa-about .ifa-kicker, .md-typeset .ifa-phases .ifa-kicker, .md-typeset .ifa-homefaq .ifa-kicker, .md-typeset .ifa-method .ifa-kicker { display: none; }
+.md-typeset .ifa-hero__ask { display: inline-flex; align-items: center; gap: .4rem; margin-top: 1.1rem; font-weight: 700; font-size: .92rem; color: #0041cc; text-decoration: none; }
+.md-typeset .ifa-hero__ask::after { content: "→"; transition: transform .2s ease; }
+.md-typeset .ifa-hero__ask:hover { text-decoration: underline; text-underline-offset: 4px; }
+.md-typeset .ifa-hero__ask:hover::after { transform: translateX(4px); }
+
+/* À la une : trois articles côte à côte */
+.md-typeset .ifa-opening .ifa-featured { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2.6rem; border: 0; }
+.md-typeset .ifa-featured > p, .md-typeset .ifa-featured__title { grid-column: 1 / -1; }
+.md-typeset .ifa-featured__title { margin: 0 0 .2rem; font-size: clamp(1.5rem, 2.6vw, 2.1rem); letter-spacing: -.035em; border: 0; padding: 0; }
+.md-typeset .ifa-featured__title .headerlink { display: none; }
+.md-typeset .ifa-featured > p:last-child { margin: .4rem 0 0; }
+.md-typeset .ifa-featured .ifa-feat { display: flex; flex-direction: column; margin: 0; padding: 1.3rem 1.4rem; border-radius: 1.5rem; min-height: 15rem; transition: transform .25s ease, box-shadow .25s ease; }
+.md-typeset .ifa-featured .ifa-feat:hover { transform: translateY(-4px); box-shadow: 0 0 0 1.5px #0051ff, 0 26px 46px -28px rgba(0, 81, 255, .55); }
+.md-typeset .ifa-featured .ifa-feat > p:first-child { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; }
+.md-typeset .ifa-featured .ifa-feat .ifa-date { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: .72rem; line-height: 1.35; }
+.md-typeset .ifa-featured .ifa-feat h3 { margin: .9rem 0 auto; font-size: 1.12rem; line-height: 1.25; letter-spacing: -.02em; }
+.md-typeset .ifa-featured .ifa-feat p:last-child { margin-top: 1.1rem; }
+@media screen and (max-width: 60em) { .md-typeset .ifa-opening .ifa-featured { grid-template-columns: minmax(0, 1fr); } .md-typeset .ifa-featured .ifa-feat { min-height: 0; } }
+
+/* Section 1 : l'équation de la faillite (trois conditions + un résultat) */
+.md-typeset .ifa-about { display: block; padding: clamp(3rem, 7vw, 6rem) 0 clamp(2.2rem, 5vw, 4rem); }
+.md-typeset .ifa-about__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.4rem, 5vw, 5rem); align-items: end; margin-bottom: clamp(1.8rem, 4vw, 3rem); }
+.md-typeset .ifa-about__head h2 { margin: 0; font-size: clamp(2.1rem, 4.6vw, 3.8rem); line-height: .98; }
+.md-typeset .ifa-about__head p { margin: 0 0 .7rem; max-width: 56ch; }
+.md-typeset .ifa-equation { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1.05fr); align-items: stretch; gap: .8rem; }
+.md-typeset .ifa-eq__card { display: flex; flex-direction: column; gap: .5rem; padding: 1.4rem 1.3rem; border-radius: 1.6rem; background: #f4f7fd; box-shadow: inset 0 0 0 1px #e1e7f3; }
+.md-typeset .ifa-eq__card svg { width: 2.4rem; height: 2.4rem; margin-bottom: .6rem; fill: none; stroke: #0051ff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.md-typeset .ifa-eq__card strong { font-size: 1.12rem; line-height: 1.2; color: var(--ifa-heading); }
+.md-typeset .ifa-eq__card span { font-size: .84rem; line-height: 1.5; color: var(--ifa-fg-muted); }
+.md-typeset .ifa-eq__op { display: grid; place-items: center; font-size: 2rem; font-weight: 300; color: #9db8f0; line-height: 1; }
+.md-typeset a.ifa-eq__result {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 1.2rem; padding: 1.4rem 1.3rem; border-radius: 1.6rem; text-decoration: none;
+  background: linear-gradient(145deg, #0a2fb8 0%, #0051ff 100%); color: #fff; box-shadow: 0 26px 46px -28px rgba(0, 41, 140, .8); transition: transform .25s ease;
+}
+.md-typeset a.ifa-eq__result:hover { transform: translateY(-4px); text-decoration: none; }
+.md-typeset .ifa-eq__result strong { font-size: 1.5rem; line-height: 1.05; letter-spacing: -.03em; }
+.md-typeset .ifa-eq__result span { font-size: .84rem; font-weight: 700; }
+.md-typeset .ifa-eq__result span::after { content: "\00a0→"; }
+@media screen and (max-width: 76em) {
+  .md-typeset .ifa-equation { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+  .md-typeset .ifa-eq__op--eq { display: none; }
+  .md-typeset a.ifa-eq__result { grid-column: 1 / -1; }
+  .md-typeset .ifa-eq__op:nth-of-type(2) { display: none; }
+}
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-about__head { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .ifa-equation { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .ifa-eq__op { display: none; }
+}
+
+/* Section 2 : l'escalier des cinq phases, sur fond bleuté pleine largeur */
+.md-typeset .ifa-phases { display: block; position: relative; padding: clamp(3rem, 7vw, 6rem) 0; }
+.md-typeset .ifa-phases::before { content: ""; position: absolute; inset: 0 -100vmax; background: linear-gradient(180deg, #eef3ff 0%, #e4ecff 100%); z-index: -1; }
+.md-typeset .ifa-phases, .md-typeset .ifa-phases h2 { color: var(--ifa-heading); }
+.md-typeset .ifa-phases__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.4rem 3rem; margin-bottom: clamp(1.6rem, 4vw, 3rem); }
+.md-typeset .ifa-phases__head h2 { margin: 0 0 .6rem; font-size: clamp(2rem, 4.2vw, 3.4rem); line-height: .98; }
+.md-typeset .ifa-phases__head p { margin: 0; color: var(--ifa-fg-muted); max-width: 52ch; }
+.md-typeset .ifa-phases__head .ifa-phases__more { display: flex; flex-wrap: wrap; gap: .6rem; }
+.md-typeset ol.ifa-stairs { list-style: none; margin: 0 !important; padding: 0 0 5.5rem; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .9rem; align-items: start; counter-reset: ifa-stair; }
+.md-typeset .ifa-stairs li {
+  --step: calc(var(--i) * 1.35rem); counter-increment: ifa-stair; position: relative; margin: var(--step) 0 0; padding: 1.5rem 1.2rem 1.4rem; border-radius: 1.5rem;
+  background: #fff; box-shadow: 0 24px 40px -30px rgba(10, 22, 51, .45); display: grid; gap: .4rem; align-content: start;
+}
+.md-typeset .ifa-stairs li::before { content: counter(ifa-stair); position: absolute; top: -1rem; left: 1.2rem; width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; background: #0a1633; color: #fff; font-size: .8rem; font-weight: 800; }
+.md-typeset .ifa-stairs__when { justify-self: start; padding: .3rem .7rem; border-radius: 999px; background: #eaf1ff; color: #0041cc; font-size: .72rem; font-weight: 800; letter-spacing: .02em; }
+.md-typeset .ifa-stairs strong { margin-top: .4rem; font-size: 1.05rem; line-height: 1.2; color: var(--ifa-heading); }
+.md-typeset .ifa-stairs p { margin: 0; font-size: .84rem; line-height: 1.5; color: var(--ifa-fg-muted); }
+.md-typeset ul.ifa-deadlines { list-style: none; margin: 0 !important; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; }
+.md-typeset .ifa-deadlines li { margin: 0 !important; padding: 1.1rem 1.3rem; border-radius: 1.3rem; background: transparent; box-shadow: inset 0 0 0 1.5px rgba(0, 81, 255, .25); display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 1rem; }
+.md-typeset .ifa-deadlines strong { font-size: 2.1rem; line-height: 1; letter-spacing: -.045em; color: #0051ff; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.md-typeset .ifa-deadlines span { font-size: .84rem; line-height: 1.35; color: var(--ifa-heading); }
+@media screen and (max-width: 60em) {
+  .md-typeset ol.ifa-stairs { grid-template-columns: minmax(0, 1fr); padding-bottom: 1.6rem; gap: 1.4rem; }
+  .md-typeset .ifa-stairs li { margin-top: 0; }
+  .md-typeset .ifa-stairs li::after { display: none; }
+  .md-typeset ul.ifa-deadlines { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Bande d'urgence : un appel direct après les délais */
+.md-typeset .ifa-urgent { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem 3rem; margin: clamp(2rem, 5vw, 3.4rem) 0; padding: clamp(1.4rem, 3vw, 2.2rem) clamp(1.4rem, 3.4vw, 2.6rem); border-radius: 2rem; background: #0a1633; color: #fff; }
+.md-typeset .ifa-urgent h2 { margin: 0 0 .4rem; font-size: clamp(1.4rem, 2.6vw, 2rem); color: #fff; border: 0; padding: 0; letter-spacing: -.03em; }
+.md-typeset .ifa-urgent h2 .headerlink { display: none; }
+.md-typeset .ifa-urgent p { margin: 0; max-width: 60ch; color: rgba(255, 255, 255, .8); font-size: .95rem; }
+.md-typeset .ifa-urgent .ifa-pill--solid { background: #fff; color: #0a1633; box-shadow: none; }
+.md-typeset .ifa-urgent .ifa-pill--solid:hover { background: #eaf1ff; color: #0a1633; }
+
+/* Animations d'apparition (actives seulement si anim.js a posé .ifa-js) */
+.ifa-js .ifa-rv { opacity: 0; transform: translateY(28px); transition: opacity .75s cubic-bezier(.2, .7, .2, 1), transform .75s cubic-bezier(.2, .7, .2, 1); transition-delay: var(--d, 0s); }
+.ifa-js .ifa-rv.is-in { opacity: 1; transform: none; }
+.ifa-js .ifa-hero__statue.ifa-rv { transform: translateX(50px) scale(.97); transition-duration: 1.1s; }
+.ifa-js .ifa-hero__statue.ifa-rv.is-in { transform: none; }
+.ifa-js .ifa-hero__card.ifa-rv { transform: translateY(20px) scale(.96); }
+.ifa-js .ifa-hero__card.ifa-rv.is-in { transform: none; animation: ifa-float 7s ease-in-out 1.4s infinite; }
+.ifa-js .ifa-hero__card--stat.ifa-rv.is-in { animation-duration: 8s; }
+.ifa-js .ifa-hero__card--gratuit.ifa-rv.is-in { animation-duration: 9s; animation-delay: 2s; }
+@keyframes ifa-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+.ifa-js .ifa-stairs li.ifa-rv { transform: translateY(34px); }
+.ifa-js .ifa-stairs li.ifa-rv.is-in { transform: none; }
+@media (prefers-reduced-motion: reduce) { .ifa-js .ifa-rv { opacity: 1; transform: none; transition: none; animation: none; } }
+
+/* ==========================================================================
+   Accueil v4 : carrousel « À la une », panneaux des conditions ; page Actualités façon Okoma (filtres collés, cartes qui passent au bleu)
+   ========================================================================== */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* À la une : une rangée qui défile, avec flèches */
+.md-typeset .ifa-opening .ifa-featured { display: block; }
+.ifa-feat-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+.ifa-feat-head .ifa-featured__title { margin: 0; }
+.ifa-feat-ctrl { display: flex; gap: .5rem; }
+.ifa-feat-ctrl[hidden] { display: none; }
+.ifa-feat-ctrl button { width: 2.9rem; height: 2.9rem; border-radius: 50%; border: 0; display: grid; place-items: center; background: #fff; color: var(--ifa-heading); cursor: pointer; box-shadow: inset 0 0 0 1.5px #cdd6ea; transition: background .2s ease, color .2s ease, box-shadow .2s ease; }
+.ifa-feat-ctrl button svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ifa-feat-ctrl button:hover:not(:disabled) { background: #0051ff; color: #fff; box-shadow: none; }
+.ifa-feat-ctrl button:disabled { opacity: .35; cursor: default; }
+.ifa-feat-track { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: .4rem 0 1.4rem; margin: 0 -.2rem; cursor: grab; }
+.ifa-feat-track::-webkit-scrollbar { display: none; }
+.ifa-feat-track.is-drag { cursor: grabbing; scroll-snap-type: none; }
+.ifa-feat-track .ifa-feat { flex: 0 0 min(24rem, 84vw); scroll-snap-align: start; margin: 0 !important; }
+.md-typeset .ifa-featured:not(:has(.ifa-feat-track)) { display: flex; gap: 1rem; overflow-x: auto; }
+
+/* Conditions : panneaux verticaux dont un seul s'ouvre (modèle Pinterest « What we offer ») */
+.md-typeset .ifa-panels { display: flex; gap: .8rem; height: 27rem; }
+.md-typeset .ifa-panel {
+  position: relative; display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 0; min-width: 0; padding: 1.4rem; border-radius: 1.9rem; overflow: hidden;
+  background: #f1f5fd; box-shadow: inset 0 0 0 1px #e1e7f3; transition: flex-grow .65s cubic-bezier(.2, .7, .2, 1), background .4s ease, box-shadow .4s ease; outline: none;
+}
+.md-typeset .ifa-panel.is-active { flex-grow: 3.6; background: #fff; box-shadow: 0 0 0 1.5px #0051ff, 0 30px 50px -34px rgba(0, 81, 255, .55); }
+.md-typeset .ifa-panel__n { font-size: 4.6rem; line-height: .9; font-weight: 800; letter-spacing: -.06em; color: #d3e0fb; transition: color .4s ease; }
+.md-typeset .ifa-panel.is-active .ifa-panel__n { color: #0051ff; }
+.md-typeset .ifa-panel > svg { position: absolute; top: 1.5rem; right: 1.4rem; width: 2.5rem; height: 2.5rem; fill: none; stroke: #0051ff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .55; transition: opacity .4s ease; }
+.md-typeset .ifa-panel.is-active > svg { opacity: 1; }
+.md-typeset .ifa-panel__v { align-self: flex-start; writing-mode: vertical-rl; transform: rotate(180deg); font-size: 1.05rem; font-weight: 700; color: var(--ifa-heading); white-space: nowrap; transition: opacity .3s ease; }
+.md-typeset .ifa-panel.is-active .ifa-panel__v { opacity: 0; position: absolute; }
+.md-typeset .ifa-panel__body { max-width: 24rem; opacity: 0; max-height: 0; transform: translateY(14px); transition: opacity .45s ease .1s, transform .45s ease .1s, max-height .5s ease; overflow: hidden; }
+.md-typeset .ifa-panel.is-active .ifa-panel__body { opacity: 1; max-height: 14rem; transform: none; }
+.md-typeset .ifa-panel__body h3 { margin: 0 0 .5rem; font-size: 1.6rem; line-height: 1.05; letter-spacing: -.03em; color: var(--ifa-heading); }
+.md-typeset .ifa-panel__body p { margin: 0; font-size: .92rem; line-height: 1.55; color: var(--ifa-fg-muted); }
+.md-typeset a.ifa-panel--result { flex-grow: 1.7; text-decoration: none; background: linear-gradient(150deg, #0a2fb8 0%, #0051ff 100%); box-shadow: 0 30px 50px -32px rgba(0, 41, 140, .85); }
+.md-typeset a.ifa-panel--result:hover { text-decoration: none; transform: none; }
+.md-typeset .ifa-panel--result .ifa-panel__n { color: rgba(255, 255, 255, .35); }
+.md-typeset .ifa-panel--result .ifa-panel__body { opacity: 1; max-height: none; transform: none; }
+.md-typeset .ifa-panel--result h3, .md-typeset .ifa-panel--result p { color: #fff; }
+.md-typeset .ifa-panel--result p { opacity: .85; }
+.md-typeset .ifa-panel__go { display: inline-flex; margin-top: 1rem; font-weight: 700; font-size: .86rem; color: #fff; }
+.md-typeset .ifa-panel__go::after { content: "\00a0→"; transition: transform .2s ease; }
+.md-typeset .ifa-panel--result:hover .ifa-panel__go::after { transform: translateX(4px); }
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-panels { flex-direction: column; height: auto; }
+  .md-typeset .ifa-panel, .md-typeset .ifa-panel.is-active { flex: none; box-shadow: 0 0 0 1px #e1e7f3; background: #fff; }
+  .md-typeset .ifa-panel__v { display: none; }
+  .md-typeset .ifa-panel__body { opacity: 1; max-height: none; transform: none; margin-top: 1.4rem; }
+  .md-typeset .ifa-panel__n { font-size: 3rem; color: #0051ff; }
+  .md-typeset a.ifa-panel--result { box-shadow: none; }
+}
+
+/* Page Actualités : barre de filtres collée, cartes en grille qui passent au bleu au survol */
+.md-content__inner:has(> .ifa-note) { max-width: 76rem !important; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-content: start; }
+.md-content__inner:has(> .ifa-note) > * { grid-column: 1 / -1; }
+.md-content__inner:has(> .ifa-note) > .ifa-note { grid-column: auto; }
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note { grid-column: span 2; }
+.md-content__inner:has(> .ifa-note) > h2 { margin: 1.6rem 0 0; font-size: 1.6rem; }
+.md-content__inner:has(> .ifa-note) > p:first-of-type { max-width: 62ch; }
+.ifa-filters {
+  position: sticky; top: 3.7rem; z-index: 4; display: grid; gap: .55rem; margin: .4rem -.4rem 0 !important; padding: .8rem .4rem; border: 0 !important; border-radius: 1.4rem;
+  background: rgba(255, 255, 255, .92); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 0 0 1px var(--ifa-line), 0 18px 36px -28px rgba(10, 22, 51, .35);
+}
+.ifa-filters__search { display: flex; align-items: center; gap: .6rem; padding: 0 1rem; min-height: 2.9rem; border-radius: 999px; background: #f1f5fd; color: var(--ifa-fg-muted); max-width: 26rem; }
+.ifa-filters__search svg { flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.ifa-filters__search input { width: 100%; border: 0; outline: 0; background: transparent; font: inherit; font-size: .92rem; color: var(--ifa-fg); }
+.ifa-filters__row { display: flex; align-items: center; gap: .4rem; overflow-x: auto; scrollbar-width: none; padding: .1rem 0; }
+.ifa-filters__row::-webkit-scrollbar { display: none; }
+.ifa-filters__label { flex: none; margin-right: .3rem; font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--ifa-fg-muted); }
+.ifa-filters .ifa-tag, .ifa-filters button.ifa-tag { flex: none; border: 0; border-radius: 999px; padding: .5rem .95rem; background: #f1f5fd; color: var(--ifa-heading); font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer; transition: background .2s ease, color .2s ease; white-space: nowrap; }
+.ifa-filters .ifa-tag:hover { background: #e2ebff; }
+.ifa-filters .ifa-tag[aria-pressed="true"] { background: #0051ff; color: #fff; }
+.ifa-filters__n { margin-left: .2rem; opacity: .55; font-weight: 500; }
+.ifa-filters__empty { margin: 0; padding: 1rem; border-radius: 1rem; background: #f4f7fd; }
+
+.md-typeset .ifa-note {
+  position: relative; display: flex; flex-direction: column; margin: 0; padding: 1.5rem 1.5rem 4.4rem; border: 0; border-radius: 1.7rem; background: #f1f5fd; color: var(--ifa-fg);
+  transition: background .3s ease, color .3s ease, transform .3s cubic-bezier(.2, .7, .2, 1), box-shadow .3s ease;
+}
+.md-typeset .ifa-note[hidden] { display: none; }
+.md-typeset .ifa-note:hover { background: #0051ff; color: #fff; transform: translateY(-4px); box-shadow: 0 30px 50px -30px rgba(0, 81, 255, .7); }
+.md-typeset .ifa-note > p { margin: 0; }
+.md-typeset .ifa-note > p:first-of-type { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; }
+.md-typeset .ifa-note .ifa-type { background: #fff; transition: background .3s ease, color .3s ease; }
+.md-typeset .ifa-note:hover .ifa-type { background: rgba(255, 255, 255, .16); color: #fff; }
+.md-typeset .ifa-note__meta { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: .72rem; line-height: 1.35; color: var(--ifa-fg-muted); transition: color .3s ease; }
+.md-typeset .ifa-note:hover .ifa-note__meta { color: rgba(255, 255, 255, .8); }
+.md-typeset .ifa-note h3 { margin: 1.1rem 0 .7rem; font-size: 1.3rem; line-height: 1.2; letter-spacing: -.025em; }
+.md-typeset .ifa-note h3 a { color: inherit; text-decoration: none; }
+.md-typeset .ifa-note h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: 1; }
+.md-typeset .ifa-note h3 .headerlink { display: none; }
+.md-typeset .ifa-note > p:nth-of-type(2) { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; font-size: .88rem; line-height: 1.55; color: var(--ifa-fg-muted); transition: color .3s ease; }
+.md-typeset .ifa-note:hover > p:nth-of-type(2) { color: rgba(255, 255, 255, .88); }
+.md-typeset .ifa-note > p:last-of-type:not(:nth-of-type(2)) { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: .3rem; margin-top: 1rem; }
+.md-typeset .ifa-note a.ifa-tag { font-size: .66rem; padding: .15rem .6rem; border: 0; background: #fff; text-decoration: none; transition: background .3s ease, color .3s ease; }
+.md-typeset .ifa-note:hover a.ifa-tag { background: rgba(255, 255, 255, .16); color: #fff; }
+.md-typeset .ifa-note::after { content: "→"; position: absolute; right: 1.3rem; bottom: 1.2rem; width: 2.5rem; height: 2.5rem; border-radius: 50%; display: grid; place-items: center; background: #fff; color: #0051ff; font-weight: 700; transition: transform .3s ease; }
+.md-typeset .ifa-note:hover::after { transform: translateX(4px); }
+/* la première note de l'année : grande carte nuit */
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note { background: linear-gradient(140deg, #0a1633 0%, #0a2a8a 100%); color: #fff; padding-bottom: 5rem; }
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note h3 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note .ifa-note__meta, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note > p:nth-of-type(2) { color: rgba(255, 255, 255, .8); }
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note .ifa-type, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note a.ifa-tag { background: rgba(255, 255, 255, .16); color: #fff; }
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note:hover { background: #0051ff; }
+@media screen and (max-width: 60em) {
+  .md-content__inner:has(> .ifa-note) { grid-template-columns: minmax(0, 1fr); }
+  .md-content__inner:has(> .ifa-note) > h2 + .ifa-note { grid-column: auto; }
+  .ifa-filters { position: static; }
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset .ifa-panel, .md-typeset .ifa-panel__body, .md-typeset .ifa-note, .ifa-feat-ctrl button { transition: none; } }
+.ifa-filters__row { flex-wrap: nowrap !important; }
+.md-content__inner:has(> .ifa-note) > p:first-of-type { font-size: 1.05rem; margin: 1.6rem 0 0; }
+.md-content__inner:has(> .ifa-note) > p:nth-of-type(2) { margin: 0; font-size: .92rem; }
+.md-typeset .ifa-note h3 { color: inherit; }
+.md-typeset .ifa-panel { justify-content: flex-start; }
+.md-typeset .ifa-panel__v, .md-typeset .ifa-panel__body { margin-top: auto; }
+.md-typeset .ifa-panel.is-active .ifa-panel__v { display: none; }
+
+/* À la une : toutes les cartes ont la même grille interne (pastille, source sur deux lignes, titre sur trois lignes, lien en bas) */
+.md-typeset .ifa-feat-track .ifa-feat { align-self: stretch; }
+.md-typeset .ifa-feat-track .ifa-feat > p:first-child { flex-direction: column; align-items: flex-start; gap: .55rem; }
+.md-typeset .ifa-feat-track .ifa-feat .ifa-date { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: calc(2 * 1.35em); }
+.md-typeset .ifa-feat-track .ifa-feat h3 { min-height: calc(3 * 1.25em); margin: 1rem 0 auto; }
+.md-typeset .ifa-feat-track .ifa-feat > p:last-child { margin-top: 1.2rem; }
+
+/* ==========================================================================
+   Hero v5 (référence Arounda) : fond gris neutre, titre massif, statue en avant, cartes plates fines
+   ========================================================================== */
+.md-typeset .ifa-hero {
+  background:
+    radial-gradient(42% 62% at 72% 50%, rgba(255, 255, 255, .95) 0%, rgba(255, 255, 255, 0) 70%),
+    linear-gradient(180deg, #f2f1ef 0%, #e4e3e0 100%);
+}
+.md-typeset .ifa-hero h1 {
+  font-size: clamp(2.4rem, 4.6vw, 4.6rem); line-height: .93; font-weight: 800; letter-spacing: -.05em; text-wrap: balance; color: #0c0d10;
+}
+.md-typeset .ifa-hero__text { max-width: min(44rem, 53%); }
+.md-typeset .ifa-hero .ifa-lead { font-size: clamp(.95rem, 1.1vw, 1.05rem); color: #5b5d63; }
+.md-typeset .ifa-hero__statue { right: clamp(5rem, 13vw, 16rem); height: 104%; bottom: -1.5rem; filter: drop-shadow(0 34px 38px rgba(12, 13, 16, .2)); }
+.md-typeset .ifa-hero__card {
+  border-radius: 1.2rem; background: rgba(255, 255, 255, .92); box-shadow: 0 0 0 1px rgba(12, 13, 16, .06), 0 20px 40px -24px rgba(12, 13, 16, .35);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.md-typeset .ifa-hero__card--stat strong { letter-spacing: -.05em; }
+.md-typeset a.ifa-pill--line { box-shadow: inset 0 0 0 1.5px rgba(12, 13, 16, .14); }
+.md-typeset a.ifa-pill--solid { box-shadow: 0 12px 26px -12px rgba(0, 81, 255, .75); }
+.md-typeset .ifa-hero__ask { color: #0c0d10; }
+.md-typeset .ifa-hero__ask::after { color: #0051ff; }
+.md-typeset .ifa-hero__statue { right: clamp(7rem, 17vw, 21rem); height: 96%; bottom: -1rem; }
+.md-typeset .ifa-hero__card--stat { top: 12%; right: clamp(1.2rem, 3vw, 3.4rem); }
+.md-typeset .ifa-hero__card--gratuit { bottom: 12%; right: clamp(1.2rem, 3vw, 3.4rem); }
+/* Hero : réserve la place de la carte de contact pour qu'elle ne passe jamais sous le texte, même sur une fenêtre basse */
+.md-typeset .ifa-hero { min-height: max(46rem, calc(100vh - 3.6rem)); }
+.md-typeset .ifa-hero__inner { padding-bottom: 9.5rem; }
+
+/* ==========================================================================
+   Hero v6 : statue en métal poli, découpée par fusion (multiply) et fondue vers le bas, titre en capitales légères, pied de hero façon Arounda
+   ========================================================================== */
+.md-typeset .ifa-hero { background: linear-gradient(180deg, #dcdbd6 0%, #dcdbd6 100%); }
+.md-typeset .ifa-hero__statue {
+  mix-blend-mode: multiply; filter: none; right: clamp(0rem, 4vw, 6rem); bottom: 0; height: 100%; width: auto; max-width: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 98%); mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 98%);
+}
+.md-typeset .ifa-hero h1 { font-weight: 600; letter-spacing: -.035em; font-size: clamp(2.3rem, 4.5vw, 4.5rem); line-height: .98; color: #2a2527; }
+.md-typeset .ifa-hero h1 em { color: #0051ff; }
+.md-typeset .ifa-hero .ifa-lead { color: #5d5859; }
+.md-typeset .ifa-hero__text { max-width: min(42rem, 50%); }
+/* carte du haut : plate, sans ombre portée forte */
+.md-typeset .ifa-hero__card--stat { top: 18%; background: rgba(255, 255, 255, .72); box-shadow: 0 0 0 1px rgba(255, 255, 255, .6); }
+/* chiffre en bas à droite, sans carte, comme le « 52K » de l'épingle */
+.md-typeset a.ifa-hero__card--gratuit { right: clamp(1.4rem, 4vw, 4rem); bottom: 2.4rem; display: block; max-width: 17rem; padding: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; text-align: right; }
+.md-typeset .ifa-hero__card--gratuit strong { display: block; font-size: clamp(3rem, 5vw, 4.4rem); line-height: .9; letter-spacing: -.05em; font-weight: 500; color: #2a2527; }
+.md-typeset .ifa-hero__card--gratuit span { display: block; margin-top: .4rem; font-size: .78rem; line-height: 1.35; color: #5d5859; font-weight: 500; letter-spacing: 0; text-transform: none; }
+/* bloc contact en bas à gauche : photo carrée + texte, sans carte */
+.md-typeset a.ifa-hero__card--auteur { left: clamp(1.4rem, 4vw, 4rem); bottom: 2.2rem; align-items: center; gap: 1.2rem; padding: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.md-typeset .ifa-hero__card--auteur img { width: 6.4rem; height: 6.4rem; border-radius: 1.1rem; object-fit: cover; object-position: top; box-shadow: none; }
+.md-typeset .ifa-hero__card--auteur strong { font-size: 1.15rem; text-transform: uppercase; letter-spacing: -.01em; font-weight: 600; color: #2a2527; }
+.md-typeset .ifa-hero__card--auteur em { margin: .2rem 0 .5rem; font-size: .82rem; color: #5d5859; }
+.md-typeset .ifa-hero__card--auteur u { font-size: .72rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #0051ff; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-hero__statue { right: -18%; height: 70%; opacity: .55; -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 100%); mask-image: linear-gradient(180deg, #000 0%, transparent 100%); }
+  .md-typeset a.ifa-hero__card--gratuit { display: none; }
+}
+
+/* ==========================================================================
+   Hero : jamais de texte sur la statue. La statue suit la largeur de l'écran ; en dessous de 60 em elle passe sous le texte, en pleine vue.
+   ========================================================================== */
+.md-typeset .ifa-hero__statue { height: min(100%, 50vw); }
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-hero { min-height: 0; display: block; }
+  .md-typeset .ifa-hero__inner { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6rem; min-height: 0; padding: 2.2rem clamp(1.2rem, 5vw, 2.4rem) 2.4rem; }
+  .md-typeset .ifa-hero__text { max-width: 100%; }
+  .md-typeset .ifa-hero h1 { font-size: clamp(2rem, 8.4vw, 3.4rem); }
+  .md-typeset .ifa-hero__statue {
+    position: relative; right: auto; bottom: auto; height: auto; width: min(24rem, 82%); align-self: center; opacity: 1; margin: 0;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 100%); mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 100%);
+  }
+  .md-typeset .ifa-hero__card, .md-typeset a.ifa-hero__card--auteur, .md-typeset a.ifa-hero__card--gratuit { position: static; display: flex; max-width: none; }
+  .md-typeset a.ifa-hero__card--gratuit { display: block; text-align: left; }
+  .md-typeset .ifa-hero__card--stat { flex-direction: column; align-items: flex-start; }
+}
+
+/* ==========================================================================
+   Sobriété : moins d'effets décoratifs (ombres lumineuses, dégradés, verre, lévitations, étiquettes en capitales)
+   ========================================================================== */
+:root, [data-md-color-scheme="default"] { --ifa-radius: .8rem; }
+/* coins moins ronds, filets fins à la place des ombres */
+.md-typeset .ifa-note, .md-typeset .ifa-featured .ifa-feat, .md-typeset a.ifa-subtile, .md-typeset .ifa-tile, .md-typeset .ifa-answer, .md-typeset ul.ifa-figures li,
+.md-typeset .ifa-faq__item, .md-typeset details.ifa-faq__item, .md-typeset a.ifa-next__card, .md-typeset .ifa-author, .md-typeset .ifa-method__card, .md-typeset .ifa-recap,
+.md-typeset .ifa-stairs li, .md-typeset .ifa-deadlines li, .md-typeset .ifa-panel, .md-typeset .ifa-urgent, .md-typeset .ifa-hero__card, .md-typeset .ifa-cartouche,
+.md-typeset .admonition, .md-typeset details, .md-typeset table:not([class]), .ifa-filters, .ifa-sidecta, .ifa-contact__card, .md-sidebar--primary .md-nav--primary,
+.md-sidebar--secondary .md-nav--secondary, .md-typeset a.ifa-eq__result { border-radius: .8rem; }
+.md-typeset .ifa-contact__form, .ifa-contact__form { border-radius: .7rem; }
+.md-typeset .ifa-note, .md-typeset .ifa-featured .ifa-feat, .md-typeset a.ifa-subtile, .md-typeset .ifa-tile, .md-typeset ul.ifa-figures li, .md-typeset .ifa-faq__item,
+.md-typeset a.ifa-next__card, .md-typeset .ifa-stairs li, .md-typeset .ifa-deadlines li, .md-sidebar--primary .md-nav--primary, .md-sidebar--secondary .md-nav--secondary,
+.ifa-filters, .md-typeset .ifa-feat { box-shadow: 0 0 0 1px var(--ifa-line); }
+.md-typeset .ifa-note:hover, .md-typeset .ifa-featured .ifa-feat:hover, .md-typeset a.ifa-subtile:hover, .md-typeset a.ifa-next__card:hover, .md-typeset .ifa-tile:hover { box-shadow: 0 0 0 1.5px #0051ff; transform: none; }
+.md-typeset .ifa-hero__card { box-shadow: 0 0 0 1px rgba(12, 13, 16, .08); -webkit-backdrop-filter: none; backdrop-filter: none; background: #f4f3f0; }
+.md-typeset a.ifa-hero__card--auteur, .md-typeset a.ifa-hero__card--gratuit { background: none; box-shadow: none; }
+.ifa-header, [data-md-color-scheme="slate"] .ifa-header { -webkit-backdrop-filter: none; backdrop-filter: none; background: #fff; }
+.ifa-filters { -webkit-backdrop-filter: none; backdrop-filter: none; background: #fff; }
+/* pas de halo lumineux sous les boutons */
+.md-typeset a.ifa-pill--solid, .ifa-pill--solid, .ifa-header__cta, .ifa-floatcta, .md-typeset .ifa-btn, .md-typeset a.ifa-pill--line { box-shadow: none; }
+.md-typeset a.ifa-pill--line { box-shadow: inset 0 0 0 1.5px rgba(12, 13, 16, .18); }
+.ifa-sidecta__btn { box-shadow: none; }
+.ifa-floatcta { box-shadow: 0 0 0 1px rgba(255, 255, 255, .25); }
+/* aplats à la place des dégradés */
+.ifa-pagehead { background: #0b3bd6; border-radius: 0; }
+.ifa-sidecta, .ifa-contact__card { background: #0b3bd6; box-shadow: none; }
+.md-typeset .ifa-band.ifa-banner, .md-typeset .ifa-urgent { background: #0c0d10; --ifa-band-bg: #0c0d10; }
+.md-typeset a.ifa-panel--result, .md-typeset a.ifa-eq__result { background: #0b3bd6; box-shadow: none; }
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note { background: #0c0d10; }
+.md-content__inner:has(> .ifa-note) > h2 + .ifa-note:hover { background: #0b3bd6; }
+.md-typeset .ifa-tile--orange .ifa-tile__cover { background: #0b3bd6; }
+.md-typeset .ifa-tile--bondi .ifa-tile__cover { background: #0c0d10; }
+.md-typeset .ifa-tile--yale .ifa-tile__cover { background: #3a3d44; }
+.md-typeset .ifa-tile--green .ifa-tile__cover { background: #dfe6f8; color: #0c0d10; }
+.md-typeset .ifa-hero { background: #dcdbd6; }
+/* plus de lévitation ni d'oscillation */
+.ifa-js .ifa-hero__card.ifa-rv.is-in { animation: none; }
+.md-typeset .ifa-note:hover, .md-typeset a.ifa-eq__result:hover, .md-typeset .ifa-timeline li:hover { transform: none; }
+.ifa-js .ifa-rv { transform: translateY(10px); }
+/* étiquettes en petites capitales : en casse normale */
+.md-typeset .ifa-answer__label, .md-typeset .ifa-author__label, .md-typeset .ifa-next__rub, .ifa-filters__label, .md-typeset .ifa-panel__go, .md-typeset .ifa-tile__cover .ifa-kicker {
+  text-transform: none; letter-spacing: 0; font-size: .8rem; font-weight: 700;
+}
+/* escalier : numéro en texte, sans pastille ronde */
+.md-typeset .ifa-stairs li::before { position: static; width: auto; height: auto; border-radius: 0; background: none; color: #0051ff; display: block; font-size: .85rem; font-weight: 700; letter-spacing: 0; margin-bottom: .2rem; content: counter(ifa-stair, decimal-leading-zero); }
+.md-typeset .ifa-stairs li { padding-top: 1.2rem; }
+
+/* Panneaux des conditions : moins de vide, signes concrets sous la définition */
+.md-typeset .ifa-panels { height: 24rem; }
+.md-typeset .ifa-panel__body { max-width: 36rem; }
+.md-typeset .ifa-panel.is-active .ifa-panel__body { max-height: 18rem; }
+.md-typeset .ifa-panel__body h3 { font-size: 1.7rem; }
+.md-typeset ul.ifa-panel__signs { list-style: none; margin: 1rem 0 0 !important; padding: 1rem 0 0; border-top: 1px solid var(--ifa-line); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem 1.4rem; }
+.md-typeset .ifa-panel__signs li { margin: 0; padding-left: 1rem; position: relative; font-size: .82rem; line-height: 1.4; color: var(--ifa-heading); }
+.md-typeset .ifa-panel__signs li::before { content: ""; position: absolute; left: 0; top: .55em; width: .45rem; height: 2px; background: #0051ff; }
+.md-typeset .ifa-panel__n { font-size: 3.6rem; }
+@media screen and (max-width: 60em) { .md-typeset .ifa-panels { height: auto; } .md-typeset ul.ifa-panel__signs { grid-template-columns: minmax(0, 1fr); } }
+.md-typeset .ifa-hero__inner > p { display: contents; margin: 0; }
+@media screen and (max-width: 60em) { .md-typeset .ifa-hero__card--stat { order: 5; } .md-typeset a.ifa-hero__card--gratuit { order: 6; padding: 0 !important; } }
+.md-typeset .ifa-panel.is-active { box-shadow: 0 0 0 1.5px #0051ff; }
+
+/* ==========================================================================
+   Hero v7 : tient dans l'écran à 100 %, statue au centre-droit, plus de vide ; couleurs figées (le hero reste clair en mode sombre)
+   ========================================================================== */
+.md-typeset .ifa-hero { --ifa-heading: #0c0d10; --ifa-fg: #2a2527; --ifa-fg-muted: #5d5859; min-height: max(34rem, calc(100vh - 3.6rem)); }
+.md-typeset .ifa-hero__inner { padding: 2rem clamp(1.4rem, 4vw, 4rem) 9rem; align-items: flex-start; padding-top: clamp(1.6rem, 6vh, 4rem); }
+.md-typeset .ifa-hero__text { max-width: min(46rem, 52%); }
+.md-typeset .ifa-hero h1 { font-weight: 500; letter-spacing: -.035em; font-size: clamp(2rem, min(4.3vw, 7.4vh), 4.4rem); line-height: 1; }
+.md-typeset .ifa-hero .ifa-lead { font-size: clamp(.92rem, min(1.1vw, 2vh), 1.05rem); max-width: 50ch; }
+.md-typeset .ifa-hero .ifa-ctas { margin-top: clamp(1rem, 3vh, 1.7rem); }
+.md-typeset .ifa-hero__statue { height: min(104%, 56vw); right: clamp(1rem, 7vw, 9rem); bottom: -1rem; }
+.md-typeset a.ifa-hero__card--auteur { bottom: clamp(1.2rem, 4vh, 2.4rem); }
+.md-typeset .ifa-hero__card--auteur img { width: clamp(4.4rem, 9vh, 6rem); height: clamp(4.4rem, 9vh, 6rem); }
+.md-typeset a.ifa-hero__card--gratuit { bottom: clamp(1.2rem, 4vh, 2.4rem); }
+.md-typeset .ifa-hero__card--gratuit small { display: block; margin-top: .15rem; font-size: .72rem; color: #5d5859; }
+.md-typeset .ifa-hero a.ifa-pill--line { background: #fff; color: #0c0d10; }
+.md-typeset .ifa-hero a.ifa-pill--line:hover { color: #0c0d10; background: #f4f3f0; }
+
+/* En-tête aligné sur la marge du hero ; en mode sombre l'en-tête reste sombre */
+.ifa-header__inner { padding-inline: clamp(1.4rem, 4vw, 4rem); }
+.ifa-header, [data-md-color-scheme="default"] .ifa-header { background: #fff; }
+[data-md-color-scheme="slate"] .ifa-header { background: #161d29; box-shadow: 0 1px 0 #33405a; }
+[data-md-color-scheme="slate"] .ifa-header .ifa-brand, [data-md-color-scheme="slate"] .ifa-header .ifa-mainnav__link { color: #e9eaec; }
+[data-md-color-scheme="slate"] .ifa-header .md-search__form { background: #1f2939; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-pagehead { background: #0b3bd6; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-hero { background: #dcdbd6; }
+.md-typeset .ifa-hero__inner { padding-bottom: clamp(5.8rem, 14vh, 9rem); }
+.md-typeset a.ifa-hero__card--gratuit { max-width: 10.5rem; }
+.md-typeset .ifa-hero__card--gratuit strong { font-size: clamp(2.6rem, 4.4vw, 4rem); }
+.md-typeset .ifa-hero { min-height: max(32rem, calc(100vh - 4.6rem)); max-height: none; }
+@media screen and (max-width: 60em) { .md-typeset .ifa-hero { min-height: 0; } }
+
+/* ==========================================================================
+   Hero v8 : colonne de texte complète et centrée (titre court, boutons, contact), plus de grand vide
+   ========================================================================== */
+.md-typeset .ifa-hero__inner { align-items: center; padding-top: clamp(1.4rem, 4vh, 3rem); padding-bottom: clamp(1.4rem, 4vh, 3rem); }
+.md-typeset .ifa-hero__text > p { margin: 0; }
+.md-typeset .ifa-hero__text a.ifa-hero__card--auteur { position: static; display: flex; margin-top: clamp(1.6rem, 5vh, 3rem); }
+.md-typeset .ifa-hero .ifa-lead { font-size: clamp(1rem, min(1.3vw, 2.4vh), 1.2rem); max-width: 34ch; color: #3a3637; line-height: 1.5; }
+.md-typeset .ifa-hero h1 { font-size: clamp(2.2rem, min(4.8vw, 8vh), 5rem); }
+
+/* ==========================================================================
+   Mode sombre : fonds des cartes et des blocs (générés depuis les fonds clairs), contrastes
+   ========================================================================== */
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th { background: #243049; }
+[data-md-color-scheme="slate"] .md-typeset a.ifa-subtile:hover { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-feat { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-type { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-contact__points li::before { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset ul.ifa-figures li { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-faq__item { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-faq__item summary i { background: #243049; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-author { background: #18212f; }
+[data-md-color-scheme="slate"] .md-typeset a.ifa-next__card { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-conds li { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-method__card { background: #18212f; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-deadlines li { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-timeline li { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-timeline li:not(:first-child) .ifa-timeline__n { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-timeline em { background: #243049; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-banner .ifa-btn { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-banner .ifa-btn:hover { background: #243049; }
+[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav--secondary { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__link:hover { background: #18212f; }
+[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__link--active { background: #243049; }
+[data-md-color-scheme="slate"] .ifa-sidecta__btn { background: #1c2535; }
+[data-md-color-scheme="slate"] /* Menu de rubrique à gauche : carte légère,
+[data-md-color-scheme="slate"] élément actif en pastille */
+.md-sidebar--primary .md-nav--primary { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__link:hover { background: #18212f; }
+[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__link--active,
+[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__item--active > .md-nav__link { background: #243049; }
+[data-md-color-scheme="slate"] .md-typeset a.ifa-subtile::after { background: #243049; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-eq__card { background: #18212f; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-stairs li { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-stairs__when { background: #243049; }
+[data-md-color-scheme="slate"] .ifa-feat-ctrl button { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel { background: #18212f; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel.is-active { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel,
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel.is-active { background: #1c2535; }
+[data-md-color-scheme="slate"] .ifa-filters__search { background: #18212f; }
+[data-md-color-scheme="slate"] .ifa-filters .ifa-tag,
+[data-md-color-scheme="slate"] .ifa-filters button.ifa-tag { background: #18212f; }
+[data-md-color-scheme="slate"] .ifa-filters .ifa-tag:hover { background: #243049; }
+[data-md-color-scheme="slate"] .ifa-filters__empty { background: #18212f; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-note { background: #18212f; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-note .ifa-type { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-note a.ifa-tag { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-note::after { background: #1c2535; }
+[data-md-color-scheme="slate"] .ifa-filters { background: #1c2535; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-tile--green .ifa-tile__cover { background: #243049; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-contact__form { background: #fff; color: #1b1c1f; }
+[data-md-color-scheme="slate"] .ifa-contact__form label, [data-md-color-scheme="slate"] .ifa-contact__form .ifa-contact__accord { color: #1b1c1f; }
+[data-md-color-scheme="slate"] .md-typeset a.ifa-pill--line { background: #1c2535; color: #e9eaec; box-shadow: inset 0 0 0 1.5px #33405a; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-hero a.ifa-pill--line { background: #fff; color: #0c0d10; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-type { background: #243049; }
+[data-md-color-scheme="slate"] .md-typeset a.ifa-subtile, [data-md-color-scheme="slate"] .md-typeset .ifa-note, [data-md-color-scheme="slate"] .md-typeset .ifa-featured .ifa-feat,
+[data-md-color-scheme="slate"] .md-typeset .ifa-tile, [data-md-color-scheme="slate"] .md-typeset a.ifa-next__card, [data-md-color-scheme="slate"] .md-typeset .ifa-faq__item { box-shadow: 0 0 0 1px #33405a; }
+[data-md-color-scheme="slate"] .md-typeset a.ifa-subtile:hover, [data-md-color-scheme="slate"] .md-typeset .ifa-feat:hover, [data-md-color-scheme="slate"] .md-typeset a.ifa-next__card:hover { box-shadow: 0 0 0 1.5px #4d8dff; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-note:hover, [data-md-color-scheme="slate"] .md-typeset .ifa-note:hover h3 { background: #0b3bd6; color: #fff; }
+[data-md-color-scheme="slate"] .ifa-feat-ctrl button { background: #1c2535; color: #e9eaec; box-shadow: inset 0 0 0 1.5px #33405a; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-answer p, [data-md-color-scheme="slate"] .md-typeset .ifa-faq__item p { color: #e9eaec; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-deadlines strong, [data-md-color-scheme="slate"] .md-typeset .ifa-figures strong { color: #8db3ff; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-phases::before { background: #141c2a; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-band { --ifa-band-bg: #141c2a; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel.is-active { background: #1c2535; box-shadow: 0 0 0 1.5px #4d8dff; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel__n { color: #33405a; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel.is-active .ifa-panel__n { color: #4d8dff; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel__v { color: #e9eaec; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-eq__card strong, [data-md-color-scheme="slate"] .md-typeset .ifa-stairs strong { color: #e9eaec; }
+/* contenu de l'accueil aligné sur la marge du hero et de l'en-tête */
+.md-main__inner:has(.ifa-home) { padding-inline: clamp(1.4rem, 4vw, 4rem); max-width: 80rem; }
+.md-main__inner:has(.ifa-home) .md-content__inner { padding-inline: 0; margin-inline: 0; }
+[data-md-color-scheme="slate"] .md-typeset a.ifa-panel--result, [data-md-color-scheme="slate"] .md-typeset a.ifa-eq__result { background: #0b3bd6; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel { box-shadow: inset 0 0 0 1px #33405a; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel.is-active { box-shadow: 0 0 0 1.5px #4d8dff; }
+[data-md-color-scheme="slate"] .md-typeset a.ifa-panel--result { box-shadow: none; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-panel__signs li, [data-md-color-scheme="slate"] .md-typeset .ifa-panel__body h3 { color: #e9eaec; }
+/* mode nuit : bleus foncés éclaircis pour rester lisibles sur fond sombre */
+[data-md-color-scheme="slate"] .md-typeset .ifa-stairs__when, [data-md-color-scheme="slate"] .md-typeset .ifa-stairs li::before, [data-md-color-scheme="slate"] .md-typeset .ifa-answer__label,
+[data-md-color-scheme="slate"] .md-typeset .ifa-author__label, [data-md-color-scheme="slate"] .md-typeset .ifa-next__rub, [data-md-color-scheme="slate"] .md-typeset .ifa-next__more,
+[data-md-color-scheme="slate"] .md-typeset .ifa-timeline em, [data-md-color-scheme="slate"] .md-typeset .ifa-hero__ask, [data-md-color-scheme="slate"] .md-typeset .ifa-featured .ifa-more { color: #8db3ff; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-stairs__when { background: #243049; }
+[data-md-color-scheme="slate"] .md-typeset .ifa-more::after, [data-md-color-scheme="slate"] .md-typeset .ifa-arrow::after { color: #8db3ff; }
+
+/* ==========================================================================
+   Hero v9 (calque de l'épingle) : statue découpée, opaque, au centre et DEVANT le titre ; titre sur trois lignes qui passe derrière
+   ========================================================================== */
+.md-typeset .ifa-hero__statue {
+  mix-blend-mode: normal; z-index: 2; height: min(106%, 60vw); right: clamp(3rem, 14vw, 18rem); bottom: -1rem;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 99%); mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 99%);
+  filter: drop-shadow(0 18px 24px rgba(12, 13, 16, .22));
+}
+.md-typeset .ifa-hero__text { max-width: min(62rem, 64%); position: relative; z-index: 1; }
+.md-typeset .ifa-hero h1 { font-size: clamp(2.2rem, min(5vw, 8.6vh), 5.6rem); line-height: .98; font-weight: 500; letter-spacing: -.04em; }
+.md-typeset .ifa-hero .ifa-lead, .md-typeset .ifa-hero .ifa-ctas, .md-typeset .ifa-hero__text a.ifa-hero__card--auteur { max-width: 32rem; }
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-hero__statue { filter: none; height: auto; right: auto; }
+  .md-typeset .ifa-hero__text { max-width: 100%; }
+}
+.md-typeset .ifa-hero__statue { right: clamp(1.5rem, 8vw, 11rem); }
+.md-typeset .ifa-hero h1 { font-size: clamp(2.1rem, min(4.5vw, 8vh), 5.2rem); }
+
+/* --- En-tête refondu : compact, libellés courts, seuils en pixels (jamais en em) ---- */
+.ifa-header__inner { min-height: 4.2rem; gap: .5rem; padding-inline: clamp(1rem, 3vw, 3.5rem); overflow: visible; }
+.ifa-brand { font-size: 1.3rem; letter-spacing: -.04em; flex: 0 0 auto; }
+.ifa-mainnav { display: flex; flex: 1 1 auto; min-width: 0; gap: 0; margin: 0 auto 0 1.2rem; }
+.ifa-mainnav__link {
+  padding: 0 .6rem; font-size: .9rem; font-weight: 600; color: var(--ifa-heading);
+  border-top: 4px solid transparent; border-bottom: 4px solid transparent; white-space: nowrap;
+}
+.ifa-mainnav__link:hover { border-bottom-color: #9db8ff; }
+.ifa-mainnav__link--active, .ifa-mainnav__link--active:hover { color: #0051ff; border-bottom-color: #0051ff; }
+.ifa-header .md-search { flex: 0 0 auto; width: auto; align-self: center; }
+.ifa-header .md-search__button {
+  width: 2.6rem; height: 2.6rem; min-width: 2.6rem; padding: 0; overflow: hidden; white-space: nowrap;
+  font-size: 0 !important; color: transparent !important; text-indent: -999px;
+}
+.ifa-header .md-search__button::before { left: 50%; top: 50%; margin: -10px 0 0 -10px; text-indent: 0; }
+.ifa-header .md-search__button::after { content: none !important; display: none !important; }
+.ifa-header__cta { display: none; flex: 0 0 auto; font-size: .88rem; padding: .6rem 1.1rem; }
+.ifa-header__menu { display: none; }
+@media screen and (min-width: 1200px) { .ifa-mainnav { display: flex; } }
+@media screen and (max-width: 1199px) {
+  .ifa-mainnav { display: none; }
+  .ifa-header__menu { display: inline-block; }
+  .ifa-brand { margin-right: auto; }
+}
+@media screen and (min-width: 1480px) { .ifa-header__cta { display: block; } }
+@media screen and (min-width: 1440px) { .ifa-mainnav__link { padding: 0 .85rem; font-size: .95rem; } }
+
+/* Titres : Plus Jakarta Sans demande un suivi moins serré et un interligne qui laisse respirer les accents */
+.md-typeset h1, .md-typeset h2, .md-typeset h3, .md-typeset .ifa-hero h1 { letter-spacing: -.02em; word-spacing: .12em; }
+.md-typeset .ifa-hero h1 { line-height: 1.16; }
+
+/* ==========================================================================
+   Refonte des pages de rubrique et des actualités (15/12/2026)
+   - échelle : le thème part de 125 % (20 px) ; on revient à 112,5 % (18 px)
+   - rubriques (faillis, créanciers, procédure, guides) : pleine largeur, sans colonnes
+     latérales, cartes-liens claires, sans numérotation
+   - actualités : liste lisible (une note par ligne), filtres compacts
+   ========================================================================== */
+:root { --ifa-ease: cubic-bezier(.23, 1, .32, 1); --ifa-card-line: #e3e8f2; }
+html { font-size: 112.5%; }
+.md-typeset { font-size: .94rem; }
+.md-main__inner.md-grid { padding-inline: clamp(.8rem, 2.4vw, 2.2rem); }
+
+/* Focus : un anneau net au clavier, rien après un clic souris */
+.ifa-mainnav__link:focus { outline: none; }
+.ifa-mainnav__link:focus-visible { outline: 2px solid #0051ff; outline-offset: -4px; border-radius: 8px; }
+
+/* Bandeau de page plus bas */
+.ifa-pagehead__inner { padding: 1.1rem clamp(1rem, 3vw, 3rem) 1.3rem; max-width: 1600px; margin-inline: auto; }
+.ifa-pagehead h1 { font-size: clamp(1.7rem, 3vw, 2.3rem) !important; line-height: 1.15; letter-spacing: -.02em; }
+.ifa-crumbs { margin-bottom: .5rem; font-size: .72rem; }
+.ifa-pagehead__meta { margin-top: .6rem; font-size: .74rem; }
+.ifa-public { margin-top: .6rem; font-size: .72rem; }
+
+/* ---- Rubriques : pleine largeur, lecture centrée ---- */
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-subtiles),
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-tiles) { display: block; }
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-subtiles) > .md-sidebar,
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-tiles) > .md-sidebar,
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-note) > .md-sidebar { display: none; }
+.md-content__inner:has(> .ifa-subtiles), .md-content__inner:has(> .ifa-tiles), .md-content__inner:has(> .ifa-note) {
+  max-width: 70rem; margin: 0 auto; padding: 1.6rem clamp(.2rem, 2vw, 1.4rem) 3.5rem;
+}
+.md-content__inner:has(> .ifa-subtiles) > p:first-of-type,
+.md-content__inner:has(> .ifa-tiles) > p:first-of-type { font-size: 1.02rem; line-height: 1.65; color: #3f485c; max-width: 62ch; margin: 0 0 1.4rem; }
+.md-content__inner:has(> .ifa-subtiles) > h2,
+.md-content__inner:has(> .ifa-tiles) > h2 {
+  display: flex; align-items: center; gap: .8rem; margin: 2.4rem 0 1rem; font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #0051ff; word-spacing: 0;
+}
+.md-content__inner:has(> .ifa-subtiles) > h2::after,
+.md-content__inner:has(> .ifa-tiles) > h2::after { content: ""; flex: 1; height: 1px; background: var(--ifa-card-line); }
+.md-content__inner:has(> .ifa-subtiles) > h2 .headerlink,
+.md-content__inner:has(> .ifa-tiles) > h2 .headerlink { display: none; }
+
+/* Cartes-liens : titre, une phrase, flèche. Plus de numéros. */
+.md-typeset .ifa-subtiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: 0 0 .6rem; counter-reset: none; }
+.md-typeset a.ifa-subtile {
+  position: relative; display: block; padding: 1rem 3.4rem 1rem 1.15rem; border-radius: 16px; background: #fff; color: #5b667d;
+  box-shadow: 0 0 0 1px var(--ifa-card-line); font-size: .86rem; line-height: 1.5; text-decoration: none;
+  transition: transform 180ms var(--ifa-ease), box-shadow 180ms var(--ifa-ease), background-color 180ms var(--ifa-ease);
+}
+.md-typeset a.ifa-subtile::before { content: none !important; display: none !important; }
+.md-typeset a.ifa-subtile strong { display: block; margin-bottom: .2rem; font-size: 1rem; line-height: 1.3; font-weight: 700; color: #0a1633; letter-spacing: -.01em; }
+.md-typeset a.ifa-subtile::after {
+  content: "→"; position: absolute; right: 1rem; top: 50%; width: 2rem; height: 2rem; margin-top: -1rem; border-radius: 50%;
+  display: grid; place-items: center; background: #eef3ff; color: #0051ff; font-size: 1rem; line-height: 1;
+  transition: transform 180ms var(--ifa-ease), background-color 180ms var(--ifa-ease), color 180ms var(--ifa-ease);
+}
+@media (hover: hover) and (pointer: fine) {
+  .md-typeset a.ifa-subtile:hover { background: #fff; box-shadow: 0 0 0 1.5px #0051ff, 0 14px 28px -18px rgba(0, 81, 255, .45); transform: translateY(-2px); }
+  .md-typeset a.ifa-subtile:hover::after { background: #0051ff; color: #fff; transform: translateX(3px); }
+}
+.md-typeset a.ifa-subtile:active { transform: scale(.985); }
+@media (max-width: 760px) { .md-typeset .ifa-subtiles { grid-template-columns: minmax(0, 1fr); } }
+
+/* Page « Je suis en faillite » : deux grandes entrées claires */
+.md-typeset .ifa-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 0 0 1rem; }
+.md-typeset .ifa-tile, .md-typeset .ifa-tile--bondi, .md-typeset .ifa-tile--yale { border-radius: 22px; background: #fff; box-shadow: 0 0 0 1px var(--ifa-card-line); overflow: hidden; }
+.md-typeset .ifa-tile:hover { transform: none; box-shadow: 0 0 0 1px var(--ifa-card-line), 0 24px 40px -30px rgba(10, 22, 51, .35); }
+.md-typeset .ifa-tile__cover, .md-typeset .ifa-tile--bondi .ifa-tile__cover, .md-typeset .ifa-tile--yale .ifa-tile__cover {
+  background: #eef3ff !important; color: #0a1633 !important; padding: 1.3rem 1.4rem 1.2rem; min-height: 0; display: block;
+}
+.md-typeset .ifa-tile__cover .ifa-kicker { display: inline-block !important; margin-bottom: .5rem; color: #0051ff !important; font-size: .72rem; }
+.md-typeset .ifa-tile__cover h3 { margin: 0; font-size: 1.35rem; line-height: 1.2; letter-spacing: -.02em; }
+.md-typeset .ifa-tile__cover h3 a { color: #0a1633 !important; text-decoration: none; }
+.md-typeset .ifa-tile ul { padding: .3rem 1.4rem 1rem; margin: 0; }
+.md-typeset .ifa-tile li a { padding: .75rem 0; font-size: .92rem; color: #0a1633; border-bottom: 1px solid #edf0f6; text-decoration: none; }
+.md-typeset .ifa-tile li a::after { color: #0051ff; }
+.md-typeset .ifa-tile li a:hover { color: #0051ff; }
+@media (max-width: 800px) { .md-typeset .ifa-tiles { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---- Actualités : une note par ligne ---- */
+.md-content__inner:has(> .ifa-note) { display: block; }
+.md-content__inner:has(> .ifa-note) > p:first-of-type { font-size: 1.02rem; line-height: 1.65; color: #3f485c; max-width: 64ch; margin: 0 0 .5rem; }
+.md-content__inner:has(> .ifa-note) > p:nth-of-type(2) { font-size: .9rem; margin: 0 0 1.2rem; }
+.md-content__inner:has(> .ifa-note) > h2 { margin: 2rem 0 .6rem; font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #0051ff; }
+.md-content__inner:has(> .ifa-note) > h2 .headerlink { display: none; }
+.ifa-filters { position: static !important; padding: .9rem 1rem; border-radius: 18px; gap: .5rem; display: grid; }
+.ifa-filters__search { min-height: 2.6rem; max-width: 26rem; }
+.ifa-filters__row { gap: .35rem; -webkit-mask-image: linear-gradient(90deg, #000 90%, transparent); mask-image: linear-gradient(90deg, #000 90%, transparent); }
+.ifa-filters .ifa-tag, .ifa-filters button.ifa-tag { padding: .38rem .8rem; font-size: .78rem; }
+.ifa-filters__label { min-width: 3.6rem; font-size: .68rem; }
+
+.md-typeset .ifa-note, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note {
+  position: relative; display: block; margin: 0; padding: 1.15rem 3.6rem 1.15rem 1.1rem; border-radius: 0; background: transparent !important; color: #0a1633 !important;
+  box-shadow: none; border-bottom: 1px solid var(--ifa-card-line); transform: none; grid-column: auto;
+  transition: background-color 180ms var(--ifa-ease);
+}
+.md-typeset .ifa-note:hover, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note:hover { background: #f4f7ff !important; color: #0a1633 !important; transform: none; box-shadow: none; }
+.md-typeset .ifa-note::after {
+  right: 1rem; bottom: auto; top: 50%; width: 2rem; height: 2rem; margin-top: -1rem; background: #eef3ff; color: #0051ff; font-size: 1rem;
+}
+.md-typeset .ifa-note:hover::after { background: #0051ff; color: #fff; transform: translateX(3px); }
+.md-typeset .ifa-note > p:first-of-type { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .7rem; }
+.md-typeset .ifa-note .ifa-type, .md-typeset .ifa-note:hover .ifa-type, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note .ifa-type {
+  background: #eef3ff !important; color: #0051ff !important; padding: .15rem .6rem; border-radius: 999px; font-size: .68rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+}
+.md-typeset .ifa-note__meta, .md-typeset .ifa-note:hover .ifa-note__meta, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note .ifa-note__meta {
+  margin: 0; font-size: .76rem; color: #5b667d !important; -webkit-line-clamp: 1; line-clamp: 1;
+}
+.md-typeset .ifa-note h3, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note h3 { margin: .5rem 0 .35rem; font-size: 1.2rem; line-height: 1.3; letter-spacing: -.015em; color: #0a1633; word-spacing: .06em; }
+.md-typeset .ifa-note > p:nth-of-type(2), .md-content__inner:has(> .ifa-note) > h2 + .ifa-note > p:nth-of-type(2), .md-typeset .ifa-note:hover > p:nth-of-type(2) {
+  -webkit-line-clamp: 2; line-clamp: 2; font-size: .9rem; line-height: 1.55; color: #4a5568 !important; max-width: 70ch;
+}
+.md-typeset .ifa-note > p:last-of-type:not(:nth-of-type(2)) { margin-top: .6rem; }
+.md-typeset .ifa-note a.ifa-tag, .md-typeset .ifa-note:hover a.ifa-tag, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note a.ifa-tag {
+  background: #f1f4fa !important; color: #3f485c !important; border: 0; font-size: .72rem; padding: .18rem .6rem;
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset a.ifa-subtile, .md-typeset a.ifa-subtile::after, .md-typeset .ifa-note, .md-typeset .ifa-note::after { transition: none; } }
+.md-content__inner:has(> .ifa-subtiles), .md-content__inner:has(> .ifa-tiles), .md-content__inner:has(> .ifa-note) { max-width: 70rem !important; margin-inline: auto !important; }
+.ifa-pagehead h1 { max-width: none !important; }
+.md-typeset a.ifa-subtile { min-height: 0; padding: 1rem 3.6rem 1rem 1.15rem; }
+.md-typeset a.ifa-subtile::after { left: auto; bottom: auto; right: 1rem; top: 50%; }
+.md-typeset .ifa-subtiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: 0 0 .6rem; }
+@media (max-width: 760px) { .md-typeset .ifa-subtiles { grid-template-columns: minmax(0, 1fr); } }
+.md-typeset .admonition, .md-typeset details { font-size: .9rem; }
+.md-content:not(.ifa-home) .md-content__inner:has(> .ifa-subtiles) > p:first-of-type,
+.md-content:not(.ifa-home) .md-content__inner:has(> .ifa-tiles) > p:first-of-type,
+.md-content:not(.ifa-home) .md-content__inner:has(> .ifa-note) > p:first-of-type { font-size: 1.02rem; line-height: 1.65; color: #3f485c; max-width: 64ch; }
+
+/* ==========================================================================
+   Pages d'article : audit visuel du 15/12/2026
+   ========================================================================== */
+/* Colonne de gauche : la navigation seulement (le sommaire et l'appel à l'action vivent à droite) */
+.md-sidebar--primary .ifa-sidecta, .md-sidebar--primary .md-nav--secondary { display: none !important; }
+/* Un seul élément actif : la page courante. Les titres de groupe restent neutres. */
+.md-sidebar--primary .md-nav__item--section > .md-nav__link,
+.md-sidebar--primary .md-nav__item--section.md-nav__item--active > .md-nav__link { background: none !important; color: #0a1633 !important; font-weight: 800; box-shadow: none; padding-inline: .7rem; font-size: .8rem; }
+.md-sidebar--primary .md-nav__item--active:not(.md-nav__item--section) > .md-nav__link--active { background: #eaf1ff; color: #0041cc !important; font-weight: 700; }
+.md-sidebar--primary .md-nav__link { font-size: .84rem; line-height: 1.35; }
+
+/* Sommaire : liste simple, sans numéros, repère bleu sur la section lue */
+.md-sidebar--secondary { width: 15.5rem; }
+.md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav__link {
+  display: block; padding: .42rem .7rem; border-radius: 0 .6rem .6rem 0; border-left: 2px solid #e3e8f2; font-size: .82rem; line-height: 1.35; color: #4a5568;
+}
+.md-sidebar--secondary .md-nav--secondary > .md-nav__list > .md-nav__item > .md-nav__link::before { content: none; display: none; }
+.md-sidebar--secondary .md-nav--secondary > .md-nav__list { gap: 0; }
+.md-sidebar--secondary .md-nav__link:hover { background: #f4f7ff; border-left-color: #9db8ff; }
+.md-sidebar--secondary .md-nav__link--active { background: #eaf1ff !important; border-left-color: #0051ff !important; color: #0a1633 !important; font-weight: 700; }
+.md-sidebar--secondary .md-sidebar__scrollwrap { max-height: calc(100vh - 6.5rem); overflow-y: auto; scrollbar-width: thin; }
+.md-sidebar--secondary .md-nav__title { font-size: .72rem; color: #0051ff; }
+
+/* Carte « Une question » : le bouton tient dans la carte */
+.ifa-sidecta__btn { padding: .7rem 1rem; min-height: 2.8rem; white-space: normal; line-height: 1.25; font-size: .86rem; }
+
+/* L'appel flottant double celui du sommaire : on ne le garde qu'en petit écran */
+@media (min-width: 1220px) { .ifa-floatcta { display: none; } }
+
+/* Corps de texte */
+.md-content:not(.ifa-home) .md-content__inner > p:first-of-type { font-size: 1.06rem; line-height: 1.6; color: #3f485c; }
+.md-typeset table:not([class]) th, .md-typeset table:not([class]) td { font-size: .84rem; padding: .6rem .8rem; }
+/* Pages hors menu (FAQ, délais, glossaire…) : pas de carte vide à gauche */
+.md-sidebar--primary .md-nav--primary:not(:has(.md-nav__item--active)) { display: none; }
+
+/* Accueil : titres de section et éventail moins massifs à 100 % */
+.md-typeset .ifa-about__head h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 1.05; letter-spacing: -.03em; word-spacing: .1em; }
+.md-typeset .ifa-panels { height: 21rem; }
+@media screen and (max-width: 60em) { .md-typeset .ifa-panels { height: auto; } }
+@media (max-width: 640px) {
+  .md-content:not(.ifa-home) .md-content__inner > p:first-of-type,
+  .md-content:not(.ifa-home) .md-content__inner:has(> .ifa-subtiles) > p:first-of-type,
+  .md-content:not(.ifa-home) .md-content__inner:has(> .ifa-tiles) > p:first-of-type,
+  .md-content:not(.ifa-home) .md-content__inner:has(> .ifa-note) > p:first-of-type { font-size: .98rem; line-height: 1.6; }
+  .ifa-pagehead h1 { font-size: 1.6rem !important; }
+  .md-typeset .ifa-note { padding-right: 1rem; }
+  .md-typeset .ifa-note::after { display: none; }
+}
+.ifa-filters { grid-template-columns: minmax(0, 1fr); min-width: 0; max-width: 100%; }
+.ifa-filters__row, .ifa-filters__search { min-width: 0; }
+@media (max-width: 640px) { .md-content__inner:has(> .ifa-note) { padding-inline: .4rem; } .md-typeset .ifa-note { padding-left: .6rem; } }
+.md-content__inner:has(> .ifa-note) { overflow-x: clip; }
+.md-typeset .ifa-note { overflow-x: clip; }
+
+/* Lien actif du menu : pas de cadre au clic, un fond léger au clavier */
+.ifa-mainnav__link:focus-visible { outline: 0; background: #eef3ff; border-radius: 10px; }
+
+/* ==========================================================================
+   Hero de page (15/12/2026) : un vrai hero, une statue et des chiffres propres à chaque rubrique.
+   Mode sombre : on garde le bandeau bleu.
+   ========================================================================== */
+.ifa-pagehead__statue { display: none; }
+.ifa-ph__kicker, .ifa-ph__lede, .ifa-ph__actions, .ifa-ph__facts { display: none; }
+[data-md-color-scheme="default"] .ifa-ph {
+  --ph-bg: #dcdbd6; --ph-glow: rgba(255, 255, 255, .9);
+  position: relative; isolation: isolate; overflow: hidden; border-radius: 0; box-shadow: none; border-bottom: 1px solid #cfcdc8;
+  background: radial-gradient(38% 80% at 80% 50%, var(--ph-glow) 0%, rgba(255, 255, 255, 0) 72%), var(--ph-bg);
+}
+[data-md-color-scheme="default"] .ifa-ph--creanciers, [data-md-color-scheme="default"] .ifa-ph--faq { --ph-bg: #d7dce7; --ph-glow: rgba(255, 255, 255, .95); }
+[data-md-color-scheme="default"] .ifa-ph--comprendre { --ph-bg: #e0dcd1; }
+[data-md-color-scheme="default"] .ifa-ph--guides { --ph-bg: #d9dbd9; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__inner {
+  position: relative; z-index: 2; max-width: 1600px; margin-inline: auto; display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+  min-height: clamp(20rem, 38vh, 26rem); padding: clamp(1.8rem, 4vw, 3rem) clamp(1rem, 3vw, 3rem);
+}
+[data-md-color-scheme="default"] .ifa-ph--hub .ifa-pagehead__inner { min-height: clamp(30rem, 66vh, 41rem); padding-block: clamp(2.2rem, 5vw, 4rem); }
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__inner > * { max-width: min(46rem, 100%); }
+[data-md-color-scheme="default"] .ifa-ph h1 {
+  margin: .2rem 0 1rem; color: #0c0d10; text-transform: uppercase; font-size: clamp(1.9rem, 3.7vw, 3.1rem) !important; line-height: 1.08 !important;
+  font-weight: 800; letter-spacing: -.03em; word-spacing: .05em; max-width: 21ch !important;
+}
+[data-md-color-scheme="default"] .ifa-ph--hub h1 { font-size: clamp(2.1rem, 4.2vw, 3.5rem) !important; }
+[data-md-color-scheme="default"] .ifa-ph h1 em { font-style: normal; color: #0051ff; }
+.ifa-ph__kicker { font-size: .74rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #0051ff; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-ph__kicker { display: inline-block; margin-top: .6rem; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-ph__lede { display: block; margin: 0 0 1.5rem; font-size: 1.12rem; line-height: 1.55; color: #3a3637; max-width: 38rem; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-ph__actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-bottom: 1.8rem; }
+.ifa-ph__cta {
+  display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.5rem; border-radius: 999px; background: #fff; color: #0c0d10 !important;
+  font-weight: 700; font-size: .95rem; text-decoration: none !important; box-shadow: 0 0 0 1px #cfcdc8;
+  transition: transform 160ms var(--ifa-ease), box-shadow 160ms var(--ifa-ease), background-color 160ms var(--ifa-ease);
+}
+.ifa-ph__cta--primary { background: #0051ff; color: #fff !important; box-shadow: 0 14px 28px -16px rgba(0, 81, 255, .7); }
+@media (hover: hover) and (pointer: fine) { .ifa-ph__cta:hover { transform: translateY(-2px); } .ifa-ph__cta--primary:hover { background: #0044d6; } }
+.ifa-ph__cta:active { transform: scale(.97); }
+[data-md-color-scheme="default"] .ifa-ph .ifa-ph__facts { display: flex; flex-wrap: wrap; gap: 1.2rem 0; list-style: none; margin: 0; padding: 0; max-width: 100%; }
+.ifa-ph__facts li { margin: 0; padding: 0 1.6rem; border-left: 1px solid #b9b7b1; max-width: 15rem; }
+.ifa-ph__facts li:first-child { padding-left: 0; border-left: 0; }
+.ifa-ph__facts strong { display: block; font-size: 1.55rem; line-height: 1.1; font-weight: 800; letter-spacing: -.02em; color: #0c0d10; font-variant-numeric: tabular-nums; }
+.ifa-ph__facts span { display: block; margin-top: .25rem; font-size: .8rem; line-height: 1.35; color: #5d5859; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-crumbs, [data-md-color-scheme="default"] .ifa-ph .ifa-crumbs a { color: #5d5859; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-crumbs a:hover { color: #0051ff; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__meta, [data-md-color-scheme="default"] .ifa-ph .ifa-public__label { color: #5d5859; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__meta a { color: #0c0d10; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-public__tag { background: #fff !important; color: #0c0d10 !important; box-shadow: 0 0 0 1px #cfcdc8; -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-md-color-scheme="default"] .ifa-ph .ifa-type, [data-md-color-scheme="default"] .ifa-ph .ifa-tag { color: #0051ff; background: #fff; }
+
+/* Statues : buste chromé (cadré en gros plan) ou statue entière posée sur le bord bas */
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__statue { display: block; position: absolute; z-index: 1; width: auto; max-width: none; pointer-events: none; }
+[data-md-color-scheme="default"] .ifa-ph--bust .ifa-pagehead__statue { right: clamp(1rem, 9vw, 11rem); top: -2.5rem; height: 170%; filter: drop-shadow(0 28px 34px rgba(10, 22, 51, .24)); }
+[data-md-color-scheme="default"] .ifa-ph--full .ifa-pagehead__statue { right: clamp(2rem, 11vw, 13rem); bottom: 0; top: auto; height: 108%; filter: drop-shadow(0 24px 30px rgba(10, 22, 51, .2)); }
+[data-md-color-scheme="default"] .ifa-ph--hub.ifa-ph--bust .ifa-pagehead__statue { height: 140%; top: -1rem; }
+[data-md-color-scheme="default"] .ifa-ph--hub.ifa-ph--full .ifa-pagehead__statue { height: 104%; }
+[data-md-color-scheme="default"] .ifa-ph--flip .ifa-pagehead__statue { transform: scaleX(-1); }
+[data-md-color-scheme="default"] .ifa-ph--flip .ifa-pagehead__inner { align-items: flex-start; }
+@media (max-width: 960px) {
+  [data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__statue { opacity: .22; right: -2rem; }
+  [data-md-color-scheme="default"] .ifa-ph--hub .ifa-pagehead__inner { min-height: 0; }
+  .ifa-ph__facts li { padding: 0 1rem; }
+}
+@media (max-width: 640px) {
+  [data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__statue { display: none; }
+  [data-md-color-scheme="default"] .ifa-ph h1, [data-md-color-scheme="default"] .ifa-ph--hub h1 { font-size: 1.7rem !important; }
+  .ifa-ph__facts strong { font-size: 1.25rem; }
+}
+
+/* Accueil : le titre ne passe plus sous la statue (police plus large que celle d'origine) */
+.md-typeset .ifa-hero h1 { font-size: clamp(2rem, 3.7vw, 3.1rem); letter-spacing: -.035em; word-spacing: .04em; }
+.md-typeset .ifa-hero .ifa-hero__text { max-width: min(50rem, 62%); }
+
+/* Logo et menu : pas de cadre au clic */
+.ifa-brand:focus { outline: none; }
+.ifa-brand:focus-visible { outline: 2px solid #0051ff; outline-offset: 4px; border-radius: 6px; }
+[data-md-color-scheme="default"] .ifa-ph--hub.ifa-ph--full .ifa-pagehead__statue { height: 94%; bottom: 1.2rem; }
+[data-md-color-scheme="default"] .ifa-ph--full:not(.ifa-ph--hub) .ifa-pagehead__statue { height: 96%; bottom: 0; }
+/* Alignement : logo, hero et contenu partent du même bord gauche */
+[data-md-color-scheme="default"] .ifa-ph .ifa-pagehead__inner { max-width: 1440px; }
+.md-content__inner:has(> .ifa-subtiles), .md-content__inner:has(> .ifa-tiles), .md-content__inner:has(> .ifa-note) { max-width: min(100%, 1340px) !important; padding-inline: clamp(1rem, 3vw, 3rem); }
+@media (max-width: 640px) {
+  [data-md-color-scheme="default"] .ifa-ph .ifa-ph__lede { font-size: .98rem; margin-bottom: 1.1rem; }
+  [data-md-color-scheme="default"] .ifa-ph .ifa-ph__actions { margin-bottom: 1.2rem; }
+  [data-md-color-scheme="default"] .ifa-ph .ifa-ph__facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; width: 100%; }
+  .ifa-ph__facts li { padding: 0 .6rem; }
+  .ifa-ph__facts strong { font-size: 1.05rem; }
+  .ifa-ph__facts span { font-size: .7rem; }
+  .ifa-ph__cta { min-height: 2.8rem; padding: 0 1.2rem; font-size: .9rem; }
+}
+
+/* ==========================================================================
+   Fin des sur-titres en capitales espacées (motif d'IA) : sur-titres retirés,
+   étiquettes en casse normale, intertitres sobres.
+   Le seul texte en capitales qui reste est le titre du hero, comme sur l'accueil.
+   ========================================================================== */
+.ifa-ph__kicker, .ifa-pagehead .ifa-kicker { display: none !important; }
+.ifa-kicker, .md-typeset .ifa-kicker { text-transform: none; letter-spacing: 0; font-size: .9rem; font-weight: 600; }
+/* Intertitres des rubriques et des actualités : un vrai titre, sans filet ni capitales */
+.md-content__inner:has(> .ifa-subtiles) > h2, .md-content__inner:has(> .ifa-tiles) > h2, .md-content__inner:has(> .ifa-note) > h2 {
+  display: block; margin: 2.4rem 0 1rem; font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; text-transform: none; color: #0a1633; word-spacing: .05em;
+}
+.md-content__inner:has(> .ifa-subtiles) > h2::after, .md-content__inner:has(> .ifa-tiles) > h2::after { display: none; }
+/* Sommaire, filtres, pastilles, recherche, pied de page */
+.md-sidebar--secondary .md-nav__title { font-size: .95rem; font-weight: 800; letter-spacing: 0; text-transform: none; color: #0a1633; }
+.ifa-filters__label { font-size: .85rem; font-weight: 700; letter-spacing: 0; text-transform: none; color: #3f485c; }
+.md-typeset .ifa-type, .md-typeset .ifa-note .ifa-type, .md-typeset .ifa-note:hover .ifa-type, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note .ifa-type { font-size: .76rem; letter-spacing: 0; text-transform: none; font-weight: 700; }
+.ifa-footer__title { text-transform: none; letter-spacing: 0; font-size: .95rem; }
+.md-typeset .ifa-tile__cover .ifa-kicker { font-size: .85rem; letter-spacing: 0; text-transform: none; font-weight: 600; }
+.md-typeset .ifa-filters__label, .ifa-filters .ifa-filters__label { text-transform: none !important; letter-spacing: 0 !important; font-size: .85rem !important; }
+.md-nav__title .md-ellipsis, .md-footer__direction, .md-footer small { text-transform: none !important; letter-spacing: 0 !important; }
+.md-typeset .ifa-hero__card--auteur strong, .md-typeset .ifa-hero__card--auteur u, .md-typeset .ifa-hero a.ifa-hero__card--auteur * { text-transform: none !important; letter-spacing: 0 !important; }
+
+/* ==========================================================================
+   Accueil : « Quelle est votre situation ? » (refonte). Quatre portes d'entrée,
+   une statue par porte, trois questions types par carte.
+   ========================================================================== */
+.md-typeset .ifa-sits { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1rem; margin: 1.8rem 0 0; }
+.md-typeset .ifa-sit {
+  --sit-bg: #fff; --sit-fg: #0a1633; --sit-muted: #4a5568; --sit-line: rgba(10, 22, 51, .14); --sit-arrow-bg: rgba(10, 22, 51, .08);
+  position: relative; isolation: isolate; overflow: hidden; grid-column: span 6; min-height: 26rem; padding: clamp(1.5rem, 2.4vw, 2.2rem);
+  border-radius: 28px; background: var(--sit-bg); color: var(--sit-fg); box-shadow: 0 0 0 1px rgba(10, 22, 51, .06);
+  display: flex; flex-direction: column;
+  transition: transform 220ms var(--ifa-ease), box-shadow 220ms var(--ifa-ease);
+}
+.md-typeset .ifa-sit--faillis { grid-column: span 7; --sit-bg: #0b3bd6; --sit-fg: #fff; --sit-muted: rgba(255, 255, 255, .82); --sit-line: rgba(255, 255, 255, .26); --sit-arrow-bg: rgba(255, 255, 255, .18); box-shadow: none; }
+.md-typeset .ifa-sit--creanciers { grid-column: span 5; --sit-bg: #e4ebff; }
+.md-typeset .ifa-sit--comprendre { grid-column: span 5; --sit-bg: #e9e8e3; }
+.md-typeset .ifa-sit--actualites { grid-column: span 7; --sit-bg: #0a1633; --sit-fg: #fff; --sit-muted: rgba(255, 255, 255, .78); --sit-line: rgba(255, 255, 255, .22); --sit-arrow-bg: rgba(255, 255, 255, .14); box-shadow: none; }
+.md-typeset .ifa-sit::before { content: ""; position: absolute; z-index: -1; right: -1rem; bottom: -4%; width: 46%; height: 112%; background: no-repeat right bottom / contain; pointer-events: none; filter: drop-shadow(0 26px 30px rgba(10, 22, 51, .28)); }
+.md-typeset .ifa-sit--faillis::before { background-image: url("/assets/images/statue-chrome-alpha.webp"); width: 40%; right: 1.5rem; height: 128%; bottom: -14%; }
+.md-typeset .ifa-sit--creanciers::before { background-image: url("/assets/images/statue-justice.webp"); width: 40%; right: -.5rem; height: 104%; bottom: -2%; filter: drop-shadow(0 20px 24px rgba(0, 81, 255, .25)); }
+.md-typeset .ifa-sit--comprendre::before { background-image: url("/assets/images/statue-justice-gris.webp"); width: 40%; right: -.5rem; height: 104%; bottom: -2%; }
+.md-typeset .ifa-sit--actualites::before { background-image: url("/assets/images/statue-chrome-alpha.webp"); width: 40%; right: 1.5rem; height: 128%; bottom: -14%; transform: scaleX(-1); filter: drop-shadow(0 26px 30px rgba(0, 0, 0, .45)); }
+.md-typeset .ifa-sit h3 { margin: 0 0 .7rem; max-width: 70%; font-size: clamp(1.5rem, 2.3vw, 2.1rem); line-height: 1.12; letter-spacing: -.03em; word-spacing: .04em; color: inherit; }
+.md-typeset .ifa-sit h3 a { color: inherit; text-decoration: none; }
+.md-typeset .ifa-sit h3 a::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+.md-typeset .ifa-sit h3 .headerlink { display: none; }
+.md-typeset .ifa-sit > p { margin: 0 0 1.6rem; max-width: 52%; font-size: .98rem; line-height: 1.55; color: var(--sit-muted); }
+.md-typeset .ifa-sit ul { position: relative; z-index: 2; margin: auto 0 0; padding: 0; list-style: none; max-width: 62%; }
+.md-typeset .ifa-sit li { margin: 0; border-top: 1px solid var(--sit-line); }
+.md-typeset .ifa-sit li a {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 0; color: inherit; font-size: .95rem; font-weight: 600; line-height: 1.3; text-decoration: none;
+  transition: transform 180ms var(--ifa-ease), opacity 180ms var(--ifa-ease);
+}
+.md-typeset .ifa-sit li a::after { content: "→"; flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; display: grid; place-items: center; background: var(--sit-arrow-bg); font-size: .95rem; transition: transform 180ms var(--ifa-ease); }
+@media (hover: hover) and (pointer: fine) {
+  .md-typeset .ifa-sit:hover { transform: translateY(-4px); box-shadow: 0 30px 50px -34px rgba(10, 22, 51, .55); }
+  .md-typeset .ifa-sit li a:hover { transform: translateX(4px); }
+  .md-typeset .ifa-sit li a:hover::after { transform: translateX(3px); }
+}
+.md-typeset .ifa-sit:active { transform: scale(.992); }
+@media (max-width: 960px) {
+  .md-typeset .ifa-sit, .md-typeset .ifa-sit--faillis, .md-typeset .ifa-sit--creanciers, .md-typeset .ifa-sit--comprendre, .md-typeset .ifa-sit--actualites { grid-column: 1 / -1; min-height: 0; }
+  .md-typeset .ifa-sit::before { opacity: .22; width: 55%; }
+  .md-typeset .ifa-sit h3, .md-typeset .ifa-sit > p, .md-typeset .ifa-sit ul { max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset .ifa-sit, .md-typeset .ifa-sit li a, .md-typeset .ifa-sit li a::after { transition: none; } }
+.md-typeset .ifa-sit ul { margin: auto 0 0 !important; padding: 0 !important; max-width: 64%; }
+.md-typeset .ifa-sit li { margin: 0 !important; padding: 0; }
+.md-typeset .ifa-sit li a { font-size: .92rem; padding: .8rem 0; }
+.md-typeset .ifa-sit { min-height: 24rem; }
+.md-typeset .ifa-sit > p { max-width: 56%; }
+.md-typeset .ifa-sit--faillis::before, .md-typeset .ifa-sit--actualites::before { width: 34%; }
+.md-typeset .ifa-sit--creanciers::before, .md-typeset .ifa-sit--comprendre::before { width: 34%; }
+.md-typeset .ifa-sit--creanciers ul, .md-typeset .ifa-sit--comprendre ul { max-width: 66%; }
+
+/* ==========================================================================
+   Actualités : filtres refaits. Recherche et types sur une ligne (commutateur),
+   thèmes en pastilles qui passent à la ligne, repliés sur une rangée.
+   ========================================================================== */
+.ifa-filters {
+  display: grid !important; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 1.4rem; align-items: center; padding: 1.1rem 1.2rem 1rem; border-radius: 22px;
+  background: #fff !important; box-shadow: 0 0 0 1px #e3e8f2, 0 22px 40px -34px rgba(10, 22, 51, .45) !important; position: static !important;
+}
+.ifa-filters__search { grid-column: 1; max-width: none !important; min-height: 3rem; border-radius: 14px !important; background: #f3f5fa !important; box-shadow: inset 0 0 0 1px transparent; transition: box-shadow 160ms var(--ifa-ease), background-color 160ms var(--ifa-ease); }
+.ifa-filters__search:focus-within { background: #fff !important; box-shadow: inset 0 0 0 2px #0051ff; }
+.ifa-filters__search svg { stroke: #5b667d; }
+.ifa-filters__search input { font-size: 1rem !important; color: #0a1633 !important; }
+.ifa-filters__search input::placeholder { color: #7b869c; }
+/* Types : commutateur */
+.ifa-filters__row:first-of-type { grid-column: 2; grid-row: 1; display: inline-flex !important; flex-wrap: nowrap !important; gap: 2px !important; padding: 4px !important; border-radius: 14px; background: #eef1f7; overflow: visible !important; -webkit-mask-image: none !important; mask-image: none !important; }
+.ifa-filters__row:first-of-type .ifa-filters__label { display: none; }
+.ifa-filters__row:first-of-type .ifa-tag, .ifa-filters__row:first-of-type button.ifa-tag { border-radius: 10px !important; padding: .5rem .9rem !important; background: transparent !important; color: #3f485c !important; font-size: .88rem !important; font-weight: 600; transition: background-color 160ms var(--ifa-ease), color 160ms var(--ifa-ease), box-shadow 160ms var(--ifa-ease); }
+.ifa-filters__row:first-of-type .ifa-tag[aria-pressed="true"] { background: #fff !important; color: #0051ff !important; box-shadow: 0 1px 2px rgba(10, 22, 51, .12), 0 0 0 1px rgba(10, 22, 51, .04); }
+.ifa-filters__row:first-of-type .ifa-tag:hover:not([aria-pressed="true"]) { background: rgba(255, 255, 255, .6) !important; }
+/* Thèmes : pastilles à la ligne, repliées */
+.ifa-filters__row + .ifa-filters__row { grid-column: 1 / -1; display: flex !important; flex-wrap: wrap !important; gap: .45rem !important; align-items: center; overflow: hidden !important; max-height: 2.35rem; -webkit-mask-image: none !important; mask-image: none !important; transition: max-height 260ms var(--ifa-ease); }
+.ifa-filters.is-open .ifa-filters__row + .ifa-filters__row { max-height: 30rem; }
+.ifa-filters__row + .ifa-filters__row .ifa-filters__label { display: inline-block; margin-right: .3rem; min-width: 0; font-size: .85rem !important; font-weight: 700; color: #0a1633 !important; }
+.ifa-filters__row + .ifa-filters__row .ifa-tag, .ifa-filters__row + .ifa-filters__row button.ifa-tag {
+  padding: .32rem .8rem !important; border-radius: 999px !important; background: #fff !important; color: #2c3547 !important; font-size: .82rem !important; font-weight: 600;
+  box-shadow: inset 0 0 0 1px #dfe5f1; transition: background-color 160ms var(--ifa-ease), color 160ms var(--ifa-ease), box-shadow 160ms var(--ifa-ease);
+}
+.ifa-filters__row + .ifa-filters__row .ifa-tag:hover { box-shadow: inset 0 0 0 1px #0051ff; background: #f4f7ff !important; }
+.ifa-filters__row + .ifa-filters__row .ifa-tag[aria-pressed="true"] { background: #0051ff !important; color: #fff !important; box-shadow: none; }
+.ifa-filters .ifa-filters__n { margin-left: .3rem; font-weight: 500; opacity: .6; font-variant-numeric: tabular-nums; }
+.ifa-filters__more { grid-column: 1 / -1; justify-self: start; margin-top: -.3rem; padding: .2rem 0; border: 0; background: none; color: #0051ff; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; }
+.ifa-filters__more:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ifa-filters__more[hidden] { display: none; }
+@media (max-width: 760px) {
+  .ifa-filters { grid-template-columns: minmax(0, 1fr); }
+  .ifa-filters__row:first-of-type { grid-column: 1; grid-row: auto; overflow-x: auto !important; justify-self: stretch; scrollbar-width: none; }
+}
+@media (prefers-reduced-motion: reduce) { .ifa-filters__row + .ifa-filters__row { transition: none; } }
+
+.md-typeset .ifa-sit ul { max-width: 70%; }
+.md-typeset .ifa-sit li a { font-size: .9rem; }
+
+/* ==========================================================================
+   Page contact : un grand panneau, formulaire à gauche, plan pleine hauteur à droite
+   avec la carte du cabinet posée dessus.
+   ========================================================================== */
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-cp) { display: block; }
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-cp) > .md-sidebar { display: none; }
+.md-content__inner:has(> .ifa-cp) { max-width: min(100%, 1340px) !important; margin-inline: auto !important; padding: 2.2rem clamp(1rem, 3vw, 3rem) 3rem; }
+.md-content__inner:has(> .ifa-cp) > h1 { display: none; }
+.md-typeset .ifa-cp__grid {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); border-radius: 36px; overflow: hidden; background: #fff;
+  box-shadow: 0 0 0 1px #e3e8f2, 0 50px 90px -60px rgba(10, 22, 51, .55); min-height: 44rem;
+}
+.md-typeset .ifa-cp__formcard { padding: clamp(1.6rem, 3.4vw, 3.2rem); }
+.md-typeset .ifa-cp__formcard h2 { margin: 0 0 .5rem; font-size: clamp(1.6rem, 2.4vw, 2.1rem); line-height: 1.1; letter-spacing: -.03em; color: #0a1633; word-spacing: .05em; }
+.md-typeset .ifa-cp__sub { margin: 0 0 1.8rem; font-size: 1rem; line-height: 1.55; color: #4a5568; max-width: 44ch; }
+.md-typeset .ifa-cp__form { display: grid; gap: 1.1rem; }
+.md-typeset .ifa-cp__profils { margin: 0; padding: 0; border: 0; min-width: 0; }
+.md-typeset .ifa-cp__profils legend { padding: 0; margin-bottom: .6rem; font-size: .9rem; font-weight: 700; color: #0a1633; }
+.md-typeset .ifa-cp__chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.md-typeset .ifa-cp__chip { position: relative; display: inline-flex; margin: 0; cursor: pointer; }
+.md-typeset .ifa-cp__chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.md-typeset .ifa-cp__chip span {
+  display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 1rem; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1.5px #dfe5f1;
+  font-size: .9rem; font-weight: 600; color: #2c3547; transition: background-color 160ms var(--ifa-ease), color 160ms var(--ifa-ease), box-shadow 160ms var(--ifa-ease), transform 160ms var(--ifa-ease);
+}
+@media (hover: hover) and (pointer: fine) { .md-typeset .ifa-cp__chip:hover span { box-shadow: inset 0 0 0 1.5px #0051ff; background: #f4f7ff; } }
+.md-typeset .ifa-cp__chip input:checked + span { background: #0051ff; color: #fff; box-shadow: none; }
+.md-typeset .ifa-cp__chip input:focus-visible + span { outline: 3px solid rgba(0, 81, 255, .35); outline-offset: 2px; }
+.md-typeset .ifa-cp__chip:active span { transform: scale(.97); }
+.md-typeset .ifa-cp__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
+.md-typeset .ifa-cp__f { display: grid; gap: .45rem; margin: 0; font-size: .9rem; font-weight: 700; color: #0a1633; }
+.md-typeset .ifa-cp__f small { font-weight: 500; color: #7b869c; margin-left: .3rem; }
+.md-typeset .ifa-cp__f input, .md-typeset .ifa-cp__f textarea {
+  width: 100%; border: 0; border-radius: 16px; background: #f3f5fa; color: #0a1633; font: inherit; font-size: 1rem; font-weight: 500; padding: .95rem 1.1rem;
+  box-shadow: inset 0 0 0 1.5px transparent; outline: none; transition: background-color 160ms var(--ifa-ease), box-shadow 160ms var(--ifa-ease);
+}
+.md-typeset .ifa-cp__f textarea { min-height: 9rem; resize: vertical; line-height: 1.5; }
+.md-typeset .ifa-cp__f input::placeholder, .md-typeset .ifa-cp__f textarea::placeholder { color: #8a94a8; font-weight: 400; }
+.md-typeset .ifa-cp__f input:focus, .md-typeset .ifa-cp__f textarea:focus { background: #fff; box-shadow: inset 0 0 0 2px #0051ff, 0 0 0 5px rgba(0, 81, 255, .12); }
+.md-typeset .ifa-cp__accord { display: flex; align-items: flex-start; gap: .7rem; margin: .2rem 0 0; font-size: .86rem; line-height: 1.45; font-weight: 500; color: #4a5568; cursor: pointer; }
+.md-typeset .ifa-cp__accord input { flex: none; width: 1.2rem; height: 1.2rem; margin: .1rem 0 0; accent-color: #0051ff; }
+.md-typeset .ifa-cp__submit {
+  display: inline-flex; align-items: center; justify-content: center; gap: .7rem; width: 100%; min-height: 3.6rem; border: 0; border-radius: 999px; background: #0051ff; color: #fff;
+  font: inherit; font-size: 1.02rem; font-weight: 700; cursor: pointer; box-shadow: 0 18px 32px -18px rgba(0, 81, 255, .8);
+  transition: transform 160ms var(--ifa-ease), background-color 160ms var(--ifa-ease), box-shadow 160ms var(--ifa-ease);
+}
+.md-typeset .ifa-cp__submit svg { transition: transform 160ms var(--ifa-ease); }
+@media (hover: hover) and (pointer: fine) { .md-typeset .ifa-cp__submit:hover { background: #0044d6; transform: translateY(-2px); } .md-typeset .ifa-cp__submit:hover svg { transform: translateX(4px); } }
+.md-typeset .ifa-cp__submit:active { transform: scale(.985); }
+.md-typeset .ifa-cp__submit:disabled { opacity: .7; cursor: progress; }
+.md-typeset .ifa-cp .ifa-contact__erreur { margin: 0; padding: .8rem 1rem; border-radius: 14px; background: #fdeaea; color: #9b1c1c; font-size: .9rem; font-weight: 600; }
+.md-typeset .ifa-cp .ifa-contact__ok { margin: 0; padding: 1.4rem 1.2rem; border-radius: 18px; background: #e8f6ee; color: #14532d; font-size: 1rem; line-height: 1.5; }
+.md-typeset .ifa-cp .ifa-contact__erreur[hidden], .md-typeset .ifa-cp .ifa-contact__ok[hidden] { display: none; }
+
+/* Colonne du cabinet : plan en fond, cartes flottantes */
+.md-typeset .ifa-cp__cabinet { position: relative; min-height: 34rem; background: #e8eaee; }
+.md-typeset .ifa-cp__map { position: absolute; inset: 0; }
+.md-typeset .ifa-cp__map iframe { width: 100%; height: 100%; border: 0; filter: grayscale(.55) contrast(1.04) saturate(.9); }
+.md-typeset .ifa-cp__addr {
+  position: absolute; z-index: 2; left: clamp(1rem, 2vw, 1.6rem); right: clamp(1rem, 2vw, 1.6rem); bottom: clamp(1rem, 2vw, 1.6rem); padding: 1.4rem 1.5rem 1.5rem; border-radius: 26px;
+  background: #fff; box-shadow: 0 30px 60px -28px rgba(10, 22, 51, .55), 0 0 0 1px rgba(10, 22, 51, .05);
+}
+.md-typeset .ifa-cp__addr h3 { margin: 0 0 .35rem; font-size: 1.3rem; letter-spacing: -.02em; color: #0a1633; }
+.md-typeset .ifa-cp__addr address { margin: 0 0 .7rem; font-style: normal; font-size: 1rem; line-height: 1.5; color: #2c3547; }
+.md-typeset .ifa-cp__hint { margin: 0 0 1.1rem; font-size: .88rem; line-height: 1.45; color: #5b667d; }
+.md-typeset .ifa-cp__btns { display: flex; flex-wrap: wrap; gap: .6rem; }
+.md-typeset .ifa-cp__btn { display: inline-flex; align-items: center; min-height: 2.8rem; padding: 0 1.2rem; border-radius: 999px; background: #fff; color: #0a1633 !important; font-size: .9rem; font-weight: 700; text-decoration: none !important; box-shadow: inset 0 0 0 1.5px #dfe5f1; transition: transform 160ms var(--ifa-ease), box-shadow 160ms var(--ifa-ease); }
+.md-typeset .ifa-cp__btn--solid { background: #0a1633; color: #fff !important; box-shadow: none; }
+@media (hover: hover) and (pointer: fine) { .md-typeset .ifa-cp__btn:hover { transform: translateY(-2px); } }
+.md-typeset .ifa-cp__btn:active { transform: scale(.97); }
+.md-typeset .ifa-cp__who {
+  position: absolute; z-index: 2; top: clamp(1rem, 2vw, 1.6rem); left: clamp(1rem, 2vw, 1.6rem); display: flex; align-items: center; gap: .8rem; padding: .55rem 1.1rem .55rem .55rem;
+  border-radius: 999px; background: #fff; box-shadow: 0 16px 34px -18px rgba(10, 22, 51, .5), 0 0 0 1px rgba(10, 22, 51, .05);
+}
+.md-typeset .ifa-cp__who img { width: 2.8rem; height: 2.8rem; border-radius: 50%; object-fit: cover; margin: 0; }
+.md-typeset .ifa-cp__who span { display: grid; line-height: 1.25; }
+.md-typeset .ifa-cp__who strong { font-size: .95rem; color: #0a1633; }
+.md-typeset .ifa-cp__who em { font-style: normal; font-size: .78rem; color: #5b667d; }
+.md-typeset .ifa-cp__mail { margin-left: .4rem; padding-left: .9rem; border-left: 1px solid #e3e8f2; font-size: .85rem; font-weight: 700; color: #0051ff !important; text-decoration: none !important; white-space: nowrap; }
+/* Trois temps, sans numéros */
+.md-typeset .ifa-cp__steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.2rem; }
+.md-typeset .ifa-cp__step { padding: 1.5rem 1.6rem 1.6rem; border-radius: 26px; background: #f3f5fa; }
+.md-typeset .ifa-cp__step svg { display: block; margin-bottom: .9rem; color: #0051ff; }
+.md-typeset .ifa-cp__step h3 { margin: 0 0 .4rem; font-size: 1.1rem; letter-spacing: -.015em; color: #0a1633; }
+.md-typeset .ifa-cp__step p { margin: 0; font-size: .92rem; line-height: 1.55; color: #4a5568; }
+@media (max-width: 980px) {
+  .md-typeset .ifa-cp__grid { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .ifa-cp__cabinet { min-height: 32rem; }
+  .md-typeset .ifa-cp__steps { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) { .md-typeset .ifa-cp__row { grid-template-columns: minmax(0, 1fr); } .md-typeset .ifa-cp__mail { display: none; } }
+@media (prefers-reduced-motion: reduce) { .md-typeset .ifa-cp__chip span, .md-typeset .ifa-cp__submit, .md-typeset .ifa-cp__btn, .md-typeset .ifa-cp__submit svg { transition: none; } }
+/* Plan : centre décalé vers le haut pour que l'épingle reste visible au-dessus de la carte d'adresse */
+.md-typeset .ifa-cp__map { overflow: hidden; }
+.md-typeset .ifa-cp__map iframe { position: absolute; left: 0; top: -37%; width: 100%; height: 140%; filter: grayscale(.85) contrast(1.05) brightness(1.03); }
+.md-typeset .ifa-cp__map::after {
+  content: ""; position: absolute; left: 50%; top: 33%; width: 1.5rem; height: 1.5rem; margin: -.75rem 0 0 -.75rem; border-radius: 50%; background: #0051ff; border: 4px solid #fff;
+  box-shadow: 0 8px 20px rgba(0, 81, 255, .55), 0 0 0 0 rgba(0, 81, 255, .35); animation: ifa-pin 2.4s var(--ifa-ease) infinite; pointer-events: none;
+}
+@keyframes ifa-pin { 0% { box-shadow: 0 8px 20px rgba(0, 81, 255, .55), 0 0 0 0 rgba(0, 81, 255, .35); } 70%, 100% { box-shadow: 0 8px 20px rgba(0, 81, 255, .55), 0 0 0 22px rgba(0, 81, 255, 0); } }
+@media (prefers-reduced-motion: reduce) { .md-typeset .ifa-cp__map::after { animation: none; } }
+
+/* Page contact : échelle réduite (tailles resserrées, sans zoom pour garder le plan plein cadre) */
+.md-typeset .ifa-cp__grid { min-height: 36rem; border-radius: 30px; }
+.md-typeset .ifa-cp__formcard { padding: clamp(1.3rem, 2.6vw, 2.2rem); }
+.md-typeset .ifa-cp__formcard h2 { font-size: clamp(1.35rem, 2vw, 1.7rem); }
+.md-typeset .ifa-cp__sub { font-size: .9rem; margin-bottom: 1.3rem; }
+.md-typeset .ifa-cp__form { gap: .85rem; }
+.md-typeset .ifa-cp__profils legend, .md-typeset .ifa-cp__f { font-size: .8rem; }
+.md-typeset .ifa-cp__chip span { min-height: 2.1rem; padding: 0 .85rem; font-size: .8rem; }
+.md-typeset .ifa-cp__f { gap: .35rem; }
+.md-typeset .ifa-cp__f input, .md-typeset .ifa-cp__f textarea { font-size: .88rem; padding: .7rem .95rem; border-radius: 14px; }
+.md-typeset .ifa-cp__f textarea { min-height: 6.5rem; }
+.md-typeset .ifa-cp__accord { font-size: .78rem; }
+.md-typeset .ifa-cp__submit { min-height: 3rem; font-size: .92rem; }
+.md-typeset .ifa-cp__cabinet { min-height: 28rem; }
+.md-typeset .ifa-cp__addr { padding: 1.1rem 1.2rem 1.2rem; border-radius: 22px; }
+.md-typeset .ifa-cp__addr h3 { font-size: 1.1rem; }
+.md-typeset .ifa-cp__addr address { font-size: .88rem; margin-bottom: .5rem; }
+.md-typeset .ifa-cp__hint { font-size: .8rem; margin-bottom: .8rem; }
+.md-typeset .ifa-cp__btn { min-height: 2.4rem; padding: 0 1rem; font-size: .82rem; }
+.md-typeset .ifa-cp__who strong { font-size: .85rem; }
+.md-typeset .ifa-cp__who em { font-size: .72rem; }
+.md-typeset .ifa-cp__who img { width: 2.4rem; height: 2.4rem; }
+.md-typeset .ifa-cp__mail { font-size: .78rem; }
+.md-typeset .ifa-cp__step { padding: 1.2rem 1.3rem 1.3rem; }
+.md-typeset .ifa-cp__step h3 { font-size: 1rem; }
+.md-typeset .ifa-cp__step p { font-size: .85rem; }
+
+/* Accueil, quatre portes : un visuel propre à chaque carte (objets générés puis détourés) */
+.md-typeset .ifa-sit::before { transform: none; background-position: right bottom; background-size: contain; filter: drop-shadow(0 24px 26px rgba(10, 22, 51, .32)); }
+.md-typeset .ifa-sit--faillis::before { background-image: url("/assets/images/sit-faillite.webp"); width: 32%; height: 84%; right: 2.4rem; bottom: 1.6rem; }
+.md-typeset .ifa-sit--creanciers::before { background-image: url("/assets/images/sit-creancier.webp"); width: 40%; height: 44%; right: 1.2rem; bottom: 2rem; filter: drop-shadow(0 22px 24px rgba(0, 40, 160, .35)); }
+.md-typeset .ifa-sit--comprendre::before { background-image: url("/assets/images/sit-procedure.webp"); width: 33%; height: 80%; right: 1.6rem; bottom: 1.4rem; filter: drop-shadow(0 22px 24px rgba(40, 36, 28, .3)); }
+.md-typeset .ifa-sit--actualites::before { background-image: url("/assets/images/sit-actualites.webp"); width: 36%; height: 52%; right: 2.2rem; bottom: 2rem; filter: drop-shadow(0 26px 28px rgba(0, 0, 0, .5)); }
+@media (max-width: 960px) { .md-typeset .ifa-sit::before { opacity: .2; width: 48%; height: 60%; } }
+.md-typeset .ifa-sit ul { max-width: 58%; }
+.md-typeset .ifa-sit--faillis ul, .md-typeset .ifa-sit--actualites ul { max-width: 60%; }
+.md-typeset .ifa-sit--faillis::before { width: 30%; right: 2rem; }
+.md-typeset .ifa-sit--creanciers::before { width: 36%; height: 40%; right: 1rem; bottom: 2.4rem; }
+.md-typeset .ifa-sit--comprendre::before { width: 30%; right: 1.2rem; }
+.md-typeset .ifa-sit--actualites::before { width: 32%; right: 2rem; }
+.md-typeset .ifa-sit > p { max-width: 58%; }
+@media (max-width: 960px) { .md-typeset .ifa-sit ul, .md-typeset .ifa-sit > p { max-width: 100%; } }
+
+/* Responsive : hero d'accueil pleine largeur en dessous de 960 px, cartes sans visuel en mobile */
+@media (max-width: 960px) {
+  .md-typeset .ifa-hero .ifa-hero__text { max-width: 100%; }
+  .md-typeset .ifa-hero h1 { font-size: clamp(1.9rem, 8.4vw, 2.7rem); letter-spacing: -.03em; }
+}
+@media (max-width: 640px) { .md-typeset .ifa-sit::before { display: none; } .md-typeset .ifa-sit { padding: 1.4rem 1.3rem; } }
+/* Bouton « Poser une question » : une pastille discrète en bas à droite, jamais une barre pleine largeur */
+@media (max-width: 1219px) { .ifa-floatcta { left: auto; right: .9rem; bottom: .9rem; width: auto; padding: .7rem 1.1rem; font-size: .82rem; text-align: center; } }
+
+/* Menu mobile (tiroir) : panneau plein hauteur, lisible, sans carte flottante */
+@media (max-width: 1219px) {
+  .md-sidebar--primary { width: min(88vw, 22rem); }
+  .md-sidebar--primary .md-nav--primary { border-radius: 0 !important; box-shadow: none !important; background: #fff; padding: .6rem .6rem 3rem; }
+  .md-sidebar--primary .md-nav__title { font-size: 1rem; font-weight: 800; color: #0a1633; padding: 1rem .8rem .6rem; }
+  .md-sidebar--primary .md-nav__link, .md-sidebar--primary .md-nav__item--section > .md-nav__link { font-size: .95rem !important; line-height: 1.3; padding: .7rem .8rem; border-radius: 12px; }
+  .md-sidebar--primary .md-nav--primary > .md-nav__list > .md-nav__item > .md-nav__link { font-weight: 700; color: #0a1633; }
+  .md-sidebar--primary .md-nav__item--section > .md-nav__link { font-weight: 800 !important; }
+}
+
+/* Échelle de base : 16 px (au lieu de 18 px, lui-même réduit des 20 px du thème). Le corps de texte suit. */
+html { font-size: 100%; }
+.md-typeset { font-size: 1rem; }
+.ifa-crumbs { font-size: .82rem; }
+.ifa-pagehead__meta { font-size: .82rem; }
+.ifa-ph__facts span { font-size: .85rem; }
+.ifa-ph__cta { font-size: 1rem; }
+.md-typeset .ifa-cp__chip span, .md-typeset .ifa-cp__btn { font-size: .88rem; }
+.md-typeset .ifa-cp__f input, .md-typeset .ifa-cp__f textarea { font-size: .95rem; }
+.md-typeset .ifa-cp__profils legend, .md-typeset .ifa-cp__f { font-size: .88rem; }
+.md-typeset .ifa-cp__accord { font-size: .85rem; }
+.md-typeset .ifa-cp__sub, .md-typeset .ifa-cp__addr address { font-size: .98rem; }
+
+/* Page contact : bloc plus compact et centré (formulaire et plan) */
+.md-typeset .ifa-cp__grid { max-width: 1040px; margin-inline: auto; min-height: 0; border-radius: 28px; }
+.md-typeset .ifa-cp__formcard { padding: clamp(1.2rem, 2.2vw, 1.8rem); }
+.md-typeset .ifa-cp__formcard h2 { font-size: 1.35rem; margin-bottom: .3rem; }
+.md-typeset .ifa-cp__sub { font-size: .9rem; margin-bottom: 1rem; }
+.md-typeset .ifa-cp__form { gap: .7rem; }
+.md-typeset .ifa-cp__profils legend, .md-typeset .ifa-cp__f { font-size: .8rem; }
+.md-typeset .ifa-cp__chips { gap: .35rem; }
+.md-typeset .ifa-cp__chip span { min-height: 1.95rem; padding: 0 .75rem; font-size: .8rem; }
+.md-typeset .ifa-cp__f { gap: .3rem; }
+.md-typeset .ifa-cp__f input, .md-typeset .ifa-cp__f textarea { font-size: .88rem; padding: .6rem .85rem; border-radius: 12px; }
+.md-typeset .ifa-cp__f textarea { min-height: 5.2rem; }
+.md-typeset .ifa-cp__accord { font-size: .78rem; }
+.md-typeset .ifa-cp__submit { min-height: 2.8rem; font-size: .9rem; }
+.md-typeset .ifa-cp__cabinet { min-height: 0; }
+.md-typeset .ifa-cp__addr { padding: .95rem 1.05rem 1.05rem; border-radius: 20px; left: .9rem; right: .9rem; bottom: .9rem; }
+.md-typeset .ifa-cp__addr h3 { font-size: 1rem; margin-bottom: .2rem; }
+.md-typeset .ifa-cp__addr address { font-size: .85rem; margin-bottom: .4rem; }
+.md-typeset .ifa-cp__hint { font-size: .76rem; margin-bottom: .6rem; }
+.md-typeset .ifa-cp__btn { min-height: 2.2rem; padding: 0 .9rem; font-size: .8rem; }
+.md-typeset .ifa-cp__who { top: .9rem; left: .9rem; padding: .4rem .9rem .4rem .4rem; }
+.md-typeset .ifa-cp__who img { width: 2.1rem; height: 2.1rem; }
+.md-typeset .ifa-cp__who strong { font-size: .8rem; }
+.md-typeset .ifa-cp__who em { font-size: .68rem; }
+.md-typeset .ifa-cp__mail { font-size: .74rem; }
+.md-typeset .ifa-cp__steps { max-width: 1040px; margin-inline: auto; margin-top: 1rem; }
+.md-typeset .ifa-cp__step { padding: 1.1rem 1.2rem 1.2rem; border-radius: 22px; }
+.md-typeset .ifa-cp__step h3 { font-size: .95rem; }
+.md-typeset .ifa-cp__step p { font-size: .82rem; }
+.md-content__inner:has(> .ifa-cp) { padding-top: 1.6rem; }

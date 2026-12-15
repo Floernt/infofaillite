@@ -16,7 +16,7 @@
         {#- Les notes d'actualité sont hors menu : on active la rubrique à la main -#}
         {% set active = nav_item.active or (page and page.meta and page.meta.type and page.meta.resume and nav_item.title == "Actualités") %}
         <li class="ifa-mainnav__item">
-          <a href="{{ first.url | url }}" class="ifa-mainnav__link{% if active %} ifa-mainnav__link--active{% endif %}">{{ nav_item.title }}</a>
+          <a href="{{ first.url | url }}" class="ifa-mainnav__link{% if active %} ifa-mainnav__link--active{% endif %}">{% if nav_item.title == "Comprendre la procédure" %}La procédure{% elif nav_item.title == "Questions fréquentes" %}FAQ{% else %}{{ nav_item.title }}{% endif %}</a>
         </li>
       {% endfor %}
     </ul>
@@ -38,5 +38,6 @@
         {% include "partials/search.html" %}
       {% endif %}
     {% endif %}
+    <a class="ifa-header__cta" href="{{ 'contact/' | url }}">Une question ?</a>
   </nav>
 </header>
