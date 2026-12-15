@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-11'
+updated: '2026-12-15'
 hero:
   kicker: Questions fréquentes
   lede: "Des réponses courtes et sourcées, classées dans l'ordre de la procédure, à filtrer selon que vous êtes indépendant, dirigeant, créancier ou travailleur."
@@ -157,6 +157,15 @@ Oui. Celui qui n'exerce plus d'activité économique en tant que personne physiq
 La radiation à la BCE n'efface donc ni les dettes ni le risque de faillite. À l'inverse, seule la faillite permet l'effacement du solde des dettes à la clôture.
 
 [Pour aller plus loin : cessation d'activité ou faillite](../comprendre/cessation-d-activite.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="radiation-bce-delai-faillite" data-profils="independant dirigeant" markdown>
+<summary>Dans quel délai faut-il demander la radiation à la BCE, et peut-elle être faite d'office ?</summary>
+
+Dans le mois de la cessation des activités (article III.52 du CDE). La BCE peut aussi radier d'office une personne morale trois mois après la clôture de sa faillite ou de sa liquidation, ou après trois exercices de comptes non déposés (article III.42). La radiation n'efface aucune dette et n'empêche pas une faillite ultérieure (article XX.99).
+
+[Pour aller plus loin : la radiation BCE](../comprendre/radiation-bce.md){ .ifa-more }
 
 </details>
 
@@ -515,6 +524,15 @@ Non. La faillite organise un règlement collectif : les créanciers ne peuvent p
 La créance doit être déclarée dans la faillite, et c'est le curateur qui paie les créanciers selon leur rang. Le créancier hypothécaire de premier rang conserve, à certaines conditions, la possibilité de faire vendre l'immeuble grevé. Les dettes que le failli personne physique contracte après le jugement restent, elles, recouvrables sur ses nouveaux biens et revenus.
 
 [Pour aller plus loin : les droits des créanciers selon leur catégorie](../creanciers/creanciers-categories.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="prescription-dette-belgique" data-profils="creancier independant dirigeant" markdown>
+<summary>Après combien de temps une dette est-elle prescrite en Belgique ?</summary>
+
+Dix ans pour une dette contractuelle ordinaire (article 2262bis de l'ancien Code civil), cinq ans pour les loyers, les intérêts et l'énergie (article 2277), trois ans pour l'assurance, deux ans pour les soins de santé, un an pour la vente d'un commerçant à un particulier (article 2272). La prescription n'est pas automatique : le débiteur doit l'invoquer, et la dette prescrite subsiste comme obligation naturelle (article 5.244 du Code civil). Dans une faillite, le droit d'agir en admission se prescrit par un an à dater du jugement (article XX.165).
+
+[Pour aller plus loin : la prescription d'une dette en Belgique](../creanciers/prescription-dette.md){ .ifa-more }
 
 </details>
 
@@ -1036,6 +1054,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
     },
     {
       "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#radiation-bce-delai-faillite",
+      "name": "Dans quel délai faut-il demander la radiation à la BCE, et peut-elle être faite d'office ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dans le mois de la cessation des activités (article III.52 du CDE). La BCE peut aussi radier d'office une personne morale trois mois après la clôture de sa faillite ou de sa liquidation, ou après trois exercices de comptes non déposés (article III.42). La radiation n'efface aucune dette et n'empêche pas une faillite ultérieure (article XX.99)."
+      }
+    },
+    {
+      "@type": "Question",
       "@id": "https://infofaillite.be/faq/#nouvelle-loi-faillites",
       "name": "Quelle est la nouvelle loi sur les faillites en Belgique ?",
       "acceptedAnswer": {
@@ -1320,6 +1347,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Non. La faillite organise un règlement collectif : les créanciers ne peuvent plus poursuivre individuellement le recouvrement de leurs créances antérieures sur les biens de la masse. Les saisies pratiquées avant le jugement sont suspendues (article XX.120 du CDE), sauf exceptions, par exemple lorsque la vente forcée était déjà fixée et publiée : elle a alors lieu pour le compte de la masse. La créance doit être déclarée dans la faillite, et c'est le curateur qui paie les créanciers selon leur rang. Le créancier hypothécaire de premier rang conserve, à certaines conditions, la possibilité de faire vendre l'immeuble grevé. Les dettes que le failli personne physique contracte après le jugement restent, elles, recouvrables sur ses nouveaux biens et revenus."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#prescription-dette-belgique",
+      "name": "Après combien de temps une dette est-elle prescrite en Belgique ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dix ans pour une dette contractuelle ordinaire (article 2262bis de l'ancien Code civil), cinq ans pour les loyers, les intérêts et l'énergie (article 2277), trois ans pour l'assurance, deux ans pour les soins de santé, un an pour la vente d'un commerçant à un particulier (article 2272). La prescription n'est pas automatique : le débiteur doit l'invoquer, et la dette prescrite subsiste comme obligation naturelle (article 5.244 du Code civil). Dans une faillite, le droit d'agir en admission se prescrit par un an à dater du jugement (article XX.165)."
       }
     },
     {

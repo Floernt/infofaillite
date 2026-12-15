@@ -5,7 +5,7 @@ keywords: période suspecte faillite belgique, nullité actes faillite, paiement
   annulation, inopposabilité à la masse, actes suspects faillite, protection créanciers
   faillite
 published: '2026-03-06'
-updated: '2026-12-10'
+updated: '2026-12-15'
 ---
 # La période suspecte et les nullités en faillite
 
@@ -152,6 +152,11 @@ Pour comprendre les sanctions encourues en cas de faute grave de gestion, consul
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">24.09.2026 · Cour constitutionnelle</span>
+
+[Date de cessation de paiement : appel en 15 jours](../actualites/2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">27.11.2025 · Cour constitutionnelle</span>
 

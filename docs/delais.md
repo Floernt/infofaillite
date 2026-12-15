@@ -4,7 +4,7 @@ description: Tableau récapitulatif de tous les délais de la procédure de fail
 keywords: délais faillite belgique, 30 jours déclaration créance, délai appel jugement
   faillite, procès-verbaux vérification dates
 published: '2026-03-05'
-updated: '2026-12-10'
+updated: '2026-12-15'
 ---
 # Les délais importants à ne pas manquer
 
@@ -89,7 +89,7 @@ Pour tous les détails, consultez [reprendre une activité professionnelle aprè
 | 1 mois | Notification du jugement d'interdiction de gérer (article XX.232) | Appel | L'interdiction est définitive |
 | 1 mois | Signification ou notification du jugement refusant l'effacement (droit commun, article 1051 du Code judiciaire) | Appel | Le refus est définitif |
 
-L'article XX.108, § 3, du Code de droit économique fait courir les délais d'appel et de tierce opposition à partir de la publication du jugement au Moniteur belge (l'opposition, à partir de la signification). Saisie de questions préjudicielles, la Cour constitutionnelle a jugé cette règle contraire à la Constitution en ce que, pour le failli, le délai court de la publication et non de la signification du jugement qui lui est faite (arrêts n° 108/2024 du 3 octobre 2024 pour la tierce opposition du failli qui a fait aveu, et n° 139/2025 du 23 octobre 2025 pour l'appel du failli, sur aveu comme sur citation). Le texte de la loi n'a pas été modifié : si la publication intervient avant la signification, il est prudent pour le failli d'agir dans les quinze jours de la publication. Pour les tiers, le délai court toujours de la publication. Si le recours aboutit, la faillite est rapportée : voir [la faillite rapportée](comprendre/faillite-rapportee.md).
+L'article XX.108, § 3, du Code de droit économique fait courir les délais d'appel et de tierce opposition à partir de la publication du jugement au Moniteur belge (l'opposition, à partir de la signification). Saisie de questions préjudicielles, la Cour constitutionnelle a jugé cette règle contraire à la Constitution en ce que, pour le failli, le délai court de la publication et non de la signification du jugement qui lui est faite (arrêts n° 108/2024 du 3 octobre 2024 pour la tierce opposition du failli qui a fait aveu, et n° 139/2025 du 23 octobre 2025 pour l'appel du failli, sur aveu comme sur citation). Le texte de la loi n'a pas été modifié : si la publication intervient avant la signification, il est prudent pour le failli d'agir dans les quinze jours de la publication. Pour les tiers, le délai court toujours de la publication. Si le recours aboutit, la faillite est rapportée : voir [la faillite rapportée](comprendre/faillite-rapportee.md). Pour l'appel contre le jugement qui fixe ou modifie la date de cessation de paiement, la Cour constitutionnelle a jugé le délai de quinze jours à compter de la publication compatible avec le droit d'accès au juge (arrêt n° 111/2026 du 24 septembre 2026, rôle n° 8603). Les délais de prescription des dettes ordinaires figurent dans [la prescription d'une dette](creanciers/prescription-dette.md).
 
 ---
 
@@ -159,6 +159,11 @@ Le point de départ (dies a quo) est généralement le jour du jugement ou de la
 ## Actualités liées
 
 <div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">24.09.2026 · Cour constitutionnelle</span>
+
+[Date de cessation de paiement : appel en 15 jours](actualites/2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md)
+</div>
 <div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">01.09.2026 · INASTI, « Je suis obligé d'interrompre mon activité ou de l'arrêter à cause de difficultés économiques. Et maintenant? »</span>
 

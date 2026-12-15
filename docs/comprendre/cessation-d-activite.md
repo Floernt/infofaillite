@@ -8,7 +8,7 @@ keywords: cessation d'activité, cessation d'activité faillite, cessation d'act
 published: '2026-12-03'
 public:
 - independant
-updated: '2026-12-09'
+updated: '2026-12-15'
 ---
 # Cessation d'activité ou faillite : que faire quand l'indépendant a des dettes ?
 
@@ -23,7 +23,7 @@ Un indépendant en nom propre qui arrête son activité doit se faire radier de 
 
 Cinq démarches, selon le portail fédéral [business.belgium.be](https://business.belgium.be/26) (consulté le 3 décembre 2026) :
 
-1. **Radiation à la BCE.** Le guichet d'entreprises de votre choix enregistre la date de cessation et vous remet une attestation. Tarif 2026 : 111,50 euros par unité d'établissement.
+1. **Radiation à la BCE.** Le guichet d'entreprises de votre choix enregistre la date de cessation et vous remet une attestation. Tarif 2026 : 111,50 euros par unité d'établissement. Le délai, la radiation d'office et les conséquences sont détaillés dans [la radiation BCE](radiation-bce.md).
 2. **Cessation TVA.** Si vous étiez assujetti, déposez le formulaire 604C **dans le mois**, vous-même gratuitement ou par votre comptable ou votre guichet (contre paiement).
 3. **Caisse d'assurances sociales et mutualité.** Prévenez-les **dans les quinze jours**, avec l'attestation de la BCE et une déclaration personnelle de cessation.
 4. **ONSS.** Si vous aviez du personnel, demandez la radiation de votre inscription comme employeur.

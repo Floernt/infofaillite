@@ -87,6 +87,7 @@ nav = [
     { "Reconnaissance de dette" = "creanciers/reconnaissance-de-dette.md" },
     { "Action paulienne" = "creanciers/action-paulienne.md" },
     { "Saisie conservatoire" = "creanciers/saisie-conservatoire.md" },
+    { "Prescription d'une dette" = "creanciers/prescription-dette.md" },
     { "Vérifier une faillite" = "creanciers/savoir-si-une-entreprise-est-en-faillite.md" },
     { "Fonds de fermeture" = "creanciers/fonds-de-fermeture-des-entreprises.md" },
   ] },
@@ -113,6 +114,7 @@ nav = [
     { "Liquidation déficitaire" = "comprendre/liquidation-deficitaire.md" },
     { "Liquidation judiciaire" = "comprendre/liquidation-judiciaire.md" },
     { "Cessation d'activité ou faillite" = "comprendre/cessation-d-activite.md" },
+    { "Radiation BCE" = "comprendre/radiation-bce.md" },
   ] },
   { "Guides" = [
     "guides/README.md",
