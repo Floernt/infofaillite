@@ -14,7 +14,7 @@ hide:
 ---
 <div class="ifa-opening" markdown>
 <div class="ifa-hero" markdown>
-<img class="ifa-hero__statue" src="/assets/images/statue-justice-gris.webp" alt="" width="504" height="988" fetchpriority="high" decoding="async">
+<div class="ifa-hero__inner" markdown>
 <div class="ifa-hero__text" markdown>
 <span class="ifa-kicker">Livre XX du Code de droit économique</span>
 
@@ -26,6 +26,7 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 [Je suis en faillite](faillis/README.md){ .ifa-pill .ifa-pill--solid } [Je suis créancier](creanciers/README.md){ .ifa-pill .ifa-pill--line }
 {: .ifa-ctas }
 </div>
+<img class="ifa-hero__statue" src="/assets/images/statue-justice-gris.webp" alt="" width="504" height="988" fetchpriority="high" decoding="async">
 <a class="ifa-hero__card ifa-hero__card--stat" href="actualites/2026-12-06-faillites-octobre-2026-statbel/">
 <span>Statbel · octobre 2026</span>
 <strong>1.130</strong>
@@ -35,6 +36,12 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 <i>FE</i>
 <span><strong>Florian Ernotte</strong><em>Avocat · Une question ? Écrivez-lui</em></span>
 </a>
+<a class="ifa-hero__card ifa-hero__card--gratuit" href="comprendre/README.md">
+<span>Guide gratuit</span>
+<strong>Article par article</strong>
+<em>Livre XX du Code de droit économique</em>
+</a>
+</div>
 </div>
 <div class="ifa-featured" markdown>
 <span class="ifa-kicker">À la une</span>
