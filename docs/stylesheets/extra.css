@@ -1730,3 +1730,11 @@ body { background: var(--ifa-bg); }
 }
 .md-typeset .ifa-hero h1 { line-height: 1.08; }
 .md-typeset .ifa-hero h1 { line-height: 1.16; }
+
+/* Recherche en icône seule, sans texte qui déborde, jusqu'à 92 em ; bouton « Une question ? » masqué en dessous */
+@media screen and (max-width: 92em) {
+  .ifa-header .md-search__button { color: transparent !important; text-indent: -999px; white-space: nowrap; overflow: hidden; font-size: 0 !important; }
+  .ifa-header .md-search__button::after { content: none !important; display: none !important; }
+  .ifa-header .ifa-header__cta { display: none !important; }
+  .ifa-header__inner { overflow: hidden; }
+}
