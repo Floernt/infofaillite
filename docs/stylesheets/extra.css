@@ -1437,3 +1437,32 @@ body { background: var(--ifa-bg); }
 /* Hero : réserve la place de la carte de contact pour qu'elle ne passe jamais sous le texte, même sur une fenêtre basse */
 .md-typeset .ifa-hero { min-height: max(46rem, calc(100vh - 3.6rem)); }
 .md-typeset .ifa-hero__inner { padding-bottom: 9.5rem; }
+
+/* ==========================================================================
+   Hero v6 : statue en métal poli, découpée par fusion (multiply) et fondue vers le bas, titre en capitales légères, pied de hero façon Arounda
+   ========================================================================== */
+.md-typeset .ifa-hero { background: linear-gradient(180deg, #dcdbd6 0%, #dcdbd6 100%); }
+.md-typeset .ifa-hero__statue {
+  mix-blend-mode: multiply; filter: none; right: clamp(0rem, 4vw, 6rem); bottom: 0; height: 100%; width: auto; max-width: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 98%); mask-image: linear-gradient(180deg, #000 0%, #000 58%, transparent 98%);
+}
+.md-typeset .ifa-hero h1 { font-weight: 600; letter-spacing: -.035em; font-size: clamp(2.3rem, 4.5vw, 4.5rem); line-height: .98; color: #2a2527; }
+.md-typeset .ifa-hero h1 em { color: #0051ff; }
+.md-typeset .ifa-hero .ifa-lead { color: #5d5859; }
+.md-typeset .ifa-hero__text { max-width: min(42rem, 50%); }
+/* carte du haut : plate, sans ombre portée forte */
+.md-typeset .ifa-hero__card--stat { top: 18%; background: rgba(255, 255, 255, .72); box-shadow: 0 0 0 1px rgba(255, 255, 255, .6); }
+/* chiffre en bas à droite, sans carte, comme le « 52K » de l'épingle */
+.md-typeset a.ifa-hero__card--gratuit { right: clamp(1.4rem, 4vw, 4rem); bottom: 2.4rem; display: block; max-width: 17rem; padding: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; text-align: right; }
+.md-typeset .ifa-hero__card--gratuit strong { display: block; font-size: clamp(3rem, 5vw, 4.4rem); line-height: .9; letter-spacing: -.05em; font-weight: 500; color: #2a2527; }
+.md-typeset .ifa-hero__card--gratuit span { display: block; margin-top: .4rem; font-size: .78rem; line-height: 1.35; color: #5d5859; font-weight: 500; letter-spacing: 0; text-transform: none; }
+/* bloc contact en bas à gauche : photo carrée + texte, sans carte */
+.md-typeset a.ifa-hero__card--auteur { left: clamp(1.4rem, 4vw, 4rem); bottom: 2.2rem; align-items: center; gap: 1.2rem; padding: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.md-typeset .ifa-hero__card--auteur img { width: 6.4rem; height: 6.4rem; border-radius: 1.1rem; object-fit: cover; object-position: top; box-shadow: none; }
+.md-typeset .ifa-hero__card--auteur strong { font-size: 1.15rem; text-transform: uppercase; letter-spacing: -.01em; font-weight: 600; color: #2a2527; }
+.md-typeset .ifa-hero__card--auteur em { margin: .2rem 0 .5rem; font-size: .82rem; color: #5d5859; }
+.md-typeset .ifa-hero__card--auteur u { font-size: .72rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #0051ff; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+@media screen and (max-width: 60em) {
+  .md-typeset .ifa-hero__statue { right: -18%; height: 70%; opacity: .55; -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 100%); mask-image: linear-gradient(180deg, #000 0%, transparent 100%); }
+  .md-typeset a.ifa-hero__card--gratuit { display: none; }
+}

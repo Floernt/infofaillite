@@ -26,20 +26,19 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 
 <a class="ifa-hero__ask" href="contact/#contact-cabinet">Ou posez directement votre question à un avocat</a>
 </div>
-<img class="ifa-hero__statue" src="/assets/images/statue-justice-gris.webp" alt="" width="504" height="988" fetchpriority="high" decoding="async">
+<img class="ifa-hero__statue" src="/assets/images/statue-chrome.webp" alt="Statue de la Justice en métal poli, une balance dans la main levée" width="928" height="1152" fetchpriority="high" decoding="async">
 <a class="ifa-hero__card ifa-hero__card--stat" href="actualites/2026-12-06-faillites-octobre-2026-statbel/">
 <span>Statbel · octobre 2026</span>
 <strong data-count="1130" data-sep=".">1.130</strong>
 <em>faillites en Belgique</em>
 </a>
 <a class="ifa-hero__card ifa-hero__card--auteur" href="contact/#contact-cabinet">
-<img src="https://avroy.be/wp-content/uploads/2026/03/Avroy-avocats-3-scaled.jpg" alt="" width="48" height="48" decoding="async">
-<span><strong>Contacter Avroy avocat</strong><em>Florian Ernotte vous répond par courriel</em></span>
+<img src="https://avroy.be/wp-content/uploads/2026/03/Avroy-avocats-3-scaled.jpg" alt="" width="96" height="96" decoding="async">
+<span><strong>Contacter Avroy avocat</strong><em>Florian Ernotte vous répond par courriel</em><u>Poser ma question</u></span>
 </a>
-<a class="ifa-hero__card ifa-hero__card--gratuit" href="comprendre/README.md">
-<span>Guide gratuit</span>
-<strong>Article par article</strong>
-<em>Livre XX du Code de droit économique</em>
+<a class="ifa-hero__card ifa-hero__card--gratuit" href="actualites/2026-12-06-faillites-octobre-2026-statbel/">
+<strong data-count="9661" data-sep=".">9.661</strong>
+<span>faillites en dix mois, de janvier à octobre 2026 (Statbel)</span>
 </a>
 </div>
 </div>
