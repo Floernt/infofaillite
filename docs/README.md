@@ -144,24 +144,24 @@ Chaque rubrique répond aux questions que l'on se pose réellement, dans l'ordre
 </div>
 
 <section class="ifa-phases" aria-labelledby="phases-titre">
-<div class="ifa-phases__head">
+<div class="ifa-phases__side">
 <span class="ifa-kicker">Le déroulement</span>
 <h2 id="phases-titre">Une procédure en cinq phases.</h2>
 <p>Du jugement à la clôture, la durée varie de quelques mois à plusieurs années selon la taille du dossier.</p>
-</div>
-<ol class="ifa-steps">
-<li><b>1</b><strong>Jugement</strong><span>Aveu ou citation, prononcé de la faillite</span><em>Jour J</em></li>
-<li><b>2</b><strong>Mesures urgentes</strong><span>Descente, inventaire provisoire, blocage des comptes</span><em>J+1 à J+15</em></li>
-<li><b>3</b><strong>Inventaire et déclarations</strong><span>Inventaire complet, déclarations de créances</span><em>J+15 à J+60</em></li>
-<li><b>4</b><strong>Vérification des créances</strong><span>Trois procès-verbaux de vérification</span><em>J+35 à 12 mois</em></li>
-<li><b>5</b><strong>Liquidation et clôture</strong><span>Ventes, répartition, jugement de clôture</span><em>6 mois à 4 ans</em></li>
-</ol>
 <ul class="ifa-deadlines">
 <li><strong>1 mois</strong><span>pour faire aveu de faillite après la cessation de paiements</span></li>
 <li><strong>30 jours</strong><span>pour déclarer sa créance, conseillé aux créanciers</span></li>
 <li><strong>1 mois</strong><span>après le procès-verbal pour former un contredit</span></li>
 </ul>
-<p class="ifa-phases__more"><a class="ifa-pill ifa-pill--line" href="comprendre/deroulement-chronologique/">Voir le déroulement complet</a> <a class="ifa-pill ifa-pill--line" href="delais/">Tous les délais</a></p>
+<p class="ifa-phases__more"><a class="ifa-pill ifa-pill--solid" href="comprendre/deroulement-chronologique/">Le déroulement complet</a> <a class="ifa-pill ifa-pill--line" href="delais/">Tous les délais</a></p>
+</div>
+<ol class="ifa-timeline">
+<li><span class="ifa-timeline__n">01</span><div><strong>Jugement</strong><p>Aveu ou citation, prononcé de la faillite.</p></div><em>Jour J</em></li>
+<li><span class="ifa-timeline__n">02</span><div><strong>Mesures urgentes</strong><p>Descente, inventaire provisoire, blocage des comptes.</p></div><em>J+1 à J+15</em></li>
+<li><span class="ifa-timeline__n">03</span><div><strong>Inventaire et déclarations</strong><p>Inventaire complet, déclarations de créances.</p></div><em>J+15 à J+60</em></li>
+<li><span class="ifa-timeline__n">04</span><div><strong>Vérification des créances</strong><p>Trois procès-verbaux de vérification.</p></div><em>J+35 à 12 mois</em></li>
+<li><span class="ifa-timeline__n">05</span><div><strong>Liquidation et clôture</strong><p>Ventes, répartition, jugement de clôture.</p></div><em>6 mois à 4 ans</em></li>
+</ol>
 </section>
 
 <section class="ifa-homefaq" aria-labelledby="hfaq-titre">
