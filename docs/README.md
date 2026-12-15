@@ -16,8 +16,6 @@ hide:
 <div class="ifa-hero" markdown>
 <div class="ifa-hero__inner" markdown>
 <div class="ifa-hero__text" markdown>
-<span class="ifa-kicker">Livre XX du Code de droit économique</span>
-
 # Info faillites&nbsp;<span class="ifa-colon">:</span> la faillite en Belgique, <em>expliquée clairement.</em>
 
 Info faillites est un guide gratuit sur la faillite en Belgique, pour les faillis, les dirigeants et les créanciers : vos obligations, vos droits, les délais et le déroulement de la procédure, article par article, selon les règles du Livre XX du Code de droit économique.
@@ -25,11 +23,13 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 
 [Je suis en faillite](faillis/README.md){ .ifa-pill .ifa-pill--solid } [Je suis créancier](creanciers/README.md){ .ifa-pill .ifa-pill--line }
 {: .ifa-ctas }
+
+<a class="ifa-hero__ask" href="contact/#contact-cabinet">Ou posez directement votre question à un avocat</a>
 </div>
 <img class="ifa-hero__statue" src="/assets/images/statue-justice-gris.webp" alt="" width="504" height="988" fetchpriority="high" decoding="async">
 <a class="ifa-hero__card ifa-hero__card--stat" href="actualites/2026-12-06-faillites-octobre-2026-statbel/">
 <span>Statbel · octobre 2026</span>
-<strong>1.130</strong>
+<strong data-count="1130" data-sep=".">1.130</strong>
 <em>faillites en Belgique</em>
 </a>
 <a class="ifa-hero__card ifa-hero__card--auteur" href="contact/#contact-cabinet">
@@ -44,7 +44,7 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 </div>
 </div>
 <div class="ifa-featured" markdown>
-<span class="ifa-kicker">À la une</span>
+<h2 class="ifa-featured__title">À la une</h2>
 
 <!-- actualites:auto:start -->
 <div class="ifa-feat" markdown>
@@ -75,18 +75,37 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 </div>
 
 <section class="ifa-about" aria-labelledby="about-titre">
-<div class="ifa-about__intro">
-<span class="ifa-kicker">De quoi parle ce guide ?</span>
+<div class="ifa-about__head">
 <h2 id="about-titre">La faillite en Belgique, en clair.</h2>
+<div>
 <p>La faillite est la procédure par laquelle le tribunal de l'entreprise constate qu'une entreprise ne s'en sortira plus. Ce guide suit la loi, article par article : ce que doit faire le failli, ce que peut attendre le créancier, ce que fait le curateur, et dans quels délais.</p>
-<p>Vous êtes en état de faillite lorsque trois conditions sont réunies en même temps.</p>
-<a class="ifa-pill ifa-pill--solid" href="comprendre/definition-faillite/">Lire la définition complète</a>
+<p>Une entreprise est en état de faillite lorsque trois conditions sont réunies en même temps.</p>
 </div>
-<ol class="ifa-conds">
-<li><b>01</b><strong>Une entreprise</strong><span>L'indépendant, même à titre complémentaire, et la profession libérale sont des entreprises au sens de la loi.</span></li>
-<li><b>02</b><strong>Des paiements cessés</strong><span>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</span></li>
-<li><b>03</b><strong>Un crédit ébranlé</strong><span>La confiance des partenaires s'est perdue : paiement comptant exigé, lignes de banque retirées, saisies qui se multiplient.</span></li>
-</ol>
+</div>
+<div class="ifa-equation">
+<div class="ifa-eq__card">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M14 10h5a1 1 0 0 1 1 1v10"/><path d="M8 8h2M8 12h2M8 16h2M3 21h18"/></svg>
+<strong>Une entreprise</strong>
+<span>L'indépendant, même à titre complémentaire, et la profession libérale sont des entreprises au sens de la loi.</span>
+</div>
+<span class="ifa-eq__op" aria-hidden="true">+</span>
+<div class="ifa-eq__card">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7.5A5 5 0 1 0 16 16.5"/><path d="M6 10.5h8M6 13.5h8"/><path d="M4 4l16 16"/></svg>
+<strong>Des paiements cessés</strong>
+<span>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</span>
+</div>
+<span class="ifa-eq__op" aria-hidden="true">+</span>
+<div class="ifa-eq__card">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg>
+<strong>Un crédit ébranlé</strong>
+<span>La confiance des partenaires s'est perdue : paiement comptant exigé, lignes de banque retirées, saisies qui se multiplient.</span>
+</div>
+<span class="ifa-eq__op ifa-eq__op--eq" aria-hidden="true">=</span>
+<a class="ifa-eq__result" href="comprendre/definition-faillite/">
+<strong>En état de faillite</strong>
+<span>Lire la définition complète</span>
+</a>
+</div>
 </section>
 
 <div class="ifa-band" markdown>
@@ -144,29 +163,37 @@ Chaque rubrique répond aux questions que l'on se pose réellement, dans l'ordre
 </div>
 
 <section class="ifa-phases" aria-labelledby="phases-titre">
-<div class="ifa-phases__side">
-<span class="ifa-kicker">Le déroulement</span>
+<div class="ifa-phases__head">
+<div>
 <h2 id="phases-titre">Une procédure en cinq phases.</h2>
 <p>Du jugement à la clôture, la durée varie de quelques mois à plusieurs années selon la taille du dossier.</p>
-<ul class="ifa-deadlines">
-<li><strong>1 mois</strong><span>pour faire aveu de faillite après la cessation de paiements</span></li>
-<li><strong>30 jours</strong><span>pour déclarer sa créance, conseillé aux créanciers</span></li>
-<li><strong>1 mois</strong><span>après le procès-verbal pour former un contredit</span></li>
-</ul>
+</div>
 <p class="ifa-phases__more"><a class="ifa-pill ifa-pill--solid" href="comprendre/deroulement-chronologique/">Le déroulement complet</a> <a class="ifa-pill ifa-pill--line" href="delais/">Tous les délais</a></p>
 </div>
-<ol class="ifa-timeline">
-<li><span class="ifa-timeline__n">01</span><div><strong>Jugement</strong><p>Aveu ou citation, prononcé de la faillite.</p></div><em>Jour J</em></li>
-<li><span class="ifa-timeline__n">02</span><div><strong>Mesures urgentes</strong><p>Descente, inventaire provisoire, blocage des comptes.</p></div><em>J+1 à J+15</em></li>
-<li><span class="ifa-timeline__n">03</span><div><strong>Inventaire et déclarations</strong><p>Inventaire complet, déclarations de créances.</p></div><em>J+15 à J+60</em></li>
-<li><span class="ifa-timeline__n">04</span><div><strong>Vérification des créances</strong><p>Trois procès-verbaux de vérification.</p></div><em>J+35 à 12 mois</em></li>
-<li><span class="ifa-timeline__n">05</span><div><strong>Liquidation et clôture</strong><p>Ventes, répartition, jugement de clôture.</p></div><em>6 mois à 4 ans</em></li>
+<ol class="ifa-stairs">
+<li style="--i:0"><span class="ifa-stairs__when">Jour J</span><strong>Jugement</strong><p>Aveu ou citation, prononcé de la faillite.</p></li>
+<li style="--i:1"><span class="ifa-stairs__when">J+1 à J+15</span><strong>Mesures urgentes</strong><p>Descente, inventaire provisoire, blocage des comptes.</p></li>
+<li style="--i:2"><span class="ifa-stairs__when">J+15 à J+60</span><strong>Inventaire et déclarations</strong><p>Inventaire complet, déclarations de créances.</p></li>
+<li style="--i:3"><span class="ifa-stairs__when">J+35 à 12 mois</span><strong>Vérification des créances</strong><p>Trois procès-verbaux de vérification.</p></li>
+<li style="--i:4"><span class="ifa-stairs__when">6 mois à 4 ans</span><strong>Liquidation et clôture</strong><p>Ventes, répartition, jugement de clôture.</p></li>
 </ol>
+<ul class="ifa-deadlines">
+<li><strong data-count="1" data-unit=" mois">1 mois</strong><span>pour faire aveu de faillite après la cessation de paiements</span></li>
+<li><strong data-count="30" data-unit=" jours">30 jours</strong><span>pour déclarer sa créance, conseillé aux créanciers</span></li>
+<li><strong data-count="1" data-unit=" mois">1 mois</strong><span>après le procès-verbal pour former un contredit</span></li>
+</ul>
+</section>
+
+<section class="ifa-urgent" aria-label="Un délai court">
+<div>
+<h2>Un délai court vous concerne ?</h2>
+<p>L'aveu de faillite se dépose dans le mois qui suit la cessation de paiements. Plus vous attendez, plus les options se réduisent.</p>
+</div>
+<a class="ifa-pill ifa-pill--solid" href="contact/#contact-cabinet">Poser ma question à Avroy avocat</a>
 </section>
 
 <section class="ifa-homefaq" aria-labelledby="hfaq-titre">
 <div class="ifa-homefaq__head">
-<span class="ifa-kicker">Questions fréquentes</span>
 <h2 id="hfaq-titre">Les questions qu'on se pose d'abord.</h2>
 <a class="ifa-pill ifa-pill--line" href="faq/">Toutes les questions</a>
 </div>
@@ -187,7 +214,6 @@ Chaque rubrique répond aux questions que l'on se pose réellement, dans l'ordre
 <div class="ifa-method__card">
 <img src="https://avroy.be/wp-content/uploads/2026/03/Avroy-avocats-3-scaled.jpg" alt="Florian Ernotte, avocat" width="120" height="120" loading="lazy" decoding="async">
 <div>
-<span class="ifa-kicker">Qui écrit ce guide</span>
 <h2 id="method-titre">Un avocat, des sources officielles.</h2>
 <p>Florian Ernotte, avocat, praticien du droit de l'insolvabilité, rédige et met à jour chaque page à partir de la loi et de la documentation des tribunaux de l'entreprise. Une information claire doit circuler librement : tout le contenu est gratuit.</p>
 <ul>
