@@ -2324,3 +2324,7 @@ html { font-size: 100%; }
 .md-typeset .ifa-cp__step h3 { font-size: .95rem; }
 .md-typeset .ifa-cp__step p { font-size: .82rem; }
 .md-content__inner:has(> .ifa-cp) { padding-top: 1.6rem; }
+.ifa-footer__credit a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255, 255, 255, .4); }
+.ifa-footer__credit a:hover { text-decoration-color: currentColor; }
+/* Sommaire : le titre reste net quand la liste défile dessous */
+.md-sidebar--secondary .md-nav--secondary > .md-nav__title { position: sticky; top: 0; z-index: 2; background: #fff; }
