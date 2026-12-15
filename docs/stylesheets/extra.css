@@ -2218,3 +2218,65 @@ html { font-size: 112.5%; }
 }
 @keyframes ifa-pin { 0% { box-shadow: 0 8px 20px rgba(0, 81, 255, .55), 0 0 0 0 rgba(0, 81, 255, .35); } 70%, 100% { box-shadow: 0 8px 20px rgba(0, 81, 255, .55), 0 0 0 22px rgba(0, 81, 255, 0); } }
 @media (prefers-reduced-motion: reduce) { .md-typeset .ifa-cp__map::after { animation: none; } }
+
+/* Page contact : échelle réduite (tailles resserrées, sans zoom pour garder le plan plein cadre) */
+.md-typeset .ifa-cp__grid { min-height: 36rem; border-radius: 30px; }
+.md-typeset .ifa-cp__formcard { padding: clamp(1.3rem, 2.6vw, 2.2rem); }
+.md-typeset .ifa-cp__formcard h2 { font-size: clamp(1.35rem, 2vw, 1.7rem); }
+.md-typeset .ifa-cp__sub { font-size: .9rem; margin-bottom: 1.3rem; }
+.md-typeset .ifa-cp__form { gap: .85rem; }
+.md-typeset .ifa-cp__profils legend, .md-typeset .ifa-cp__f { font-size: .8rem; }
+.md-typeset .ifa-cp__chip span { min-height: 2.1rem; padding: 0 .85rem; font-size: .8rem; }
+.md-typeset .ifa-cp__f { gap: .35rem; }
+.md-typeset .ifa-cp__f input, .md-typeset .ifa-cp__f textarea { font-size: .88rem; padding: .7rem .95rem; border-radius: 14px; }
+.md-typeset .ifa-cp__f textarea { min-height: 6.5rem; }
+.md-typeset .ifa-cp__accord { font-size: .78rem; }
+.md-typeset .ifa-cp__submit { min-height: 3rem; font-size: .92rem; }
+.md-typeset .ifa-cp__cabinet { min-height: 28rem; }
+.md-typeset .ifa-cp__addr { padding: 1.1rem 1.2rem 1.2rem; border-radius: 22px; }
+.md-typeset .ifa-cp__addr h3 { font-size: 1.1rem; }
+.md-typeset .ifa-cp__addr address { font-size: .88rem; margin-bottom: .5rem; }
+.md-typeset .ifa-cp__hint { font-size: .8rem; margin-bottom: .8rem; }
+.md-typeset .ifa-cp__btn { min-height: 2.4rem; padding: 0 1rem; font-size: .82rem; }
+.md-typeset .ifa-cp__who strong { font-size: .85rem; }
+.md-typeset .ifa-cp__who em { font-size: .72rem; }
+.md-typeset .ifa-cp__who img { width: 2.4rem; height: 2.4rem; }
+.md-typeset .ifa-cp__mail { font-size: .78rem; }
+.md-typeset .ifa-cp__step { padding: 1.2rem 1.3rem 1.3rem; }
+.md-typeset .ifa-cp__step h3 { font-size: 1rem; }
+.md-typeset .ifa-cp__step p { font-size: .85rem; }
+
+/* Accueil, quatre portes : un visuel propre à chaque carte (objets générés puis détourés) */
+.md-typeset .ifa-sit::before { transform: none; background-position: right bottom; background-size: contain; filter: drop-shadow(0 24px 26px rgba(10, 22, 51, .32)); }
+.md-typeset .ifa-sit--faillis::before { background-image: url("/assets/images/sit-faillite.webp"); width: 32%; height: 84%; right: 2.4rem; bottom: 1.6rem; }
+.md-typeset .ifa-sit--creanciers::before { background-image: url("/assets/images/sit-creancier.webp"); width: 40%; height: 44%; right: 1.2rem; bottom: 2rem; filter: drop-shadow(0 22px 24px rgba(0, 40, 160, .35)); }
+.md-typeset .ifa-sit--comprendre::before { background-image: url("/assets/images/sit-procedure.webp"); width: 33%; height: 80%; right: 1.6rem; bottom: 1.4rem; filter: drop-shadow(0 22px 24px rgba(40, 36, 28, .3)); }
+.md-typeset .ifa-sit--actualites::before { background-image: url("/assets/images/sit-actualites.webp"); width: 36%; height: 52%; right: 2.2rem; bottom: 2rem; filter: drop-shadow(0 26px 28px rgba(0, 0, 0, .5)); }
+@media (max-width: 960px) { .md-typeset .ifa-sit::before { opacity: .2; width: 48%; height: 60%; } }
+.md-typeset .ifa-sit ul { max-width: 58%; }
+.md-typeset .ifa-sit--faillis ul, .md-typeset .ifa-sit--actualites ul { max-width: 60%; }
+.md-typeset .ifa-sit--faillis::before { width: 30%; right: 2rem; }
+.md-typeset .ifa-sit--creanciers::before { width: 36%; height: 40%; right: 1rem; bottom: 2.4rem; }
+.md-typeset .ifa-sit--comprendre::before { width: 30%; right: 1.2rem; }
+.md-typeset .ifa-sit--actualites::before { width: 32%; right: 2rem; }
+.md-typeset .ifa-sit > p { max-width: 58%; }
+@media (max-width: 960px) { .md-typeset .ifa-sit ul, .md-typeset .ifa-sit > p { max-width: 100%; } }
+
+/* Responsive : hero d'accueil pleine largeur en dessous de 960 px, cartes sans visuel en mobile */
+@media (max-width: 960px) {
+  .md-typeset .ifa-hero .ifa-hero__text { max-width: 100%; }
+  .md-typeset .ifa-hero h1 { font-size: clamp(1.9rem, 8.4vw, 2.7rem); letter-spacing: -.03em; }
+}
+@media (max-width: 640px) { .md-typeset .ifa-sit::before { display: none; } .md-typeset .ifa-sit { padding: 1.4rem 1.3rem; } }
+/* Bouton « Poser une question » : une pastille discrète en bas à droite, jamais une barre pleine largeur */
+@media (max-width: 1219px) { .ifa-floatcta { left: auto; right: .9rem; bottom: .9rem; width: auto; padding: .7rem 1.1rem; font-size: .82rem; text-align: center; } }
+
+/* Menu mobile (tiroir) : panneau plein hauteur, lisible, sans carte flottante */
+@media (max-width: 1219px) {
+  .md-sidebar--primary { width: min(88vw, 22rem); }
+  .md-sidebar--primary .md-nav--primary { border-radius: 0 !important; box-shadow: none !important; background: #fff; padding: .6rem .6rem 3rem; }
+  .md-sidebar--primary .md-nav__title { font-size: 1rem; font-weight: 800; color: #0a1633; padding: 1rem .8rem .6rem; }
+  .md-sidebar--primary .md-nav__link, .md-sidebar--primary .md-nav__item--section > .md-nav__link { font-size: .95rem !important; line-height: 1.3; padding: .7rem .8rem; border-radius: 12px; }
+  .md-sidebar--primary .md-nav--primary > .md-nav__list > .md-nav__item > .md-nav__link { font-weight: 700; color: #0a1633; }
+  .md-sidebar--primary .md-nav__item--section > .md-nav__link { font-weight: 800 !important; }
+}
