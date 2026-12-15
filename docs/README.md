@@ -18,18 +18,20 @@ hide:
 <div class="ifa-hero__text" markdown>
 # Info faillites&nbsp;<span class="ifa-colon">:</span> la faillite en Belgique, <em>expliquée clairement.</em>
 
-Info faillites est un guide gratuit sur la faillite en Belgique, pour les faillis, les dirigeants et les créanciers : vos obligations, vos droits, les délais et le déroulement de la procédure, article par article, selon les règles du Livre XX du Code de droit économique.
+Vos droits, vos obligations et les délais de la faillite, article par article. Gratuit, rédigé par un avocat.
 {: .ifa-lead }
 
 [Je suis en faillite](faillis/README.md){ .ifa-pill .ifa-pill--solid } [Je suis créancier](creanciers/README.md){ .ifa-pill .ifa-pill--line }
 {: .ifa-ctas }
 
-</div>
-<img class="ifa-hero__statue" src="/assets/images/statue-chrome.webp" alt="Statue de la Justice en métal poli, une balance dans la main levée" width="928" height="1152" fetchpriority="high" decoding="async">
 <a class="ifa-hero__card ifa-hero__card--auteur" href="contact/#contact-cabinet">
 <img src="https://avroy.be/wp-content/uploads/2026/03/Avroy-avocats-3-scaled.jpg" alt="" width="96" height="96" decoding="async">
 <span><strong>Contacter Avroy avocat</strong><em>Florian Ernotte vous répond par courriel</em><u>Poser ma question</u></span>
 </a>
+
+</div>
+<img class="ifa-hero__statue" src="/assets/images/statue-chrome.webp" alt="Statue de la Justice en métal poli, une balance dans la main levée" width="928" height="1152" fetchpriority="high" decoding="async">
+
 <a class="ifa-hero__card ifa-hero__card--gratuit" href="actualites/2026-12-06-faillites-octobre-2026-statbel/">
 <strong data-count="9661" data-sep=".">9.661</strong>
 <span>faillites en dix mois, de janvier à octobre 2026</span>
