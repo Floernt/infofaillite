@@ -1721,3 +1721,132 @@ body { background: var(--ifa-bg); }
 /* Titres : Plus Jakarta Sans demande un suivi moins serré et un interligne qui laisse respirer les accents */
 .md-typeset h1, .md-typeset h2, .md-typeset h3, .md-typeset .ifa-hero h1 { letter-spacing: -.02em; word-spacing: .12em; }
 .md-typeset .ifa-hero h1 { line-height: 1.16; }
+
+/* ==========================================================================
+   Refonte des pages de rubrique et des actualités (15/12/2026)
+   - échelle : le thème part de 125 % (20 px) ; on revient à 112,5 % (18 px)
+   - rubriques (faillis, créanciers, procédure, guides) : pleine largeur, sans colonnes
+     latérales, cartes-liens claires, sans numérotation
+   - actualités : liste lisible (une note par ligne), filtres compacts
+   ========================================================================== */
+:root { --ifa-ease: cubic-bezier(.23, 1, .32, 1); --ifa-card-line: #e3e8f2; }
+html { font-size: 112.5%; }
+.md-typeset { font-size: .94rem; }
+.md-main__inner.md-grid { padding-inline: clamp(.8rem, 2.4vw, 2.2rem); }
+
+/* Focus : un anneau net au clavier, rien après un clic souris */
+.ifa-mainnav__link:focus { outline: none; }
+.ifa-mainnav__link:focus-visible { outline: 2px solid #0051ff; outline-offset: -4px; border-radius: 8px; }
+
+/* Bandeau de page plus bas */
+.ifa-pagehead__inner { padding: 1.1rem clamp(1rem, 3vw, 3rem) 1.3rem; max-width: 1600px; margin-inline: auto; }
+.ifa-pagehead h1 { font-size: clamp(1.7rem, 3vw, 2.3rem) !important; line-height: 1.15; letter-spacing: -.02em; }
+.ifa-crumbs { margin-bottom: .5rem; font-size: .72rem; }
+.ifa-pagehead__meta { margin-top: .6rem; font-size: .74rem; }
+.ifa-public { margin-top: .6rem; font-size: .72rem; }
+
+/* ---- Rubriques : pleine largeur, lecture centrée ---- */
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-subtiles),
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-tiles) { display: block; }
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-subtiles) > .md-sidebar,
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-tiles) > .md-sidebar,
+.md-main__inner:has(> .md-content > .md-content__inner > .ifa-note) > .md-sidebar { display: none; }
+.md-content__inner:has(> .ifa-subtiles), .md-content__inner:has(> .ifa-tiles), .md-content__inner:has(> .ifa-note) {
+  max-width: 70rem; margin: 0 auto; padding: 1.6rem clamp(.2rem, 2vw, 1.4rem) 3.5rem;
+}
+.md-content__inner:has(> .ifa-subtiles) > p:first-of-type,
+.md-content__inner:has(> .ifa-tiles) > p:first-of-type { font-size: 1.02rem; line-height: 1.65; color: #3f485c; max-width: 62ch; margin: 0 0 1.4rem; }
+.md-content__inner:has(> .ifa-subtiles) > h2,
+.md-content__inner:has(> .ifa-tiles) > h2 {
+  display: flex; align-items: center; gap: .8rem; margin: 2.4rem 0 1rem; font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #0051ff; word-spacing: 0;
+}
+.md-content__inner:has(> .ifa-subtiles) > h2::after,
+.md-content__inner:has(> .ifa-tiles) > h2::after { content: ""; flex: 1; height: 1px; background: var(--ifa-card-line); }
+.md-content__inner:has(> .ifa-subtiles) > h2 .headerlink,
+.md-content__inner:has(> .ifa-tiles) > h2 .headerlink { display: none; }
+
+/* Cartes-liens : titre, une phrase, flèche. Plus de numéros. */
+.md-typeset .ifa-subtiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: 0 0 .6rem; counter-reset: none; }
+.md-typeset a.ifa-subtile {
+  position: relative; display: block; padding: 1rem 3.4rem 1rem 1.15rem; border-radius: 16px; background: #fff; color: #5b667d;
+  box-shadow: 0 0 0 1px var(--ifa-card-line); font-size: .86rem; line-height: 1.5; text-decoration: none;
+  transition: transform 180ms var(--ifa-ease), box-shadow 180ms var(--ifa-ease), background-color 180ms var(--ifa-ease);
+}
+.md-typeset a.ifa-subtile::before { content: none !important; display: none !important; }
+.md-typeset a.ifa-subtile strong { display: block; margin-bottom: .2rem; font-size: 1rem; line-height: 1.3; font-weight: 700; color: #0a1633; letter-spacing: -.01em; }
+.md-typeset a.ifa-subtile::after {
+  content: "→"; position: absolute; right: 1rem; top: 50%; width: 2rem; height: 2rem; margin-top: -1rem; border-radius: 50%;
+  display: grid; place-items: center; background: #eef3ff; color: #0051ff; font-size: 1rem; line-height: 1;
+  transition: transform 180ms var(--ifa-ease), background-color 180ms var(--ifa-ease), color 180ms var(--ifa-ease);
+}
+@media (hover: hover) and (pointer: fine) {
+  .md-typeset a.ifa-subtile:hover { background: #fff; box-shadow: 0 0 0 1.5px #0051ff, 0 14px 28px -18px rgba(0, 81, 255, .45); transform: translateY(-2px); }
+  .md-typeset a.ifa-subtile:hover::after { background: #0051ff; color: #fff; transform: translateX(3px); }
+}
+.md-typeset a.ifa-subtile:active { transform: scale(.985); }
+@media (max-width: 760px) { .md-typeset .ifa-subtiles { grid-template-columns: minmax(0, 1fr); } }
+
+/* Page « Je suis en faillite » : deux grandes entrées claires */
+.md-typeset .ifa-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 0 0 1rem; }
+.md-typeset .ifa-tile, .md-typeset .ifa-tile--bondi, .md-typeset .ifa-tile--yale { border-radius: 22px; background: #fff; box-shadow: 0 0 0 1px var(--ifa-card-line); overflow: hidden; }
+.md-typeset .ifa-tile:hover { transform: none; box-shadow: 0 0 0 1px var(--ifa-card-line), 0 24px 40px -30px rgba(10, 22, 51, .35); }
+.md-typeset .ifa-tile__cover, .md-typeset .ifa-tile--bondi .ifa-tile__cover, .md-typeset .ifa-tile--yale .ifa-tile__cover {
+  background: #eef3ff !important; color: #0a1633 !important; padding: 1.3rem 1.4rem 1.2rem; min-height: 0; display: block;
+}
+.md-typeset .ifa-tile__cover .ifa-kicker { display: inline-block !important; margin-bottom: .5rem; color: #0051ff !important; font-size: .72rem; }
+.md-typeset .ifa-tile__cover h3 { margin: 0; font-size: 1.35rem; line-height: 1.2; letter-spacing: -.02em; }
+.md-typeset .ifa-tile__cover h3 a { color: #0a1633 !important; text-decoration: none; }
+.md-typeset .ifa-tile ul { padding: .3rem 1.4rem 1rem; margin: 0; }
+.md-typeset .ifa-tile li a { padding: .75rem 0; font-size: .92rem; color: #0a1633; border-bottom: 1px solid #edf0f6; text-decoration: none; }
+.md-typeset .ifa-tile li a::after { color: #0051ff; }
+.md-typeset .ifa-tile li a:hover { color: #0051ff; }
+@media (max-width: 800px) { .md-typeset .ifa-tiles { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---- Actualités : une note par ligne ---- */
+.md-content__inner:has(> .ifa-note) { display: block; }
+.md-content__inner:has(> .ifa-note) > p:first-of-type { font-size: 1.02rem; line-height: 1.65; color: #3f485c; max-width: 64ch; margin: 0 0 .5rem; }
+.md-content__inner:has(> .ifa-note) > p:nth-of-type(2) { font-size: .9rem; margin: 0 0 1.2rem; }
+.md-content__inner:has(> .ifa-note) > h2 { margin: 2rem 0 .6rem; font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #0051ff; }
+.md-content__inner:has(> .ifa-note) > h2 .headerlink { display: none; }
+.ifa-filters { position: static !important; padding: .9rem 1rem; border-radius: 18px; gap: .5rem; display: grid; }
+.ifa-filters__search { min-height: 2.6rem; max-width: 26rem; }
+.ifa-filters__row { gap: .35rem; -webkit-mask-image: linear-gradient(90deg, #000 90%, transparent); mask-image: linear-gradient(90deg, #000 90%, transparent); }
+.ifa-filters .ifa-tag, .ifa-filters button.ifa-tag { padding: .38rem .8rem; font-size: .78rem; }
+.ifa-filters__label { min-width: 3.6rem; font-size: .68rem; }
+
+.md-typeset .ifa-note, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note {
+  position: relative; display: block; margin: 0; padding: 1.15rem 3.6rem 1.15rem 1.1rem; border-radius: 0; background: transparent !important; color: #0a1633 !important;
+  box-shadow: none; border-bottom: 1px solid var(--ifa-card-line); transform: none; grid-column: auto;
+  transition: background-color 180ms var(--ifa-ease);
+}
+.md-typeset .ifa-note:hover, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note:hover { background: #f4f7ff !important; color: #0a1633 !important; transform: none; box-shadow: none; }
+.md-typeset .ifa-note::after {
+  right: 1rem; bottom: auto; top: 50%; width: 2rem; height: 2rem; margin-top: -1rem; background: #eef3ff; color: #0051ff; font-size: 1rem;
+}
+.md-typeset .ifa-note:hover::after { background: #0051ff; color: #fff; transform: translateX(3px); }
+.md-typeset .ifa-note > p:first-of-type { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .7rem; }
+.md-typeset .ifa-note .ifa-type, .md-typeset .ifa-note:hover .ifa-type, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note .ifa-type {
+  background: #eef3ff !important; color: #0051ff !important; padding: .15rem .6rem; border-radius: 999px; font-size: .68rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+}
+.md-typeset .ifa-note__meta, .md-typeset .ifa-note:hover .ifa-note__meta, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note .ifa-note__meta {
+  margin: 0; font-size: .76rem; color: #5b667d !important; -webkit-line-clamp: 1; line-clamp: 1;
+}
+.md-typeset .ifa-note h3, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note h3 { margin: .5rem 0 .35rem; font-size: 1.2rem; line-height: 1.3; letter-spacing: -.015em; color: #0a1633; word-spacing: .06em; }
+.md-typeset .ifa-note > p:nth-of-type(2), .md-content__inner:has(> .ifa-note) > h2 + .ifa-note > p:nth-of-type(2), .md-typeset .ifa-note:hover > p:nth-of-type(2) {
+  -webkit-line-clamp: 2; line-clamp: 2; font-size: .9rem; line-height: 1.55; color: #4a5568 !important; max-width: 70ch;
+}
+.md-typeset .ifa-note > p:last-of-type:not(:nth-of-type(2)) { margin-top: .6rem; }
+.md-typeset .ifa-note a.ifa-tag, .md-typeset .ifa-note:hover a.ifa-tag, .md-content__inner:has(> .ifa-note) > h2 + .ifa-note a.ifa-tag {
+  background: #f1f4fa !important; color: #3f485c !important; border: 0; font-size: .72rem; padding: .18rem .6rem;
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset a.ifa-subtile, .md-typeset a.ifa-subtile::after, .md-typeset .ifa-note, .md-typeset .ifa-note::after { transition: none; } }
+.md-content__inner:has(> .ifa-subtiles), .md-content__inner:has(> .ifa-tiles), .md-content__inner:has(> .ifa-note) { max-width: 70rem !important; margin-inline: auto !important; }
+.ifa-pagehead h1 { max-width: none !important; }
+.md-typeset a.ifa-subtile { min-height: 0; padding: 1rem 3.6rem 1rem 1.15rem; }
+.md-typeset a.ifa-subtile::after { left: auto; bottom: auto; right: 1rem; top: 50%; }
+.md-typeset .ifa-subtiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: 0 0 .6rem; }
+@media (max-width: 760px) { .md-typeset .ifa-subtiles { grid-template-columns: minmax(0, 1fr); } }
+.md-typeset .admonition, .md-typeset details { font-size: .9rem; }
+.md-content:not(.ifa-home) .md-content__inner:has(> .ifa-subtiles) > p:first-of-type,
+.md-content:not(.ifa-home) .md-content__inner:has(> .ifa-tiles) > p:first-of-type,
+.md-content:not(.ifa-home) .md-content__inner:has(> .ifa-note) > p:first-of-type { font-size: 1.02rem; line-height: 1.65; color: #3f485c; max-width: 64ch; }
