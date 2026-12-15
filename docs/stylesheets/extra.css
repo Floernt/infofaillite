@@ -1434,3 +1434,6 @@ body { background: var(--ifa-bg); }
 .md-typeset .ifa-hero__statue { right: clamp(7rem, 17vw, 21rem); height: 96%; bottom: -1rem; }
 .md-typeset .ifa-hero__card--stat { top: 12%; right: clamp(1.2rem, 3vw, 3.4rem); }
 .md-typeset .ifa-hero__card--gratuit { bottom: 12%; right: clamp(1.2rem, 3vw, 3.4rem); }
+/* Hero : réserve la place de la carte de contact pour qu'elle ne passe jamais sous le texte, même sur une fenêtre basse */
+.md-typeset .ifa-hero { min-height: max(46rem, calc(100vh - 3.6rem)); }
+.md-typeset .ifa-hero__inner { padding-bottom: 9.5rem; }
