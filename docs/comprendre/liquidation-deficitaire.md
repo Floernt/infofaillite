@@ -8,7 +8,7 @@ keywords: liquidation déficitaire, liquidation déficitaire belgique, liquidati
 published: '2026-12-01'
 public:
 - dirigeant
-updated: '2026-12-04'
+updated: '2026-12-15'
 ---
 # Liquidation déficitaire ou faillite : comment fermer une société endettée ?
 

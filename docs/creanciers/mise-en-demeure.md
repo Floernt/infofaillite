@@ -9,7 +9,7 @@ keywords: mise en demeure, mise en demeure belgique, lettre de mise en demeure, 
 published: '2026-12-06'
 public:
 - creancier
-updated: '2026-12-06'
+updated: '2026-12-15'
 ---
 # Mise en demeure en Belgique : comment la faire et que produit-elle ?
 

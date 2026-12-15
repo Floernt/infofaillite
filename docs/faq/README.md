@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-11'
+updated: '2026-12-15'
 ---
 # Questions fréquentes sur la faillite
 

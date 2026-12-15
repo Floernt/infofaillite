@@ -24,7 +24,7 @@ description: 'Cour constitutionnelle, arrêt 85/2026 : délai d''appel prolongé
 keywords: interdiction de gérer appel étranger, article XX.3 alinéa 2, article XX.229,
   article XX.232, article 55 Code judiciaire, délai d'appel interdiction professionnelle,
   Cour constitutionnelle 85/2026
-updated: '2026-12-09'
+updated: '2026-12-15'
 ---
 # Interdiction de gérer jugée par défaut : la Cour constitutionnelle prolonge le délai d'appel de celui qui vit à l'étranger
 
