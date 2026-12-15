@@ -13,16 +13,22 @@ hide:
 - toc
 ---
 <div class="ifa-opening" markdown>
-<div markdown>
-<span class="ifa-kicker">Livre XX du Code de droit économique</span>
-
+<div class="ifa-hero" markdown>
+<img class="ifa-hero__statue" src="/assets/images/statue-justice.webp" alt="" width="507" height="991" fetchpriority="high" decoding="async">
+<ul class="ifa-hero__stats">
+<li><strong>Livre XX</strong><span>du Code de droit économique</span></li>
+<li><strong>1.130</strong><span>faillites en octobre 2026 (Statbel)</span></li>
+<li><strong>Gratuit</strong><span>article par article</span></li>
+</ul>
+<div class="ifa-hero__text" markdown>
 # Info faillites : la faillite en Belgique, <em>expliquée clairement.</em>
 
 Info faillites est un guide gratuit sur la faillite en Belgique, pour les faillis, les dirigeants et les créanciers : vos obligations, vos droits, les délais et le déroulement de la procédure, article par article, selon les règles du Livre XX du Code de droit économique.
 {: .ifa-lead }
 
-[Je suis en faillite](faillis/README.md){ .ifa-arrow } [Je suis créancier](creanciers/README.md){ .ifa-arrow } [Questions fréquentes](faq/README.md){ .ifa-arrow }
+[Je suis en faillite](faillis/README.md){ .ifa-pill } [Je suis créancier](creanciers/README.md){ .ifa-pill .ifa-pill--ghost } [Questions fréquentes](faq/README.md){ .ifa-pill .ifa-pill--ghost }
 {: .ifa-ctas }
+</div>
 </div>
 <div class="ifa-featured" markdown>
 <span class="ifa-kicker">À la une</span>
