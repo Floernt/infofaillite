@@ -30,7 +30,7 @@ Vos droits, vos obligations et les délais de la faillite, article par article. 
 </a>
 
 </div>
-<img class="ifa-hero__statue" src="/assets/images/statue-chrome.webp" alt="Statue de la Justice en métal poli, une balance dans la main levée" width="928" height="1152" fetchpriority="high" decoding="async">
+<img class="ifa-hero__statue" src="/assets/images/statue-chrome-alpha.webp" alt="Statue de la Justice en métal poli, une balance dans la main levée" width="928" height="1152" fetchpriority="high" decoding="async">
 
 <a class="ifa-hero__card ifa-hero__card--gratuit" href="actualites/2026-12-06-faillites-octobre-2026-statbel/">
 <strong data-count="9661" data-sep=".">9.661</strong>
