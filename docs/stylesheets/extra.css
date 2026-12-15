@@ -2293,3 +2293,34 @@ html { font-size: 100%; }
 .md-typeset .ifa-cp__profils legend, .md-typeset .ifa-cp__f { font-size: .88rem; }
 .md-typeset .ifa-cp__accord { font-size: .85rem; }
 .md-typeset .ifa-cp__sub, .md-typeset .ifa-cp__addr address { font-size: .98rem; }
+
+/* Page contact : bloc plus compact et centré (formulaire et plan) */
+.md-typeset .ifa-cp__grid { max-width: 1040px; margin-inline: auto; min-height: 0; border-radius: 28px; }
+.md-typeset .ifa-cp__formcard { padding: clamp(1.2rem, 2.2vw, 1.8rem); }
+.md-typeset .ifa-cp__formcard h2 { font-size: 1.35rem; margin-bottom: .3rem; }
+.md-typeset .ifa-cp__sub { font-size: .9rem; margin-bottom: 1rem; }
+.md-typeset .ifa-cp__form { gap: .7rem; }
+.md-typeset .ifa-cp__profils legend, .md-typeset .ifa-cp__f { font-size: .8rem; }
+.md-typeset .ifa-cp__chips { gap: .35rem; }
+.md-typeset .ifa-cp__chip span { min-height: 1.95rem; padding: 0 .75rem; font-size: .8rem; }
+.md-typeset .ifa-cp__f { gap: .3rem; }
+.md-typeset .ifa-cp__f input, .md-typeset .ifa-cp__f textarea { font-size: .88rem; padding: .6rem .85rem; border-radius: 12px; }
+.md-typeset .ifa-cp__f textarea { min-height: 5.2rem; }
+.md-typeset .ifa-cp__accord { font-size: .78rem; }
+.md-typeset .ifa-cp__submit { min-height: 2.8rem; font-size: .9rem; }
+.md-typeset .ifa-cp__cabinet { min-height: 0; }
+.md-typeset .ifa-cp__addr { padding: .95rem 1.05rem 1.05rem; border-radius: 20px; left: .9rem; right: .9rem; bottom: .9rem; }
+.md-typeset .ifa-cp__addr h3 { font-size: 1rem; margin-bottom: .2rem; }
+.md-typeset .ifa-cp__addr address { font-size: .85rem; margin-bottom: .4rem; }
+.md-typeset .ifa-cp__hint { font-size: .76rem; margin-bottom: .6rem; }
+.md-typeset .ifa-cp__btn { min-height: 2.2rem; padding: 0 .9rem; font-size: .8rem; }
+.md-typeset .ifa-cp__who { top: .9rem; left: .9rem; padding: .4rem .9rem .4rem .4rem; }
+.md-typeset .ifa-cp__who img { width: 2.1rem; height: 2.1rem; }
+.md-typeset .ifa-cp__who strong { font-size: .8rem; }
+.md-typeset .ifa-cp__who em { font-size: .68rem; }
+.md-typeset .ifa-cp__mail { font-size: .74rem; }
+.md-typeset .ifa-cp__steps { max-width: 1040px; margin-inline: auto; margin-top: 1rem; }
+.md-typeset .ifa-cp__step { padding: 1.1rem 1.2rem 1.2rem; border-radius: 22px; }
+.md-typeset .ifa-cp__step h3 { font-size: .95rem; }
+.md-typeset .ifa-cp__step p { font-size: .82rem; }
+.md-content__inner:has(> .ifa-cp) { padding-top: 1.6rem; }

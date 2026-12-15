@@ -24,7 +24,7 @@ Vos droits, vos obligations et les délais de la faillite, article par article. 
 [Je suis en faillite](faillis/README.md){ .ifa-pill .ifa-pill--solid } [Je suis créancier](creanciers/README.md){ .ifa-pill .ifa-pill--line }
 {: .ifa-ctas }
 
-<a class="ifa-hero__card ifa-hero__card--auteur" href="contact/#contact-cabinet">
+<a class="ifa-hero__card ifa-hero__card--auteur" href="contact/">
 <img src="https://avroy.be/wp-content/uploads/2026/03/Avroy-avocats-3-scaled.jpg" alt="" width="96" height="96" decoding="async">
 <span><strong>Contacter Avroy avocat</strong><em>Florian Ernotte vous répond par courriel</em><u>Poser ma question</u></span>
 </a>
@@ -215,7 +215,7 @@ Jurisprudence, doctrine et réformes du Livre XX, commentées et reliées au gui
 <h2>Un délai court vous concerne ?</h2>
 <p>L'aveu de faillite se dépose dans le mois qui suit la cessation de paiements. Plus vous attendez, plus les options se réduisent.</p>
 </div>
-<a class="ifa-pill ifa-pill--solid" href="contact/#contact-cabinet">Poser ma question à Avroy avocat</a>
+<a class="ifa-pill ifa-pill--solid" href="contact/">Poser ma question à Avroy avocat</a>
 </section>
 
 <section class="ifa-homefaq" aria-labelledby="hfaq-titre">

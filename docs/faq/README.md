@@ -11,7 +11,7 @@ hero:
   kicker: Questions fréquentes
   lede: "Des réponses courtes et sourcées, classées dans l'ordre de la procédure, à filtrer selon que vous êtes indépendant, dirigeant, créancier ou travailleur."
   actions:
-    - {label: "Poser ma question", href: "/contact/#contact-cabinet", primary: true}
+    - {label: "Poser ma question", href: "/contact/", primary: true}
   facts:
     - {count: faq, label: "questions et réponses"}
     - {value: "4 profils", label: "indépendant, dirigeant, créancier, travailleur"}
