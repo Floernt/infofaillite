@@ -18,7 +18,7 @@ hide:
 <div class="ifa-hero__text" markdown>
 <span class="ifa-kicker">Livre XX du Code de droit économique</span>
 
-# Info faillites : la faillite en Belgique, <em>expliquée clairement.</em>
+# Info faillites&nbsp;<span class="ifa-colon">:</span> la faillite en Belgique, <em>expliquée clairement.</em>
 
 Info faillites est un guide gratuit sur la faillite en Belgique, pour les faillis, les dirigeants et les créanciers : vos obligations, vos droits, les délais et le déroulement de la procédure, article par article, selon les règles du Livre XX du Code de droit économique.
 {: .ifa-lead }
@@ -32,9 +32,9 @@ Info faillites est un guide gratuit sur la faillite en Belgique, pour les failli
 <strong>1.130</strong>
 <em>faillites en Belgique</em>
 </a>
-<a class="ifa-hero__card ifa-hero__card--auteur" href="#contact-cabinet">
-<i>FE</i>
-<span><strong>Florian Ernotte</strong><em>Avocat · Une question ? Écrivez-lui</em></span>
+<a class="ifa-hero__card ifa-hero__card--auteur" href="contact/#contact-cabinet">
+<img src="https://avroy.be/wp-content/uploads/2026/03/Avroy-avocats-3-scaled.jpg" alt="" width="48" height="48" decoding="async">
+<span><strong>Contacter Avroy avocat</strong><em>Florian Ernotte vous répond par courriel</em></span>
 </a>
 <a class="ifa-hero__card ifa-hero__card--gratuit" href="comprendre/README.md">
 <span>Guide gratuit</span>

@@ -14,33 +14,41 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 
 ## Les bases
 
-- [Qu'est-ce qu'une faillite ?](definition-faillite.md) — définition, conditions légales, personnes concernées.
-- [La loi sur les faillites et ses réformes](loi-sur-les-faillites.md) : Livre XX depuis 2018, réforme du 1er septembre 2023, nouveautés de 2026, et les règles qui s'appliquent selon la date de la faillite.
-- [Le curateur de faillite et le juge-commissaire](acteurs.md) — qui est le curateur, son rôle, ses honoraires (barème), comment le contacter ou le faire remplacer.
-- [Les autres acteurs de la faillite](acteurs-secondaires.md) — tribunal de l'entreprise, procureur du Roi, failli et créanciers.
-- [Le tribunal de l'entreprise](tribunal-de-l-entreprise.md) : compétences, neuf tribunaux et leurs divisions, tribunal compétent pour une faillite.
+<div class="ifa-subtiles" markdown>
+[**Qu'est-ce qu'une faillite ?** Définition, conditions légales, personnes concernées.](definition-faillite.md){ .ifa-subtile }
+[**La loi sur les faillites et ses réformes** Livre XX depuis 2018, réforme du 1er septembre 2023, nouveautés de 2026, et les règles qui s'appliquent selon la date de la faillite.](loi-sur-les-faillites.md){ .ifa-subtile }
+[**Le curateur de faillite et le juge-commissaire** Qui est le curateur, son rôle, ses honoraires (barème), comment le contacter ou le faire remplacer.](acteurs.md){ .ifa-subtile }
+[**Les autres acteurs de la faillite** Tribunal de l'entreprise, procureur du Roi, failli et créanciers.](acteurs-secondaires.md){ .ifa-subtile }
+[**Le tribunal de l'entreprise** Compétences, neuf tribunaux et leurs divisions, tribunal compétent pour une faillite.](tribunal-de-l-entreprise.md){ .ifa-subtile }
+</div>
 
 ## Le déroulement
 
-- [Le déroulement chronologique](deroulement-chronologique.md) — vue d'ensemble des cinq phases et des délais clés.
-- [Du jugement à l'inventaire](deroulement-phase-1-3.md) — jugement déclaratif, descente de faillite, déclarations de créances.
-- [Vérification, liquidation et clôture](deroulement-phase-4-5.md) — les dernières phases de la procédure.
-- [La clôture de la faillite](cloture.md) — types de clôture, effacement des dettes, décharge de la caution.
-- [La faillite rapportée](faillite-rapportee.md) : opposition, tierce opposition et appel contre le jugement de faillite, délais de quinze jours et effets.
+<div class="ifa-subtiles" markdown>
+[**Le déroulement chronologique** Vue d'ensemble des cinq phases et des délais clés.](deroulement-chronologique.md){ .ifa-subtile }
+[**Du jugement à l'inventaire** Jugement déclaratif, descente de faillite, déclarations de créances.](deroulement-phase-1-3.md){ .ifa-subtile }
+[**Vérification, liquidation et clôture** Les dernières phases de la procédure.](deroulement-phase-4-5.md){ .ifa-subtile }
+[**La clôture de la faillite** Types de clôture, effacement des dettes, décharge de la caution.](cloture.md){ .ifa-subtile }
+[**La faillite rapportée** Opposition, tierce opposition et appel contre le jugement de faillite, délais de quinze jours et effets.](faillite-rapportee.md){ .ifa-subtile }
+</div>
 
 ## Les effets et les actions
 
-- [Le dessaisissement](dessaisissement.md) — ce que le failli ne peut plus faire, la masse faillie, les biens insaisissables.
-- [Les dettes avant la faillite](dettes-avant-faillite.md) — intérêts, frais de recouvrement et saisies avant le jugement.
-- [La saisie sur salaire](saisie-sur-salaire.md) : montants insaisissables, calcul, procédure, et ce que devient la saisie en cas de faillite.
-- [La période suspecte et les nullités](periode-suspecte.md) — les actes antérieurs au jugement que le curateur peut remettre en cause.
-- [La liquidation des actifs](liquidation-actifs.md) — réalisation du patrimoine et actions en responsabilité des dirigeants.
-- [Les ventes de faillite](vente-de-faillite.md) — où trouver les enchères, frais et TVA, biens vendus dans l'état, immeubles et reprise d'activité.
+<div class="ifa-subtiles" markdown>
+[**Le dessaisissement** Ce que le failli ne peut plus faire, la masse faillie, les biens insaisissables.](dessaisissement.md){ .ifa-subtile }
+[**Les dettes avant la faillite** Intérêts, frais de recouvrement et saisies avant le jugement.](dettes-avant-faillite.md){ .ifa-subtile }
+[**La saisie sur salaire** Montants insaisissables, calcul, procédure, et ce que devient la saisie en cas de faillite.](saisie-sur-salaire.md){ .ifa-subtile }
+[**La période suspecte et les nullités** Les actes antérieurs au jugement que le curateur peut remettre en cause.](periode-suspecte.md){ .ifa-subtile }
+[**La liquidation des actifs** Réalisation du patrimoine et actions en responsabilité des dirigeants.](liquidation-actifs.md){ .ifa-subtile }
+[**Les ventes de faillite** Où trouver les enchères, frais et TVA, biens vendus dans l'état, immeubles et reprise d'activité.](vente-de-faillite.md){ .ifa-subtile }
+</div>
 
 ## Les alternatives
 
-- [Les procédures alternatives à la faillite](procedures-alternatives.md) — réorganisation judiciaire, accords amiables et dissolution judiciaire.
-- [Règlement collectif de dettes ou faillite](reglement-collectif-de-dettes-ou-faillite.md) : qui y a droit, le cas de l'indépendant, les dettes après la faillite.
-- [Liquidation déficitaire ou faillite](liquidation-deficitaire.md) : fermer une société endettée sans faillite, contrôles du tribunal et risques du dirigeant.
-- [Liquidation judiciaire en Belgique](liquidation-judiciaire.md) : ce que recouvre ce terme français, la dissolution judiciaire et son liquidateur, le passage à la faillite.
-- [Cessation d'activité ou faillite](cessation-d-activite.md) : l'indépendant qui arrête avec des dettes, démarches BCE, TVA et caisse sociale, faillite possible après l'arrêt.
+<div class="ifa-subtiles" markdown>
+[**Les procédures alternatives à la faillite** Réorganisation judiciaire, accords amiables et dissolution judiciaire.](procedures-alternatives.md){ .ifa-subtile }
+[**Règlement collectif de dettes ou faillite** Qui y a droit, le cas de l'indépendant, les dettes après la faillite.](reglement-collectif-de-dettes-ou-faillite.md){ .ifa-subtile }
+[**Liquidation déficitaire ou faillite** Fermer une société endettée sans faillite, contrôles du tribunal et risques du dirigeant.](liquidation-deficitaire.md){ .ifa-subtile }
+[**Liquidation judiciaire en Belgique** Ce que recouvre ce terme français, la dissolution judiciaire et son liquidateur, le passage à la faillite.](liquidation-judiciaire.md){ .ifa-subtile }
+[**Cessation d'activité ou faillite** L'indépendant qui arrête avec des dettes, démarches BCE, TVA et caisse sociale, faillite possible après l'arrêt.](cessation-d-activite.md){ .ifa-subtile }
+</div>
