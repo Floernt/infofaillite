@@ -1728,3 +1728,5 @@ body { background: var(--ifa-bg); }
   .ifa-header__cta { display: none; }
   .ifa-mainnav__link { padding: 0 .5rem; }
 }
+.md-typeset .ifa-hero h1 { line-height: 1.08; }
+.md-typeset .ifa-hero h1 { line-height: 1.16; }
