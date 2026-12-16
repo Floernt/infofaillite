@@ -68,7 +68,7 @@ Une fois la liquidation achevée, le curateur dépose son état de frais et hono
 
 Le curateur établit l'état de répartition, qui détaille pour chaque créancier admis le dividende auquel il a droit. Le calcul est le suivant : actif total réalisé, moins les frais de justice et honoraires du curateur, moins les créances privilégiées, le solde étant divisé entre les créanciers chirographaires au prorata de leurs créances admises.
 
-Le tribunal homologue l'état de répartition. Cela déclenche le paiement des dividendes par le curateur, qui intervient dans le mois qui suit le jugement d'homologation par virement sur l'IBAN communiqué lors de la déclaration de créance. Pour les créanciers introuvables, les montants sont consignés.
+Les créanciers et le failli sont convoqués à une assemblée générale, où les comptes du curateur, y compris la répartition, sont débattus et arrêtés (article XX.170). Le tribunal n'intervient qu'en cas de contestation. Le curateur paie ensuite les dividendes, généralement dans le mois qui suit l'approbation des comptes, par virement sur l'IBAN communiqué lors de la déclaration de créance. Pour les créanciers introuvables, les montants sont consignés.
 
 ### Le jugement de clôture
 
@@ -93,8 +93,8 @@ Dans les deux cas, le jugement de clôture constate la fin de la procédure, pro
 | Liquidation mobilière | 6 mois à 3 ans | Curateur |
 | Rapport annuel | Chaque année | Curateur |
 | Taxation honoraires | Après liquidation | Tribunal |
-| Homologation répartition | Après taxation | Tribunal |
-| Paiement des dividendes (via la CDC) | 1-3 mois après homologation | Curateur |
+| Approbation des comptes et de la répartition | Après taxation | Assemblée des créanciers |
+| Paiement des dividendes (via la CDC) | Généralement dans le mois de l'approbation des comptes | Curateur |
 | Clôture insuffisance d'actif | 6-12 mois | Tribunal |
 | Clôture après liquidation | 1-4 ans | Tribunal |
 

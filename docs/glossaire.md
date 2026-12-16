@@ -78,7 +78,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 **Excusabilité** — Mécanisme de la loi du 8 août 1997 sur les faillites par lequel le tribunal libérait le failli personne physique, malheureux et de bonne foi, du solde de ses dettes. Remplacée par l'[effacement](../faillis/effacement.md) pour les faillites ouvertes depuis le 1er mai 2018 : voir [l'excusabilité du failli](../faillis/excusabilite-du-failli.md).
 
-**État de répartition** — Document établi par le curateur à la fin de la liquidation, listant l'actif disponible, les frais déduits et le dividende attribué à chaque créancier admis. Il est déposé au greffe et homologué par le tribunal. Le curateur paie les créanciers sur cette base.
+**État de répartition** — Document établi par le curateur à la fin de la liquidation, listant l'actif disponible, les frais déduits et le dividende attribué à chaque créancier admis. La répartition est arrêtée avec les comptes du curateur par l'assemblée générale des créanciers. Le curateur paie ensuite les créanciers, au vu de l'état signé par le juge-commissaire.
 
 ---
 
@@ -124,7 +124,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 **Juge-commissaire** — Juge du tribunal de l'entreprise, en pratique un juge consulaire (juge non professionnel issu du monde de l'entreprise), désigné dans le jugement de faillite (article XX.104) pour surveiller l'avancement de la procédure, autoriser certains actes du curateur (ventes d'immeubles, continuations d'activité), trancher les litiges simples et protéger les droits des créanciers et du failli.
 
-**JustBan** — Registre public des interdictions de gérer, accessible sur [justban.just.fgov.be](https://justban.just.fgov.be). Les données sont conservées trente ans après la fin de l'interdiction.
+**JustBan** — Registre public des interdictions de gérer, accessible sur [justban.just.fgov.be](https://justban.just.fgov.be).
 
 **Jugement déclaratif** — Jugement du tribunal de l'entreprise constatant l'état de faillite du débiteur, désignant le curateur et le juge-commissaire, et ordonnant le dessaisissement. C'est le point de départ de tous les délais de la procédure.
 

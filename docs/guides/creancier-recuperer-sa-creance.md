@@ -122,7 +122,7 @@ Pendant que les créances sont vérifiées, le curateur vend les actifs, encaiss
 
 **Le calcul.** Votre dividende égale votre créance admise, divisée par le total des créances chirographaires admises, multipliée par le solde disponible pour ce rang. Dans l'exemple, s'il reste 30 000 euros pour 400 000 euros de créances chirographaires admises, le taux est de 7,5 % : le négociant reçoit 1 170 euros sur ses 15 600 euros.
 
-**Le paiement.** En fin de liquidation, le tribunal taxe les honoraires du curateur, puis celui-ci établit l'état de répartition, que le tribunal homologue ; vous pouvez présenter vos observations sur l'un et l'autre. Le dividende est ensuite versé par virement sur l'IBAN de votre déclaration. Un acompte peut être versé plus tôt si des actifs importants ont été réalisés et que le juge-commissaire l'autorise. Vérifiez que votre IBAN est à jour sur Regsol : à défaut, les fonds restent consignés à la Caisse des Dépôts et Consignations. Si le paiement n'arrive pas, adressez-vous au curateur.
+**Le paiement.** En fin de liquidation, le tribunal taxe les honoraires du curateur, puis l'assemblée générale des créanciers débat des comptes et de la répartition et les arrête ; vous pouvez y présenter vos observations. Le curateur verse ensuite le dividende, généralement dans le mois, par virement sur l'IBAN de votre déclaration. Un acompte peut être versé plus tôt si des actifs importants ont été réalisés et que le juge-commissaire l'autorise. Vérifiez que votre IBAN est à jour sur Regsol : à défaut, les fonds restent consignés à la Caisse des Dépôts et Consignations. Si le paiement n'arrive pas, adressez-vous au curateur.
 
 **Après le dividende.** Le solde non recouvré devient une perte définitive. Voyez avec votre comptable sa déduction fiscale et la rectification de la TVA facturée par note de crédit. Si votre débiteur était une société, la clôture la fait disparaître ; il vous reste, le cas échéant, une caution ou un dirigeant dont la responsabilité serait engagée.
 
@@ -138,7 +138,7 @@ Pendant que les créances sont vérifiées, le curateur vend les actifs, encaiss
 | Après chaque procès-verbal | Vérifier le sort de votre créance, fournir les pièces demandées | [Étape 4](#etape-4) |
 | Un mois après la publication d'un procès-verbal | Défendre votre créance contestée, former un contredit | [Étape 5](#etape-5) |
 | Pendant la liquidation | Suivre les rapports, saisir le juge-commissaire, agir contre les dirigeants | [Étape 6](#etape-6) |
-| Avant l'homologation de la répartition | Présenter vos observations, mettre à jour votre IBAN | [Étape 7](#etape-7) |
+| Au plus tard à l'assemblée sur les comptes du curateur | Présenter vos observations, mettre à jour votre IBAN | [Étape 7](#etape-7) |
 
 ---
 
@@ -154,7 +154,7 @@ Pendant que les créances sont vérifiées, le curateur vend les actifs, encaiss
 | 1 mois après la publication du procès-verbal | Dernier jour pour former un contredit | 15 mai |
 | Vers 6 mois, puis vers 12 mois | Deuxième et troisième procès-verbaux | Septembre, puis mars de l'année suivante |
 | 1 an après le jugement | Prescription du droit d'agir en admission, sauf exceptions | 3 mars de l'année suivante |
-| 1 à 4 ans après le jugement | État de répartition, homologation et paiement du dividende | Selon la liquidation |
+| 1 à 4 ans après le jugement | Assemblée sur les comptes du curateur et paiement du dividende | Selon la liquidation |
 
 Ces délais sont repris, avec ceux du failli et du curateur, dans [la page des délais](../delais.md#delais-pour-les-creanciers).
 

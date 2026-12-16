@@ -59,9 +59,9 @@ Pour les créanciers chirographaires, la formule est la suivante : dividende = (
 
 Le curateur dépose les fonds encaissés à la Caisse des Dépôts et Consignations (CDC) au fur et à mesure des réalisations, dans le délai d'un mois après chaque encaissement.
 
-À la fin de la liquidation, le curateur établit l'état de répartition : un document listant l'actif disponible, les frais déduits et le dividende attribué à chaque créancier admis. Il le dépose au greffe du tribunal, où il est consultable, et le publie sur REGSOL. Le tribunal homologue ensuite l'état de répartition par jugement.
+À la fin de la liquidation, le curateur établit l'état de répartition : un document listant l'actif disponible, les frais déduits et le dividende attribué à chaque créancier admis. Il le dépose dans le dossier de la faillite sur REGSOL, où il est consultable. Les créanciers sont ensuite convoqués à une assemblée générale, où les comptes du curateur, y compris la répartition, sont débattus et arrêtés (article XX.170).
 
-C'est le curateur qui paie les créanciers, au vu d'un état de répartition signé par le juge-commissaire (article XX.145). Il encode les paiements sur REGSOL et la CDC exécute les virements, en général dans un à trois mois suivant le jugement d'homologation, sur l'IBAN que vous avez communiqué lors de votre déclaration de créance. Les sommes qui n'ont pas pu être réparties à la clôture, par exemple faute d'IBAN valable, sont versées à la CDC au profit des créanciers concernés.
+C'est le curateur qui paie les créanciers, au vu d'un état de répartition signé par le juge-commissaire (article XX.145). Il encode les paiements sur REGSOL et la CDC exécute les virements, généralement dans le mois qui suit l'approbation des comptes par l'assemblée générale des créanciers, sur l'IBAN que vous avez communiqué lors de votre déclaration de créance. Les sommes qui n'ont pas pu être réparties à la clôture, par exemple faute d'IBAN valable, sont versées à la CDC au profit des créanciers concernés.
 
 !!! tip "Vérifiez que votre IBAN est enregistré sur REGSOL"
     Si vous avez changé de compte bancaire depuis votre déclaration de créance, mettez à jour vos coordonnées sur REGSOL ou contactez le curateur. Un IBAN incorrect retarde le paiement et peut conduire à une consignation des fonds.
@@ -82,7 +82,7 @@ Le solde de votre créance non recouvré constitue une perte définitivement irr
 
 **Je n'ai pas reçu mon dividende. Que faire ?** Contactez le curateur, et non la CDC : c'est lui qui établit les paiements et qui peut corriger votre numéro de compte sur REGSOL. Communiquez-lui votre IBAN à jour et la référence de votre créance. N'attendez pas : après un certain délai légal, les sommes jamais réclamées reviennent au Trésor.
 
-**Puis-je contester l'état de répartition ?** Vous pouvez présenter vos observations au tribunal avant l'homologation, notamment sur les honoraires du curateur ou sur le rang attribué à certains créanciers. Une fois l'homologation prononcée, un appel reste possible dans le mois qui suit, mais les chances de succès sont limitées si l'état de répartition respecte les règles légales.
+**Puis-je contester l'état de répartition ?** Oui, à l'assemblée générale des créanciers, lorsque les comptes du curateur sont débattus : vous pouvez par exemple contester le rang attribué à un créancier. Si le désaccord persiste, la contestation est renvoyée devant le tribunal, qui la tranche et corrige les comptes s'il y a lieu (article XX.171). Sans contestation, les comptes sont en principe définitivement arrêtés à l'assemblée : ne la manquez pas si vous avez une objection.
 
 ---
 
