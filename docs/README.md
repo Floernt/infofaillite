@@ -84,7 +84,7 @@ Vos droits, vos obligations et les délais de la faillite, article par article. 
 <span class="ifa-panel__v" aria-hidden="true">Une entreprise</span>
 <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M14 10h5a1 1 0 0 1 1 1v10"/><path d="M8 8h2M8 12h2M8 16h2M3 21h18"/></svg>
 <div class="ifa-panel__body"><h3>Une entreprise</h3><p>Sont des entreprises au sens de la loi :</p>
-<ul class="ifa-panel__signs"><li>La société (SRL, SA, etc.)</li><li>L'ASBL</li><li>L'indépendant, même à titre complémentaire</li><li>La profession libérale</li></ul></div>
+<ul class="ifa-panel__signs"><li>La société (SRL, SA, etc.)</li><li>L'ASBL</li><li>L'indépendant (personne physique), même à titre complémentaire</li><li>La profession libérale</li></ul></div>
 </article>
 <article class="ifa-panel" tabindex="0">
 <span class="ifa-panel__n" aria-hidden="true">2</span>
