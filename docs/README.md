@@ -6,7 +6,7 @@ description: 'Info faillites en Belgique : le guide clair de la faillite pour fa
 keywords: info faillites, faillites info, faillite belgique, faillites belgique, insolvabilité
   belgique, faillis droits obligations, créanciers faillite, curateur faillite, dessaisissement,
   effacement dettes, déclaration créance, tribunal entreprise
-updated: '2026-12-15'
+updated: '2026-12-16'
 template: home.html
 hide:
 - navigation
@@ -64,6 +64,41 @@ Vos droits, vos obligations et les délais de la faillite, article par article. 
 
 [Lire la note](actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md){ .ifa-more }
 </div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">13.11.2026 · Statbel, « Octobre 2026 : 1.130 faillites »</span>
+
+### [Faillites en Belgique : 1.130 en octobre 2026 (Statbel)](actualites/2026-12-06-faillites-octobre-2026-statbel.md)
+
+[Lire la note](actualites/2026-12-06-faillites-octobre-2026-statbel.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">05.08.2026 · Tribunal de l'entreprise de Gand, division Gand (2e ch.)</span>
+
+### [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md)
+
+[Lire la note](actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--pratique">Pratique</span> <span class="ifa-date">30.11.2026 · Code de droit économique, livre XX, art. XX.102, XX.103, XX.146 et XX.229 ; nouveau Code pénal, art. 490</span>
+
+### [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](actualites/2026-11-30-guide-aveu-faillite-dirigeant.md)
+
+[Lire la note](actualites/2026-11-30-guide-aveu-faillite-dirigeant.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">29.02.2024 · Loi du 29 février 2024 introduisant le livre II du Code pénal</span>
+
+### [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](actualites/2026-11-26-nouveau-code-penal-banqueroute.md)
+
+[Lire la note](actualites/2026-11-26-nouveau-code-penal-banqueroute.md){ .ifa-more }
+</div>
+<div class="ifa-feat" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">27.11.2025 · Cour constitutionnelle</span>
+
+### [La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](actualites/2026-11-19-publication-moniteur-voies-de-recours.md)
+
+[Lire la note](actualites/2026-11-19-publication-moniteur-voies-de-recours.md){ .ifa-more }
+</div>
 
 [Toutes les actualités](actualites/README.md){ .ifa-more }
 <!-- actualites:auto:end -->
@@ -72,7 +107,7 @@ Vos droits, vos obligations et les délais de la faillite, article par article. 
 
 <section class="ifa-about" aria-labelledby="about-titre">
 <div class="ifa-about__head">
-<h2 id="about-titre">La faillite en Belgique, en clair.</h2>
+<h2 id="about-titre">La faillite en Belgique&nbsp;: 3 conditions</h2>
 <div>
 <p>La faillite est la procédure par laquelle le tribunal de l'entreprise constate qu'une entreprise ne s'en sortira plus. Ce guide suit la loi, article par article : ce que doit faire le failli, ce que peut attendre le créancier, ce que fait le curateur, et dans quels délais.</p>
 <p>Une entreprise est en état de faillite lorsque trois conditions sont réunies en même temps.</p>
@@ -84,13 +119,13 @@ Vos droits, vos obligations et les délais de la faillite, article par article. 
 <span class="ifa-panel__v" aria-hidden="true">Une entreprise</span>
 <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16"/><path d="M14 10h5a1 1 0 0 1 1 1v10"/><path d="M8 8h2M8 12h2M8 16h2M3 21h18"/></svg>
 <div class="ifa-panel__body"><h3>Une entreprise</h3><p>Sont des entreprises au sens de la loi :</p>
-<ul class="ifa-panel__signs"><li>L'indépendant, même à titre complémentaire</li><li>La profession libérale</li></ul></div>
+<ul class="ifa-panel__signs"><li>La société (SRL, SA, etc.)</li><li>L'ASBL</li><li>L'indépendant (personne physique), même à titre complémentaire</li><li>La profession libérale</li></ul></div>
 </article>
 <article class="ifa-panel" tabindex="0">
 <span class="ifa-panel__n" aria-hidden="true">2</span>
-<span class="ifa-panel__v" aria-hidden="true">Des paiements cessés</span>
+<span class="ifa-panel__v" aria-hidden="true">Des paiements qui ont cessé</span>
 <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M16 7.5A5 5 0 1 0 16 16.5"/><path d="M6 10.5h8M6 13.5h8"/><path d="M4 4l16 16"/></svg>
-<div class="ifa-panel__body"><h3>Des paiements cessés</h3><p>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</p>
+<div class="ifa-panel__body"><h3>Des paiements qui ont cessé</h3><p>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</p>
 <ul class="ifa-panel__signs"><li>Factures fournisseurs impayées depuis plusieurs mois</li><li>Loyers et salaires en retard</li><li>TVA et cotisations sociales en souffrance</li><li>Compte bancaire à découvert permanent</li></ul></div>
 </article>
 <article class="ifa-panel" tabindex="0">

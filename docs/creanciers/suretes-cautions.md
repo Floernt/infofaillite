@@ -4,7 +4,7 @@ description: Les sûretés et cautions dans la faillite - Hypothèques, gages, p
 keywords: hypothèque faillite belgique, gage faillite, caution faillite, sûreté réelle
   faillite, privilège créancier faillite, déclaration créance
 published: '2026-03-06'
-updated: '2026-11-30'
+updated: '2026-12-16'
 ---
 # Les sûretés et cautions dans la faillite
 
@@ -44,7 +44,7 @@ Les créanciers qui bénéficient d'un privilège général sont payés sur l'en
 
 ### Les privilèges spéciaux
 
-Un privilège spécial s'exerce sur un bien déterminé. L'exemple le plus courant est le super-privilège des travailleurs salariés : le dernier mois de salaire et l'indemnité de préavis anticipative sont payés en priorité absolue, avant même les créanciers hypothécaires, sur le produit de la vente des actifs. Si vous êtes travailleur salarié, déclarez l'ensemble de vos créances salariales et indiquez clairement le montant correspondant au super-privilège.
+Un privilège spécial s'exerce sur un bien déterminé. L'exemple le plus courant est le super-privilège des travailleurs salariés : le dernier mois de salaire et l'indemnité de préavis anticipative sont payés en priorité absolue, avant même les créanciers hypothécaires, sur le produit de la vente des actifs. Si vous êtes travailleur salarié, déclarez l'ensemble de vos créances salariales et indiquez clairement le montant correspondant au super-privilège. Voyez aussi [ce que le Fonds de fermeture paie au travailleur licencié](fonds-de-fermeture-des-entreprises.md).
 
 ---
 

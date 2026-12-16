@@ -18,7 +18,7 @@ description: Faillite clôturée et huissier - effacement des dettes (article XX
   vérifications à faire, réaction écrite et recours devant le juge des saisies
 keywords: faillite clôturée huissier, saisie après faillite, effacement des dettes,
   dette antérieure à la faillite, juge des saisies, dirigeant société faillie huissier
-updated: '2026-11-06'
+updated: '2026-12-16'
 ---
 # Faillite clôturée : que faire face à un huissier qui réclame une dette de la faillite ?
 
@@ -61,6 +61,8 @@ Trois réflexes résument la démarche : identifier qui était en faillite et à
 - [La clôture de la faillite](../comprendre/cloture.md)
 - [La vérification des créances, la liquidation et la clôture](../comprendre/deroulement-phase-4-5.md)
 - [Les dettes avant la faillite : intérêts, frais et saisies](../comprendre/dettes-avant-faillite.md)
+- [Saisie conservatoire en Belgique : comment geler les biens de votre débiteur ?](../creanciers/saisie-conservatoire.md)
+- [Prescription d'une dette en Belgique : quels délais, et que change la faillite ?](../creanciers/prescription-dette.md)
 
 ## Sur le même thème
 

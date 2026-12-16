@@ -17,7 +17,7 @@ description: 'Statbel : 1.130 faillites en octobre 2026, 9.661 sur dix mois, rec
 keywords: faillites belgique 2026, nombre de faillites belgique, faillites octobre
   2026, statistiques faillites statbel, faillites par région, faillites construction,
   faillites transport, pertes d'emploi faillites
-updated: '2026-12-06'
+updated: '2026-12-16'
 ---
 # Faillites en Belgique : 1.130 en octobre 2026 et 9.661 sur dix mois
 
@@ -71,6 +71,7 @@ Les chiffres de novembre 2026 sont attendus vers la mi-décembre : Statbel publi
 
 - [Qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.md)
 - [Les droits des créanciers selon leur catégorie](../creanciers/creanciers-categories.md)
+- [Le Fonds de fermeture des entreprises : ce qu'il paie au travailleur en cas de faillite](../creanciers/fonds-de-fermeture-des-entreprises.md)
 
 ## Sur le même thème
 

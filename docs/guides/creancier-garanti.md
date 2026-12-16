@@ -7,7 +7,7 @@ keywords: créancier hypothécaire faillite, gage fonds de commerce faillite, pr
 public:
 - creancier
 draft: true
-updated: '2026-11-30'
+updated: '2026-12-16'
 ---
 # Créancier garanti : hypothèque, gage, privilège, en six étapes
 
@@ -103,7 +103,7 @@ C'est le curateur qui vend les actifs de la masse, y compris ceux qui vous serve
 
 **Le privilège général.** Il s'exerce sur l'ensemble de l'actif disponible, après les frais de la procédure et les créanciers hypothécaires, et avant les créanciers chirographaires. L'ONSS et l'administration fiscale déclarent elles-mêmes leurs créances.
 
-**Le paiement.** Les fonds encaissés par le curateur sont déposés à la Caisse des Dépôts et Consignations. Le paiement intervient en principe à la fin de la liquidation, sur la base de l'état de répartition homologué par le tribunal. Un acompte peut être versé plus tôt si l'actif a été réalisé et que le juge-commissaire l'autorise. Voyez [l'ordre de priorité](../creanciers/paiement-dividendes.md#lordre-de-priorite).
+**Le paiement.** Les fonds encaissés par le curateur sont déposés à la Caisse des Dépôts et Consignations. Le paiement intervient en principe à la fin de la liquidation, après l'approbation des comptes du curateur par l'assemblée générale des créanciers. Un acompte peut être versé plus tôt si l'actif a été réalisé et que le juge-commissaire l'autorise. Voyez [l'ordre de priorité](../creanciers/paiement-dividendes.md#lordre-de-priorite).
 
 Dans l'exemple, la vente de l'atelier laisse 200 000 euros pour les créanciers hypothécaires, et la cession du fonds de commerce 20 000 euros revenant à la banque au titre de son gage. La banque reçoit donc 220 000 euros par préférence. Comme le produit est inférieur à sa créance, les intérêts qui ont continué à courir ne lui rapportent rien de plus.
 

@@ -22,7 +22,7 @@ description: Loi du 15 mai 2024 - Fichier central des avis, avis de contrôle de
 keywords: loi 15 mai 2024, fichier central des avis, contrôle de probabilité d'insolvabilité,
   huissier de justice, chambre des entreprises en difficulté, constat de carence,
   vente déficitaire
-updated: '2026-10-29'
+updated: '2026-12-16'
 ---
 # Depuis le 1er juillet 2025, l'huissier de justice signale à la chambre des entreprises en difficulté les entreprises dont la continuité est menacée
 
@@ -57,4 +57,6 @@ Pour un dirigeant, l'intervention d'un huissier peut désormais attirer l'attent
 
 - [Les autres acteurs de la faillite](../comprendre/acteurs-secondaires.md)
 - [Les dettes avant la faillite : intérêts, frais et saisies](../comprendre/dettes-avant-faillite.md)
+- [Saisie conservatoire en Belgique : comment geler les biens de votre débiteur ?](../creanciers/saisie-conservatoire.md)
+- [Prescription d'une dette en Belgique : quels délais, et que change la faillite ?](../creanciers/prescription-dette.md)
 <!-- actualites:auto:end -->

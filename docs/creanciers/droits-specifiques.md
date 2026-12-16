@@ -4,7 +4,7 @@ description: 'Vos droits de créancier dans la faillite : information, contestat
 keywords: droits créanciers faillite, REGSOL consultation créancier, assemblée créanciers
   faillite, action responsabilité dirigeants, contester honoraires curateur belgique
 published: '2026-03-05'
-updated: '2026-12-03'
+updated: '2026-12-16'
 ---
 # Vos droits dans la procédure de faillite
 
@@ -53,7 +53,7 @@ Le curateur gère la masse faillie, mais ses décisions ne sont pas au-dessus de
 
 ### Quand une assemblée est-elle convoquée ?
 
-L'assemblée générale des créanciers est convoquée par le juge-commissaire — d'office ou sur demande de créanciers représentant plus d'un tiers des dettes admises. Elle permet de débattre des comptes du curateur, d'approuver l'état de répartition, de poser des questions sur la gestion, et d'émettre un avis sur les décisions importantes (comme le choix d'un repreneur dans un going concern). En pratique, les assemblées générales sont rares dans les petites faillites ; elles sont plus fréquentes dans les dossiers à actif significatif ou contestés.
+L'assemblée générale des créanciers est convoquée par le juge-commissaire — d'office ou sur demande de créanciers représentant plus d'un tiers des dettes admises. Elle permet de débattre des comptes du curateur, d'approuver l'état de répartition, de poser des questions sur la gestion, et d'émettre un avis sur les décisions importantes (comme le choix d'un repreneur dans un going concern). En cours de procédure, ces assemblées sont rares dans les petites faillites. En revanche, lorsqu'il y a un actif à répartir, une assemblée se tient toujours à la fin de la liquidation pour débattre des comptes du curateur et les arrêter (article XX.170).
 
 ### Comment demander une assemblée ?
 

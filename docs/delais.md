@@ -4,7 +4,7 @@ description: Tableau récapitulatif de tous les délais de la procédure de fail
 keywords: délais faillite belgique, 30 jours déclaration créance, délai appel jugement
   faillite, procès-verbaux vérification dates
 published: '2026-03-05'
-updated: '2026-12-15'
+updated: '2026-12-16'
 ---
 # Les délais importants à ne pas manquer
 
@@ -103,7 +103,7 @@ Le curateur est lui-même soumis à des obligations temporelles définies par le
 | 5 jours | Jugement | Publier le jugement au Moniteur belge | Art. XX.107 |
 | Sans désemparer (J+15-30) | Jugement | Dresser l'inventaire complet | Art. XX.21 |
 | 2 mois | Jugement | Déposer le mémoire initial au greffe | Art. XX.153 |
-| 1 mois | Chaque encaissement de fonds | Déposer les fonds à la CDC | Art. XX.137 |
+| 1 mois | Chaque encaissement de fonds | Déposer les fonds à la CDC | Art. XX.144 |
 | 12 mois puis annuel | Jugement | Rapport annuel au greffe | Art. XX.128 |
 
 ### Les trois procès-verbaux de vérification

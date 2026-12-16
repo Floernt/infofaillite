@@ -4,7 +4,7 @@ description: Le tribunal de l'entreprise, le procureur du Roi, le failli et les 
 keywords: tribunal entreprise faillite, procureur roi faillite, failli obligations
   droits, créanciers faillite catégories, fonds fermeture entreprises
 published: '2026-03-06'
-updated: '2026-12-06'
+updated: '2026-12-16'
 ---
 # Les autres acteurs de la faillite
 
@@ -116,7 +116,7 @@ Lorsqu'une activité économique peut être cédée en bloc, un repreneur peut a
 
 ### Le Fonds Fermeture d'Entreprises (FFE)
 
-Le FFE indemnise les travailleurs licenciés lors d'une faillite : arriérés de salaires, indemnité de préavis, indemnité de licenciement. Financé par les cotisations patronales, il se subroge ensuite dans les droits des travailleurs et devient créancier privilégié de la masse. Pour plus d'informations : [FFE](https://www.onem.be/ffe/que-faire-en-cas-de-faillite-).
+Le FFE paie aux travailleurs licenciés lors d'une faillite, dans la limite d'un plafond, les salaires, le pécule de vacances et l'indemnité de rupture que l'employeur ne paie plus. Financé par les cotisations patronales, il se subroge ensuite dans les droits des travailleurs et devient créancier privilégié de la masse. Pour les montants et les démarches : [ce que le Fonds de fermeture paie au travailleur](../creanciers/fonds-de-fermeture-des-entreprises.md).
 
 ---
 

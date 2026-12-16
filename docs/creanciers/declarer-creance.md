@@ -4,7 +4,7 @@ description: Comment déclarer votre créance dans une faillite - Délai de 30 j
 keywords: déclarer créance faillite, délai 30 jours belgique, REGSOL créance, formulaire
   déclaration créance faillite, procédure déclaration faillite
 published: '2026-03-05'
-updated: '2026-12-04'
+updated: '2026-12-16'
 ---
 # Déclarer votre créance dans les trente jours
 
@@ -68,7 +68,7 @@ Votre déclaration doit être complète dès l'envoi initial. Vous ne pourrez pa
 
 **Fournitures continues (eau, gaz, électricité, télécom) :** déclarez uniquement les consommations antérieures au jugement de faillite. Les consommations postérieures sont des dettes de la masse, payées directement par le curateur.
 
-**Créance salariale :** si vous êtes travailleur salarié, votre dernier mois de salaire et l'indemnité de préavis payée anticipativement bénéficient d'un super-privilège — ils sont payés avant même les créanciers hypothécaires. Les arriérés de salaires et indemnités au-delà de ce super-privilège sont pris en charge par le Fonds Fermeture d'Entreprises via [www.fermeture.belgium.be](https://www.fermeture.belgium.be).
+**Créance salariale :** si vous êtes travailleur salarié, votre dernier mois de salaire et l'indemnité de préavis payée anticipativement bénéficient d'un super-privilège — ils sont payés avant même les créanciers hypothécaires. Déclarez la totalité de ce qui vous est dû : le [Fonds de fermeture des entreprises](fonds-de-fermeture-des-entreprises.md) paie ensuite, dans la limite de son plafond, les salaires et indemnités acceptés par le curateur, sur demande distincte (formulaire F1).
 
 ---
 

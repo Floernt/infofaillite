@@ -4,17 +4,24 @@ description: Guide complet pour les créanciers d'une faillite en Belgique - Dé
 keywords: créancier faillite belgique, déclarer créance faillite, délai 30 jours créance,
   dividende faillite, rang créanciers belgique
 published: '2026-03-05'
-updated: '2026-12-15'
+updated: '2026-12-16'
 hero:
   kicker: Je suis créancier
-  lede: "Votre client, locataire ou partenaire est en faillite. Vous êtes créancier de la masse : voici les démarches, les délais et vos droits, dans l'ordre."
+  lede: 'Votre client, locataire ou partenaire est en faillite. Vous êtes créancier
+    de la masse : voici les démarches, les délais et vos droits, dans l''ordre.'
   actions:
-    - {label: "Déclarer ma créance", href: "/creanciers/declarer-creance/", primary: true}
-    - {label: "Vérifier une faillite", href: "/creanciers/savoir-si-une-entreprise-est-en-faillite/"}
+  - label: Déclarer ma créance
+    href: /creanciers/declarer-creance/
+    primary: true
+  - label: Vérifier une faillite
+    href: /creanciers/savoir-si-une-entreprise-est-en-faillite/
   facts:
-    - {value: "30 jours", label: "au plus pour déclarer sa créance (XX.104)"}
-    - {value: "1 an", label: "pour agir en admission, sauf exceptions (XX.165)"}
-    - {value: "3 vérifications", label: "à environ 35-60 jours, 6 mois et 12 mois"}
+  - value: 30 jours
+    label: au plus pour déclarer sa créance (XX.104)
+  - value: 1 an
+    label: pour agir en admission, sauf exceptions (XX.165)
+  - value: 3 vérifications
+    label: à environ 35-60 jours, 6 mois et 12 mois
 ---
 # Je suis créancier d'une entreprise en faillite
 
@@ -66,7 +73,7 @@ Pendant que les créances sont vérifiées, le curateur vend les actifs de la ma
 
 ### 4. Recevoir votre dividende à la clôture
 
-La Caisse des Dépôts et Consignations vous verse votre dividende après l'homologation de l'état de répartition. Le montant dépend de votre rang de priorité et de l'actif disponible après déduction des frais de procédure. Pour comprendre comment est calculé votre dividende et dans quel délai vous serez payé, lisez [le paiement des dividendes aux créanciers](paiement-dividendes.md).
+Le curateur vous paie votre dividende après l'approbation de ses comptes par l'assemblée générale des créanciers, généralement dans le mois, par l'intermédiaire de la Caisse des Dépôts et Consignations. Le montant dépend de votre rang de priorité et de l'actif disponible après déduction des frais de procédure. Pour comprendre comment est calculé votre dividende et dans quel délai vous serez payé, lisez [le paiement des dividendes aux créanciers](paiement-dividendes.md).
 
 ---
 

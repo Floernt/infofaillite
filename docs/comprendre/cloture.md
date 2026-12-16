@@ -4,7 +4,7 @@ description: La clôture de la faillite - Types de clôture, effacement automati
 keywords: clôture faillite belgique, fin faillite, effacement dettes faillite, insuffisance
   actif, décharge caution faillite, jugement clôture
 published: '2026-03-05'
-updated: '2026-11-30'
+updated: '2026-12-16'
 ---
 # La clôture de la faillite
 
@@ -20,7 +20,7 @@ C'est le cas le plus fréquent. Le curateur constate que le patrimoine du failli
 
 ### La clôture après liquidation complète
 
-Dans les faillites où un actif suffisant est présent, le curateur a pu vendre des actifs, encaisser des créances et payer tout ou partie des créanciers. La procédure est plus longue selon la complexité du dossier et suit un enchaînement précis : le tribunal fixe le montant définitif des honoraires du curateur lors d'une audience contradictoire, puis approuve l'état de répartition qui détaille les dividendes à verser à chaque créancier. Le curateur exécute les paiements dans le mois qui suit. Le curateur dépose ensuite sa demande de clôture avec son rapport final, et le tribunal prononce le jugement de clôture.
+Dans les faillites où un actif suffisant est présent, le curateur a pu vendre des actifs, encaisser des créances et payer tout ou partie des créanciers. La procédure est plus longue selon la complexité du dossier et suit un enchaînement précis : le tribunal fixe le montant définitif des honoraires du curateur lors d'une audience contradictoire, puis l'assemblée générale des créanciers débat des comptes du curateur et les arrête, y compris la répartition entre créanciers (article XX.170). Le curateur exécute les paiements, généralement dans le mois qui suit. Le tribunal prononce ensuite le jugement de clôture, à la requête du curateur et sur le rapport du juge-commissaire.
 
 ---
 

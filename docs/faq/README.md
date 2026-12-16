@@ -6,16 +6,22 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-15'
+updated: '2026-12-16'
 hero:
   kicker: Questions fréquentes
-  lede: "Des réponses courtes et sourcées, classées dans l'ordre de la procédure, à filtrer selon que vous êtes indépendant, dirigeant, créancier ou travailleur."
+  lede: Des réponses courtes et sourcées, classées dans l'ordre de la procédure, à
+    filtrer selon que vous êtes indépendant, dirigeant, créancier ou travailleur.
   actions:
-    - {label: "Poser ma question", href: "/contact/", primary: true}
+  - label: Poser ma question
+    href: /contact/
+    primary: true
   facts:
-    - {count: faq, label: "questions et réponses"}
-    - {value: "4 profils", label: "indépendant, dirigeant, créancier, travailleur"}
-    - {value: "Livre XX", label: "articles cités pour chaque réponse"}
+  - count: faq
+    label: questions et réponses
+  - value: 4 profils
+    label: indépendant, dirigeant, créancier, travailleur
+  - value: Livre XX
+    label: articles cités pour chaque réponse
 ---
 # Questions fréquentes sur la faillite
 
@@ -289,7 +295,7 @@ Le tribunal statue, lui, sur les questions plus importantes : poursuite de l'act
 
 Le juge-commissaire est aussi l'interlocuteur à saisir lorsqu'un créancier ou le failli rencontre une difficulté avec le curateur. Le failli peut demander à être entendu par lui avant la réalisation des actifs.
 
-[Pour aller plus loin : le juge-commissaire](../comprendre/acteurs.md#le-juge-commissaire){ .ifa-more }
+[Pour aller plus loin : le juge-commissaire](../comprendre/acteurs.md#juge-commissaire){ .ifa-more }
 
 </details>
 
@@ -565,7 +571,7 @@ Pas automatiquement. C'est le curateur qui décide. Lorsqu'il manifeste sa volon
 
 Si l'activité est provisoirement poursuivie, certains contrats peuvent être maintenus pendant cette période. Le curateur peut aussi, avec l'autorisation du juge-commissaire, verser aux travailleurs licenciés une avance sur les rémunérations et indemnités qui leur sont dues, dans certaines limites.
 
-[Pour aller plus loin : le travailleur salarié](../creanciers/creanciers-categories.md#le-fonds-de-fermeture-des-entreprises-ffe){ .ifa-more }
+[Pour aller plus loin : les droits du travailleur licencié](../creanciers/fonds-de-fermeture-des-entreprises.md#droits){ .ifa-more }
 
 </details>
 
@@ -601,9 +607,9 @@ Plusieurs démarches se cumulent :
 - demander, avec le C4, des allocations de chômage auprès de son organisme de paiement ;
 - une fois la créance acceptée par le curateur, introduire sa demande d'intervention auprès du FFE.
 
-Le syndicat ou l'organisme de paiement peut accompagner ces démarches. Les formulaires à utiliser et les conditions de l'indemnité de fermeture se trouvent sur le site du FFE.
+Le syndicat ou l'organisme de paiement peut accompagner ces démarches. Le formulaire à utiliser auprès du FFE est le formulaire F1.
 
-[Pour aller plus loin : déclarer votre créance](../creanciers/declarer-creance.md){ .ifa-more }
+[Pour aller plus loin : obtenir l'intervention du Fonds de fermeture](../creanciers/fonds-de-fermeture-des-entreprises.md#demarches){ .ifa-more }
 
 </details>
 
@@ -612,9 +618,9 @@ Le syndicat ou l'organisme de paiement peut accompagner ces démarches. Les form
 
 Lorsque l'activité est cédée à un repreneur, celui-ci choisit en principe les travailleurs qu'il réengage. Le travailleur réengagé peut recevoir du FFE une indemnité de transition, qui couvre la période sans travail entre la fin de son contrat avec l'entreprise faillie et son entrée en service chez le repreneur. Dans ce cas, il perd, vis-à-vis du FFE, le droit à certaines autres indemnités, comme l'indemnité de fermeture.
 
-Les conditions précises de cette indemnité et son articulation avec les autres interventions du FFE se vérifient auprès du Fonds ou de son syndicat.
+La reprise doit en principe intervenir dans les deux mois de la faillite, et l'engagement au plus tard quatre mois après la reprise (articles 12 et 42 de la loi du 26 juin 2002). Les salaires restés impayés par l'ancien employeur restent à charge du FFE, dans les limites de son plafond.
 
-[Pour aller plus loin : la cession en going concern](../comprendre/liquidation-actifs.md){ .ifa-more }
+[Pour aller plus loin : l'indemnité de transition](../creanciers/fonds-de-fermeture-des-entreprises.md#indemnite-de-transition){ .ifa-more }
 
 </details>
 
@@ -1409,7 +1415,7 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "name": "Quelles démarches pour le travailleur ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Plusieurs démarches se cumulent : s'inscrire comme demandeur d'emploi (Forem, Actiris, VDAB ou ADG) ; déclarer sa créance dans le délai fixé par le jugement, sur Regsol ou par écrit au curateur, éventuellement avec l'aide de son syndicat ; demander, avec le C4, des allocations de chômage auprès de son organisme de paiement ; une fois la créance acceptée par le curateur, introduire sa demande d'intervention auprès du FFE. Le syndicat ou l'organisme de paiement peut accompagner ces démarches. Les formulaires à utiliser et les conditions de l'indemnité de fermeture se trouvent sur le site du FFE."
+        "text": "Plusieurs démarches se cumulent : s'inscrire comme demandeur d'emploi (Forem, Actiris, VDAB ou ADG) ; déclarer sa créance dans le délai fixé par le jugement, sur Regsol ou par écrit au curateur, éventuellement avec l'aide de son syndicat ; demander, avec le C4, des allocations de chômage auprès de son organisme de paiement ; une fois la créance acceptée par le curateur, introduire sa demande d'intervention auprès du FFE. Le syndicat ou l'organisme de paiement peut accompagner ces démarches. Le formulaire à utiliser auprès du FFE est le formulaire F1."
       }
     },
     {
@@ -1418,7 +1424,7 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "name": "Que se passe-t-il si l'entreprise est reprise ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lorsque l'activité est cédée à un repreneur, celui-ci choisit en principe les travailleurs qu'il réengage. Le travailleur réengagé peut recevoir du FFE une indemnité de transition, qui couvre la période sans travail entre la fin de son contrat avec l'entreprise faillie et son entrée en service chez le repreneur. Dans ce cas, il perd, vis-à-vis du FFE, le droit à certaines autres indemnités, comme l'indemnité de fermeture. Les conditions précises de cette indemnité et son articulation avec les autres interventions du FFE se vérifient auprès du Fonds ou de son syndicat."
+        "text": "Lorsque l'activité est cédée à un repreneur, celui-ci choisit en principe les travailleurs qu'il réengage. Le travailleur réengagé peut recevoir du FFE une indemnité de transition, qui couvre la période sans travail entre la fin de son contrat avec l'entreprise faillie et son entrée en service chez le repreneur. Dans ce cas, il perd, vis-à-vis du FFE, le droit à certaines autres indemnités, comme l'indemnité de fermeture. La reprise doit en principe intervenir dans les deux mois de la faillite, et l'engagement au plus tard quatre mois après la reprise (articles 12 et 42 de la loi du 26 juin 2002). Les salaires restés impayés par l'ancien employeur restent à charge du FFE, dans les limites de son plafond."
       }
     },
     {

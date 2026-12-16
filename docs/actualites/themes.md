@@ -3,7 +3,7 @@ description: Les actualités du droit belge de la faillite classées par thème 
   créances, curateur, interdiction de gérer, période suspecte
 keywords: faillite belgique thèmes, jurisprudence effacement dettes, actualité déclaration
   de créance, interdiction de gérer jurisprudence
-updated: '2026-12-15'
+updated: '2026-12-16'
 ---
 # Les actualités par thème
 
@@ -54,7 +54,7 @@ Dans le guide : [Les droits des créanciers selon leur catégorie](../creanciers
 
 ## Travailleurs et Fonds de fermeture { #travailleurs }
 
-Dans le guide : [Les droits des créanciers selon leur catégorie](../creanciers/creanciers-categories.md)
+Dans le guide : [Les droits des créanciers selon leur catégorie](../creanciers/creanciers-categories.md) · [Le Fonds de fermeture des entreprises : ce qu'il paie au travailleur en cas de faillite](../creanciers/fonds-de-fermeture-des-entreprises.md)
 
 - [Faillites en Belgique : 1.130 en octobre 2026 (Statbel)](2026-12-06-faillites-octobre-2026-statbel.md) — pratique, 6 décembre 2026
 - [La Belgique a compté 11.665 faillites en 2025, son plus haut niveau depuis 2013](2026-11-12-faillites-2025-statbel.md) — pratique, 12 novembre 2026

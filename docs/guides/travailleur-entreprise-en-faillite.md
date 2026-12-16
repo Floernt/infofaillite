@@ -7,7 +7,7 @@ keywords: employeur en faillite que faire, travailleur faillite étapes, salaire
 public:
 - travailleur
 draft: true
-updated: '2026-11-30'
+updated: '2026-12-16'
 ---
 # Travailleur : la faillite de votre employeur en six étapes
 
@@ -72,7 +72,7 @@ L'[ONEM](https://www.onem.be) traite le dossier d'allocations. Pour les autres d
 
 **Le rôle du Fonds.** Comme l'actif de l'employeur est souvent insuffisant, le Fonds de fermeture des entreprises (FFE), géré par l'ONEM, intervient lorsque l'employeur ne peut plus payer. Il prend en charge, dans certaines limites, les arriérés de salaire, la prime de fin d'année, le pécule de vacances et les indemnités de rupture. Il verse aussi, sous conditions d'âge et d'ancienneté, une indemnité de fermeture. Il paie sans attendre la clôture de la faillite.
 
-**Le moment de la demande.** Pour la plupart de ces montants, le FFE n'intervient qu'après l'acceptation de votre créance par le curateur. Suivez donc l'état de votre créance sur Regsol et introduisez votre demande d'intervention dès qu'elle est acceptée. Les formulaires à utiliser et les conditions de l'indemnité de fermeture se trouvent sur [le site du FFE](https://www.fermeture.belgium.be).
+**Le moment de la demande.** Pour la plupart de ces montants, le FFE n'intervient qu'après l'acceptation de votre créance par le curateur. Suivez donc l'état de votre créance sur Regsol et introduisez votre demande d'intervention dès qu'elle est acceptée. Les formulaires à utiliser et les conditions de l'indemnité de fermeture se trouvent sur [le site du FFE](https://www.onem.be/ffe).
 
 !!! warning "Les plafonds se vérifient auprès du FFE"
     L'intervention du Fonds est limitée. Les plafonds et conditions exacts se vérifient auprès du FFE ou de votre syndicat. La part de votre créance que le Fonds ne prend pas en charge reste à réclamer dans la faillite : c'est une raison de plus de la déclarer en entier.
@@ -87,7 +87,7 @@ L'[ONEM](https://www.onem.be) traite le dossier d'allocations. Pour les autres d
 
 Dans l'exemple, le salaire de mars, soit 3 200 euros, relève du super-privilège ; celui de février relève du privilège général.
 
-**Le dividende.** Les créanciers sont en règle générale payés à la clôture, une fois les actifs vendus et les créances vérifiées, en général entre un et quatre ans après le jugement. Des répartitions provisoires sont possibles lorsque des actifs importants ont été réalisés. Le dividende est versé par la Caisse des Dépôts et Consignations sur l'IBAN indiqué dans votre déclaration : tenez-le à jour. Le montant dépend du rang et de l'actif réalisé. Pour la part que le FFE vous a déjà payée, c'est le Fonds qui est désormais créancier. Voyez [le paiement des dividendes](../creanciers/paiement-dividendes.md).
+**Le dividende.** Les créanciers sont en règle générale payés à la clôture, une fois les actifs vendus et les créances vérifiées, en général entre un et quatre ans après le jugement. Des répartitions provisoires sont possibles lorsque des actifs importants ont été réalisés. Le dividende est payé par le curateur, par l'intermédiaire de la Caisse des Dépôts et Consignations, sur l'IBAN indiqué dans votre déclaration : tenez-le à jour. Le montant dépend du rang et de l'actif réalisé. Pour la part que le FFE vous a déjà payée, c'est le Fonds qui est désormais créancier. Voyez [le paiement des dividendes](../creanciers/paiement-dividendes.md).
 
 ---
 

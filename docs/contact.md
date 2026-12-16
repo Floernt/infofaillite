@@ -4,17 +4,24 @@ description: Contacter Info-Faillite - Poser une question sur la procédure de f
 keywords: contact infofaillite, question faillite belgique, signaler erreur guide
   faillite, contact Florian Ernotte
 published: '2026-05-12'
-updated: '2026-12-12'
+updated: '2026-12-15'
 hero:
   kicker: Contact
-  lede: "Une question sur votre faillite, votre créance ou votre société ? Décrivez votre situation : Florian Ernotte, avocat, vous répond par courriel."
+  lede: 'Une question sur votre faillite, votre créance ou votre société ? Décrivez
+    votre situation : Florian Ernotte, avocat, vous répond par courriel.'
   actions:
-    - {label: "Écrire à l'avocat", href: "#contact-cabinet", primary: true}
-    - {label: "Voir le plan", href: "#plan"}
+  - label: Écrire à l'avocat
+    href: '#contact-cabinet'
+    primary: true
+  - label: Voir le plan
+    href: '#plan'
   facts:
-    - {value: "Liège", label: "Avenue Constantin de Gerlache 41"}
-    - {value: "Cabinet ou distance", label: "rendez-vous après votre message"}
-    - {value: "Honoraires clairs", label: "convenus avant tout travail"}
+  - value: Liège
+    label: Avenue Constantin de Gerlache 41
+  - value: Cabinet ou distance
+    label: rendez-vous après votre message
+  - value: Honoraires clairs
+    label: convenus avant tout travail
 ---
 # Contacter Avroy Avocat
 

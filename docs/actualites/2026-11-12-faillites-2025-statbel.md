@@ -20,7 +20,7 @@ description: Statistiques des faillites en Belgique en 2025 (Statbel) - 11.665 f
 keywords: nombre de faillites Belgique 2025, statistiques faillites Statbel, faillites
   par région, faillites construction horeca, pertes d'emploi faillites, faillites
   2026
-updated: '2026-12-06'
+updated: '2026-12-16'
 ---
 # La Belgique a compté 11.665 faillites en 2025, son plus haut niveau depuis 2013
 
@@ -67,6 +67,7 @@ Pour un créancier, la très grande majorité des entreprises faillies sont de t
 
 - [Qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.md)
 - [Les droits des créanciers selon leur catégorie](../creanciers/creanciers-categories.md)
+- [Le Fonds de fermeture des entreprises : ce qu'il paie au travailleur en cas de faillite](../creanciers/fonds-de-fermeture-des-entreprises.md)
 
 ## Sur le même thème
 

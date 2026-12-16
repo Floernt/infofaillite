@@ -4,7 +4,7 @@ description: L'interdiction de gérer en Belgique - Causes, durée, conséquence
 keywords: interdiction de gérer belgique, interdiction gérer faillite, JustBan, fautes
   graves faillite, durée interdiction, contestation interdiction
 published: '2026-03-05'
-updated: '2026-12-09'
+updated: '2026-12-16'
 public:
 - independant
 - dirigeant
@@ -55,7 +55,7 @@ Pour une interdiction fondée sur une faute grave et caractérisée, le tribunal
 
 ## La publicité : le registre JustBan
 
-Tout jugement prononçant une interdiction est publié au Moniteur belge dans les quinze jours et inscrit dans le registre [JustBan](https://www.juridat.be). Ce registre est public et consultable gratuitement par n'importe qui — banques, partenaires, clients, employeurs potentiels — via une recherche par nom ou numéro de registre national. 
+Tout jugement prononçant une interdiction est publié au Moniteur belge dans les quinze jours et inscrit dans le registre [JustBan](https://justban.just.fgov.be). Ce registre est public et consultable gratuitement par n'importe qui — banques, partenaires, clients, employeurs potentiels — via une recherche par nom ou numéro de registre national. 
 
 Cette publicité a des conséquences concrètes sur votre réputation et votre capacité à entreprendre à nouveau. C'est l'une des raisons supplémentaires pour lesquelles il vaut mieux tout mettre en œuvre pour éviter l'interdiction dès le départ.
 
@@ -108,7 +108,7 @@ Une interdiction qui plane sur votre dossier, une réhabilitation que vous envis
 - [L'effacement automatique des dettes à la clôture](effacement.md)
 - [Reprendre une activité malgré l'interdiction de gérer](reprendre-activite.md)
 - [Appel d'une interdiction jugée par défaut : délai prolongé pour l'appelant à l'étranger (Cour constitutionnelle, 9 juillet 2026)](../actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
-- [Le registre JustBan](https://www.juridat.be)
+- [Le registre JustBan](https://justban.just.fgov.be)
 
 <!-- actualites:auto:start -->
 <div class="ifa-related" markdown>
