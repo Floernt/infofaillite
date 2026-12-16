@@ -72,7 +72,7 @@ Vos droits, vos obligations et les délais de la faillite, article par article. 
 
 <section class="ifa-about" aria-labelledby="about-titre">
 <div class="ifa-about__head">
-<h2 id="about-titre">La faillite en Belgique, en clair.</h2>
+<h2 id="about-titre">La faillite en Belgique&nbsp;: 3 conditions</h2>
 <div>
 <p>La faillite est la procédure par laquelle le tribunal de l'entreprise constate qu'une entreprise ne s'en sortira plus. Ce guide suit la loi, article par article : ce que doit faire le failli, ce que peut attendre le créancier, ce que fait le curateur, et dans quels délais.</p>
 <p>Une entreprise est en état de faillite lorsque trois conditions sont réunies en même temps.</p>
@@ -88,9 +88,9 @@ Vos droits, vos obligations et les délais de la faillite, article par article. 
 </article>
 <article class="ifa-panel" tabindex="0">
 <span class="ifa-panel__n" aria-hidden="true">2</span>
-<span class="ifa-panel__v" aria-hidden="true">Des paiements cessés</span>
+<span class="ifa-panel__v" aria-hidden="true">Des paiements qui ont cessé</span>
 <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M16 7.5A5 5 0 1 0 16 16.5"/><path d="M6 10.5h8M6 13.5h8"/><path d="M4 4l16 16"/></svg>
-<div class="ifa-panel__body"><h3>Des paiements cessés</h3><p>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</p>
+<div class="ifa-panel__body"><h3>Des paiements qui ont cessé</h3><p>Pas un retard ponctuel : l'entreprise ne paie plus ses créanciers, ou du moins les principaux.</p>
 <ul class="ifa-panel__signs"><li>Factures fournisseurs impayées depuis plusieurs mois</li><li>Loyers et salaires en retard</li><li>TVA et cotisations sociales en souffrance</li><li>Compte bancaire à découvert permanent</li></ul></div>
 </article>
 <article class="ifa-panel" tabindex="0">
