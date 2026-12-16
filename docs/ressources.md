@@ -28,23 +28,34 @@ Le [Moniteur belge](https://www.ejustice.just.fgov.be/cgi/welcome.pl) publie les
 
 ### JustBan — Registre des interdictions de gérer
 
-Le registre [JustBan](https://www.juridat.be) (accessible via juridat.be) vous permet de vérifier si une personne fait l'objet d'une interdiction de gérer. La consultation est gratuite. Les données sont conservées pendant trente ans après la fin de l'interdiction.
+Le registre [JustBan](https://justban.just.fgov.be) vous permet de vérifier si une personne fait l'objet d'une interdiction de gérer. La consultation demande de s'identifier avec sa carte d'identité électronique (eID) ou itsme.
 
 ---
 
 ## Tribunaux de l'entreprise
 
-Le tribunal de l'entreprise compétent est celui du centre des intérêts principaux du débiteur : en principe le siège pour une société, le lieu d'activité principal pour un indépendant en nom propre (article XX.12). Vous trouverez les coordonnées de l'ensemble des tribunaux sur [www.rechtbanken-tribunaux.be](https://www.rechtbanken-tribunaux.be).
+Le tribunal de l'entreprise compétent est celui du centre des intérêts principaux du débiteur : en principe le siège pour une société, le lieu d'activité principal pour un indépendant en nom propre (article XX.12). Vous trouverez les coordonnées de l'ensemble des tribunaux sur [le site des cours et tribunaux](https://www.tribunaux-rechtbanken.be/fr/tribunaux/tribunal-de-lentreprise).
 
-**Quelques tribunaux principaux :**
+**Greffes des tribunaux francophones et germanophone** (coordonnées vérifiées le 16 décembre 2026) :
 
-- **Bruxelles (francophone)** — Boulevard de l'Empereur 1, 1000 Bruxelles — +32 2 508 61 11
-- **Liège** — Quai Saint-Léonard 8, 4000 Liège — +32 4 220 61 11
-- **Charleroi** — Boulevard Audent 4, 6000 Charleroi — +32 71 63 21 11
-- **Mons** — Rue des Droits de l'Homme 1, 7000 Mons — +32 65 38 11 11
-- **Namur** — Place du Palais de Justice 5, 5000 Namur — +32 81 72 51 11
-- **Arlon** — Place Léopold 1, 6700 Arlon — +32 63 23 08 11
-- **Brabant wallon (Nivelles)** — Place Albert 1er 1, 1400 Nivelles — +32 67 89 41 11
+| Tribunal | Adresse du greffe | Téléphone | Courriel |
+|---|---|---|---|
+| [Bruxelles (francophone)](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-francophone-de-bruxelles/contact) | Boulevard de Waterloo 70, 1000 Bruxelles | 02&nbsp;682&nbsp;19&nbsp;95 (choix 3) | faillites.tefb@just.fgov.be |
+| [Brabant wallon (Nivelles)](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-du-brabant-wallon/contact) | Rue Clarisse 115, 1400 Nivelles | 02&nbsp;682&nbsp;07&nbsp;19 | role.tebw@just.fgov.be |
+| [Hainaut, division de Charleroi](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-du-hainaut-division-de-charleroi/contact) | Boulevard A. de Fontaine 10, 6000 Charleroi | 071&nbsp;23&nbsp;65&nbsp;24 | te.charleroi.greffe@just.fgov.be |
+| [Hainaut, division de Mons](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-du-hainaut-division-de-mons/contact) | Rue des Droits de l'Homme 1, 7000 Mons | 02&nbsp;682&nbsp;03&nbsp;19 | te.mons.greffe@just.fgov.be |
+| [Hainaut, division de Tournai](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-du-hainaut-division-de-tournai/contact) | Rue du Château 47, 7500 Tournai | 02&nbsp;682&nbsp;03&nbsp;01 | te.tournai.faillites@just.fgov.be |
+| [Liège, division de Liège](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-liege/contact) | Place Saint-Lambert 30, 4000 Liège | 02&nbsp;682&nbsp;07&nbsp;74 | liege.faillites.te@just.fgov.be |
+| [Liège, division de Huy](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-huy/contact) | Place Saint-Lambert 30, 4000 Liège (audiences : Quai d'Arona 4, 4500 Huy) | 02&nbsp;682&nbsp;07&nbsp;66 | huy.faillites.te@just.fgov.be |
+| [Liège, division de Verviers](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-verviers/contact) | Rue du Tribunal 4, 4800 Verviers | 02&nbsp;682&nbsp;03&nbsp;28 | verviers.greffe.te@just.fgov.be |
+| [Liège, division de Namur](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-namur/contact) | Rue Général Michel 10, 5000 Namur | 02&nbsp;682&nbsp;04&nbsp;27 | namur.faillites.te@just.fgov.be |
+| [Liège, division de Dinant](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-dinant/contact) | Rue Arthur Defoin 215B, 5500 Dinant | 02&nbsp;682&nbsp;18&nbsp;72 | dinant.greffe.te@just.fgov.be |
+| [Liège, division d'Arlon](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-arlon/contact) | Place Schalbert A, 6700 Arlon | 02&nbsp;682&nbsp;23&nbsp;43 | luxembourg.faillites.te@just.fgov.be |
+| [Liège, division de Marche-en-Famenne](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-marche-en-famenne/contact) | Place Schalbert A, 6700 Arlon (audiences : Rue Victor Libert 9, 6900 Marche-en-Famenne) | 02&nbsp;682&nbsp;19&nbsp;89 | luxembourg.faillites.te@just.fgov.be |
+| [Liège, division de Neufchâteau](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-neufchateau/contact) | Place Schalbert A, 6700 Arlon (audiences : Place Charles Bergh 7, 6840 Neufchâteau) | 02&nbsp;682&nbsp;08&nbsp;24 | luxembourg.faillites.te@just.fgov.be |
+| [Eupen](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-deupen/contact) | Rathausplatz 4, 4700 Eupen | 02&nbsp;682&nbsp;08&nbsp;45 | kanzlei-ugeupen@just.fgov.be |
+
+Pour les tribunaux néerlandophones, y compris celui de Bruxelles, consultez le même site. Avant de vous déplacer, vérifiez l'adresse et les heures d'ouverture sur la page du tribunal : plusieurs greffes ont déménagé en 2025.
 
 ---
 
@@ -52,23 +63,21 @@ Le tribunal de l'entreprise compétent est celui du centre des intérêts princi
 
 ### SPF Justice
 
-Le [SPF Justice](https://justice.belgium.be) publie des informations sur les procédures d'insolvabilité, les coordonnées des tribunaux et les textes légaux applicables. Contact général : info.justice@just.fgov.be.
+Le [SPF Justice](https://justice.belgium.be) publie des informations sur les procédures d'insolvabilité, les coordonnées des tribunaux et les textes légaux applicables. Contact général : info@just.fgov.be — 02 682 10 10.
 
 ### Caisse des Dépôts et Consignations (CDC)
 
-La [CDC](https://www.cdcdepot.be) conserve les fonds de la masse faillie déposés par le curateur et verse les dividendes aux créanciers après homologation de l'état de répartition. Si vous n'avez pas reçu votre dividende ou si vous avez perdu votre IBAN, contactez la CDC directement. Les fonds consignés sont conservés trente ans avant prescription.
+La [CDC](https://fin.belgium.be/fr/particuliers/autres-services/depots-consignations), service du SPF Finances, conserve les fonds de la faillite que le curateur y dépose. Elle n'est pas votre interlocuteur : c'est le curateur qui paie les créanciers, sur la base d'un état de répartition signé par le juge-commissaire (article XX.145).
 
-- Site : [www.cdcdepot.be](https://www.cdcdepot.be)
-- Tél. : +32 2 233 75 11
-- Email : cdcdepot@minfin.fed.be
+**Dividende non reçu, changement d'adresse ou de compte bancaire : contactez le curateur.** Ses coordonnées figurent dans le dossier de la faillite sur [REGSOL](https://www.regsol.be).
 
 ### ONSS — Office National de Sécurité Sociale
 
-L'[ONSS](https://www.onss.be) gère les cotisations sociales dues par les employeurs. En cas de faillite, l'ONSS déclare lui-même sa créance privilégiée. Contact : info@onss.fgov.be — +32 2 509 30 00.
+L'[ONSS](https://www.onss.be) gère les cotisations sociales dues par les employeurs. En cas de faillite, l'ONSS déclare lui-même sa créance privilégiée. Contact : 02 509 59 59 ou [formulaire en ligne](https://www.onss.be/contactez-nous).
 
 ### INASTI — Statut social des indépendants
 
-L'[INASTI](https://www.inasti.be) informe les indépendants sur leur statut social, notamment sur le droit passerelle en cas de faillite. Contact : info@rsvz-inasti.fgov.be — +32 2 546 42 11.
+L'[INASTI](https://www.inasti.be) informe les indépendants sur leur statut social, notamment sur le droit passerelle en cas de faillite. Contact : info@rsvz-inasti.fgov.be — 0800 12 018 (gratuit) ou +32 2 546 42 11 depuis l'étranger.
 
 ---
 
@@ -76,11 +85,11 @@ L'[INASTI](https://www.inasti.be) informe les indépendants sur leur statut soci
 
 ### Fonds de Fermeture des Entreprises (FFE)
 
-Le FFE intervient rapidement pour payer aux travailleurs licenciés leurs arriérés de salaire (jusqu'à trois mois), leurs indemnités de préavis, leurs pécules de vacances et leurs indemnités de licenciement — sans attendre la clôture de la faillite. Introduisez votre demande dès que possible.
+Le FFE, géré par l'ONEM, paie aux travailleurs licenciés, dans certaines limites, leurs arriérés de salaire, leur pécule de vacances et leurs indemnités de rupture, sans attendre la clôture de la faillite. Pour la plupart de ces montants, il n'intervient qu'après l'acceptation de votre créance par le curateur.
 
-- Site : [www.fermeture.belgium.be](https://www.fermeture.belgium.be)
-- Email : info.fermeture@rva.be
-- Tél. : +32 2 515 44 44
+- Site : [www.onem.be/ffe](https://www.onem.be/ffe)
+- Tél. : 02 513 77 56 (uniquement pour les fermetures d'entreprises)
+- Adresse : Boulevard de l'Empereur 7, 1000 Bruxelles (visites sur rendez-vous)
 
 ### ONEM — Allocations de chômage
 
@@ -132,9 +141,9 @@ Pour une situation complexe — contestation de créance, action en responsabili
 
 ## Textes légaux de référence
 
-- **Livre XX du Code de droit économique** (articles XX.1 à XX.241) — texte applicable à la faillite, accessible sur [www.ejustice.just.fgov.be](https://www.ejustice.just.fgov.be)
+- **Livre XX du Code de droit économique** (articles XX.1 à XX.243) — texte applicable à la faillite, accessible sur [www.ejustice.just.fgov.be](https://www.ejustice.just.fgov.be)
 - **Loi du 7 juin 2023** (M.B. 7 juillet 2023) — dernière réforme de fond du Livre XX, applicable aux procédures ouvertes depuis le 1er septembre 2023
-- **Arrêté royal du 26 avril 2018** — barème des honoraires des curateurs
+- **Arrêté royal du 26 avril 2018** — règles et barèmes des honoraires et frais des curateurs
 - **Code judiciaire, articles 1408-1412** — liste des biens insaisissables
 - **Code judiciaire, article 1409** — quotités insaisissables des revenus ; les montants sont indexés chaque année et publiés par le **SPF Justice** ([justice.belgium.be](https://justice.belgium.be))
 - **Loi du 4 mai 2023** — encadrement du recouvrement amiable des dettes du consommateur (gratuité du premier rappel, plafonnement des frais)
