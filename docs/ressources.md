@@ -87,6 +87,8 @@ L'[INASTI](https://www.inasti.be) informe les indépendants sur leur statut soci
 
 Le FFE, géré par l'ONEM, paie aux travailleurs licenciés, dans certaines limites, leurs arriérés de salaire, leur pécule de vacances et leurs indemnités de rupture, sans attendre la clôture de la faillite. Pour la plupart de ces montants, il n'intervient qu'après l'acceptation de votre créance par le curateur.
 
+Plafonds, conditions, formulaire F1 et délais : voir [les droits du travailleur licencié et le Fonds de fermeture](creanciers/fonds-de-fermeture-des-entreprises.md).
+
 - Site : [www.onem.be/ffe](https://www.onem.be/ffe)
 - Tél. : 02 513 77 56 (uniquement pour les fermetures d'entreprises)
 - Adresse : Boulevard de l'Empereur 7, 1000 Bruxelles (visites sur rendez-vous)
@@ -156,6 +158,7 @@ Pour une situation complexe — contestation de créance, action en responsabili
 - [Comprendre la faillite : définition et conditions](comprendre/definition-faillite.md)
 - [Les acteurs de la faillite : curateur et juge-commissaire](comprendre/acteurs.md)
 - [Déclarer votre créance dans les trente jours](creanciers/declarer-creance.md)
+- [Travailleur licencié : ce que paie le Fonds de fermeture](creanciers/fonds-de-fermeture-des-entreprises.md)
 - [Reprendre une activité professionnelle après votre faillite](faillis/reprendre-activite.md)
 - [Les dettes avant la faillite : intérêts, frais de recouvrement et saisies](comprendre/dettes-avant-faillite.md)
 - [Les délais importants à ne pas manquer](delais.md)

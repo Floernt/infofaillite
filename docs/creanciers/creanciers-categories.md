@@ -23,12 +23,12 @@ Pour le reste — arriérés de salaire antérieurs, pécule de vacances, indemn
 
 ### Le Fonds de Fermeture des Entreprises (FFE)
 
-Le mécanisme le plus important pour les travailleurs est le Fonds de Fermeture des Entreprises. Le FFE paie rapidement les arriérés de salaire (jusqu'à trois mois), les indemnités de préavis, les pécules de vacances et les indemnités de licenciement — sans attendre la clôture de la faillite. Le délai de paiement est généralement de deux à quatre mois après la demande.
+Le mécanisme le plus important pour les travailleurs est le Fonds de Fermeture des Entreprises. Le FFE paie les arriérés de salaire, la prime de fin d'année, le pécule de vacances et l'indemnité de rupture, dans la limite d'un plafond global de 30 500 euros bruts pour les fermetures depuis le 1er juillet 2022. Il n'attend pas la clôture de la faillite : il doit payer dans les trois mois à compter de la décision de son comité de gestion et du dossier complet du travailleur.
 
-Pour bénéficier de cette intervention, le travailleur doit introduire sa demande directement auprès du FFE ([onem.be/ffe](https://www.onem.be/ffe) ; voir aussi [notre page sur le Fonds de fermeture](fonds-de-fermeture-des-entreprises.md)), en parallèle de sa déclaration de créance auprès du curateur. Une fois qu'il a payé, le FFE se subroge dans les droits du travailleur et devient lui-même créancier de la masse pour les montants avancés.
+Le travailleur déclare d'abord sa créance dans la faillite, puis introduit une demande distincte auprès du FFE (formulaire F1) une fois cette créance acceptée par le curateur. Les plafonds, les conditions et les délais sont détaillés dans [notre page sur le Fonds de fermeture](fonds-de-fermeture-des-entreprises.md). Une fois qu'il a payé, le FFE se subroge dans les droits du travailleur et devient lui-même créancier dans la faillite pour les montants avancés.
 
 !!! tip "Conseil pour les travailleurs"
-    Introduisez votre demande auprès du FFE dès que possible après le jugement de faillite — n'attendez pas la clôture. Le FFE est votre principal filet de sécurité et son intervention est rapide par rapport aux délais habituels de la procédure de faillite.
+    Déclarez votre créance sans attendre, suivez son acceptation sur REGSOL, puis envoyez aussitôt le formulaire F1 au FFE. N'attendez pas la clôture de la faillite : le Fonds paie bien avant.
 
 ---
 

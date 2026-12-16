@@ -74,7 +74,7 @@ creanciers-publics:
 
 travailleurs:
   label: Travailleurs et Fonds de fermeture
-  pages: [creanciers/creanciers-categories.md]
+  pages: [creanciers/creanciers-categories.md, creanciers/fonds-de-fermeture-des-entreprises.md]
 
 compensation:
   label: Compensation

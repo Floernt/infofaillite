@@ -218,7 +218,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 - **BCE** — Banque-Carrefour des Entreprises (numéro d'identification d'entreprise)
 - **CDC** — Caisse des Dépôts et Consignations
 - **CDE** — Code de droit économique (Livre XX = faillite)
-- **FFE** — Fonds de Fermeture des Entreprises
+- **FFE** — [Fonds de fermeture des entreprises](creanciers/fonds-de-fermeture-des-entreprises.md)
 - **IBAN** — International Bank Account Number (coordonnées bancaires pour le paiement du dividende)
 - **ONSS** — Office National de Sécurité Sociale
 - **PV** — Procès-verbal
