@@ -66,7 +66,7 @@ Pendant que les créances sont vérifiées, le curateur vend les actifs de la ma
 
 ### 4. Recevoir votre dividende à la clôture
 
-La Caisse des Dépôts et Consignations vous verse votre dividende après l'homologation de l'état de répartition. Le montant dépend de votre rang de priorité et de l'actif disponible après déduction des frais de procédure. Pour comprendre comment est calculé votre dividende et dans quel délai vous serez payé, lisez [le paiement des dividendes aux créanciers](paiement-dividendes.md).
+Le curateur vous paie votre dividende après l'homologation de l'état de répartition, par l'intermédiaire de la Caisse des Dépôts et Consignations. Le montant dépend de votre rang de priorité et de l'actif disponible après déduction des frais de procédure. Pour comprendre comment est calculé votre dividende et dans quel délai vous serez payé, lisez [le paiement des dividendes aux créanciers](paiement-dividendes.md).
 
 ---
 

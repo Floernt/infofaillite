@@ -59,9 +59,9 @@ Pour les créanciers chirographaires, la formule est la suivante : dividende = (
 
 Le curateur dépose les fonds encaissés à la Caisse des Dépôts et Consignations (CDC) au fur et à mesure des réalisations, dans le délai d'un mois après chaque encaissement.
 
-À la fin de la liquidation, le curateur établit l'état de répartition : un document listant l'actif disponible, les frais déduits et le dividende attribué à chaque créancier admis. Il le dépose au greffe du tribunal, où il est consultable, et le publie sur REGSOL. Le tribunal homologue ensuite l'état de répartition par jugement, ce qui constitue l'ordre de paiement définitif adressé à la CDC.
+À la fin de la liquidation, le curateur établit l'état de répartition : un document listant l'actif disponible, les frais déduits et le dividende attribué à chaque créancier admis. Il le dépose au greffe du tribunal, où il est consultable, et le publie sur REGSOL. Le tribunal homologue ensuite l'état de répartition par jugement.
 
-La CDC vous verse votre dividende dans un à trois mois suivant le jugement d'homologation, par virement sur l'IBAN que vous avez communiqué lors de votre déclaration de créance. Si vous n'avez pas fourni d'IBAN ou si le virement échoue, la CDC vous adressera un chèque ou conservera les fonds en consignation jusqu'à ce que vous les réclamiez. Les fonds consignés sont conservés trente ans avant d'être prescrits au profit de l'État.
+C'est le curateur qui paie les créanciers, au vu d'un état de répartition signé par le juge-commissaire (article XX.145). Il encode les paiements sur REGSOL et la CDC exécute les virements, en général dans un à trois mois suivant le jugement d'homologation, sur l'IBAN que vous avez communiqué lors de votre déclaration de créance. Les sommes qui n'ont pas pu être réparties à la clôture, par exemple faute d'IBAN valable, sont versées à la CDC au profit des créanciers concernés.
 
 !!! tip "Vérifiez que votre IBAN est enregistré sur REGSOL"
     Si vous avez changé de compte bancaire depuis votre déclaration de créance, mettez à jour vos coordonnées sur REGSOL ou contactez le curateur. Un IBAN incorrect retarde le paiement et peut conduire à une consignation des fonds.
@@ -70,7 +70,7 @@ La CDC vous verse votre dividende dans un à trois mois suivant le jugement d'ho
 
 ## Après réception du dividende
 
-Le solde de votre créance non recouvré constitue une perte définitivement irrécouvrable. Cette perte est déductible fiscalement sous certaines conditions — consultez votre comptable pour la comptabilisation, la déduction fiscale et la rectification éventuelle de la TVA sur les créances irrécouvrables (note de crédit). La CDC vous remettra une attestation de paiement à conserver comme justificatif fiscal.
+Le solde de votre créance non recouvré constitue une perte définitivement irrécouvrable. Cette perte est déductible fiscalement sous certaines conditions — consultez votre comptable pour la comptabilisation, la déduction fiscale et la rectification éventuelle de la TVA sur les créances irrécouvrables (note de crédit). Conservez la preuve du paiement et, au besoin, demandez au curateur un justificatif.
 
 ---
 
@@ -80,7 +80,7 @@ Le solde de votre créance non recouvré constitue une perte définitivement irr
 
 **Puis-je céder ma créance avant d'être payé ?** Oui, par cession de créance. Mais les fonds spécialisés qui rachètent des créances en faillite proposent généralement des prix très bas — entre 1 et 5 % de la valeur nominale. Cette option n'est pertinente que si vous avez un besoin urgent de trésorerie.
 
-**La CDC ne me trouve pas et n'arrive pas à me payer. Que faire ?** Contactez la CDC directement ([www.cdcdepot.be](https://www.cdcdepot.be)) en justifiant votre identité et en fournissant votre IBAN à jour. Les fonds vous sont dus sans délai de prescription pendant trente ans.
+**Je n'ai pas reçu mon dividende. Que faire ?** Contactez le curateur, et non la CDC : c'est lui qui établit les paiements et qui peut corriger votre numéro de compte sur REGSOL. Communiquez-lui votre IBAN à jour et la référence de votre créance. N'attendez pas : après un certain délai légal, les sommes jamais réclamées reviennent au Trésor.
 
 **Puis-je contester l'état de répartition ?** Vous pouvez présenter vos observations au tribunal avant l'homologation, notamment sur les honoraires du curateur ou sur le rang attribué à certains créanciers. Une fois l'homologation prononcée, un appel reste possible dans le mois qui suit, mais les chances de succès sont limitées si l'état de répartition respecte les règles légales.
 
@@ -93,4 +93,4 @@ Le solde de votre créance non recouvré constitue une perte définitivement irr
 - [Vos droits dans la procédure de faillite](droits-specifiques.md)
 - [Les droits des créanciers selon leur catégorie](creanciers-categories.md)
 - [Les délais importants à ne pas manquer](../delais.md)
-- [CDC — Caisse des Dépôts et Consignations](https://www.cdcdepot.be)
+- [Caisse des Dépôts et Consignations, SPF Finances](https://fin.belgium.be/fr/particuliers/autres-services/depots-consignations)

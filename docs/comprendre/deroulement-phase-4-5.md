@@ -94,7 +94,7 @@ Dans les deux cas, le jugement de clôture constate la fin de la procédure, pro
 | Rapport annuel | Chaque année | Curateur |
 | Taxation honoraires | Après liquidation | Tribunal |
 | Homologation répartition | Après taxation | Tribunal |
-| Paiement dividendes (CDC) | 1-3 mois après homologation | CDC |
+| Paiement des dividendes (via la CDC) | 1-3 mois après homologation | Curateur |
 | Clôture insuffisance d'actif | 6-12 mois | Tribunal |
 | Clôture après liquidation | 1-4 ans | Tribunal |
 

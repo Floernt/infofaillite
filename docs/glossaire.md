@@ -32,7 +32,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 ## C
 
-**Caisse des Dépôts et Consignations (CDC)** — Organisme public fédéral qui conserve les fonds encaissés par le curateur pendant la liquidation et verse les dividendes aux créanciers après homologation de l'état de répartition par le tribunal.
+**Caisse des Dépôts et Consignations (CDC)** — Organisme public fédéral qui conserve les fonds encaissés par le curateur pendant la liquidation et exécute les paiements que celui-ci établit. Pour toute question sur un dividende, l'interlocuteur est le curateur.
 
 **Caution / Sûreté personnelle** — Personne (physique ou morale) qui s'est engagée à payer les dettes du failli si ce dernier ne les paie pas. La caution ne bénéficie pas de l'effacement des dettes accordé au failli : les créanciers peuvent continuer à la poursuivre après la clôture. Trois mécanismes peuvent néanmoins la libérer : l'effacement du failli, qui profite à son conjoint ou cohabitant légal personnellement coobligé à une dette contractée pendant le mariage ou la cohabitation légale (article XX.174) ; la décharge de la caution consommateur que le créancier n'a pas énoncée, avec ses nom, prénom et adresse, dans sa déclaration de créance ou au plus tard dans les trois mois du jugement déclaratif (article XX.156, alinéa 3 ; pour une sûreté constituée avant 2026, la caution à titre gratuit) ; et la décharge de la caution consommateur dont l'engagement est manifestement disproportionné à ses biens et revenus à l'ouverture de la procédure (article XX.176 ; pour une sûreté constituée avant 2026, la caution à titre gratuit). Voir [les sûretés et cautions dans la faillite](creanciers/suretes-cautions.md#decharge-caution-consommateur).
 
@@ -78,7 +78,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 **Excusabilité** — Mécanisme de la loi du 8 août 1997 sur les faillites par lequel le tribunal libérait le failli personne physique, malheureux et de bonne foi, du solde de ses dettes. Remplacée par l'[effacement](../faillis/effacement.md) pour les faillites ouvertes depuis le 1er mai 2018 : voir [l'excusabilité du failli](../faillis/excusabilite-du-failli.md).
 
-**État de répartition** — Document établi par le curateur à la fin de la liquidation, listant l'actif disponible, les frais déduits et le dividende attribué à chaque créancier admis. Il est déposé au greffe et homologué par le tribunal, qui donne ainsi l'ordre de paiement à la CDC.
+**État de répartition** — Document établi par le curateur à la fin de la liquidation, listant l'actif disponible, les frais déduits et le dividende attribué à chaque créancier admis. Il est déposé au greffe et homologué par le tribunal. Le curateur paie les créanciers sur cette base.
 
 ---
 
@@ -124,7 +124,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 **Juge-commissaire** — Juge du tribunal de l'entreprise, en pratique un juge consulaire (juge non professionnel issu du monde de l'entreprise), désigné dans le jugement de faillite (article XX.104) pour surveiller l'avancement de la procédure, autoriser certains actes du curateur (ventes d'immeubles, continuations d'activité), trancher les litiges simples et protéger les droits des créanciers et du failli.
 
-**JustBan** — Registre public des interdictions de gérer, accessible sur [juridat.be](https://www.juridat.be). Les données sont conservées trente ans après la fin de l'interdiction.
+**JustBan** — Registre public des interdictions de gérer, accessible sur [justban.just.fgov.be](https://justban.just.fgov.be). Les données sont conservées trente ans après la fin de l'interdiction.
 
 **Jugement déclaratif** — Jugement du tribunal de l'entreprise constatant l'état de faillite du débiteur, désignant le curateur et le juge-commissaire, et ordonnant le dessaisissement. C'est le point de départ de tous les délais de la procédure.
 
