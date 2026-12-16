@@ -61,6 +61,8 @@ Trois réflexes résument la démarche : identifier qui était en faillite et à
 - [La clôture de la faillite](../comprendre/cloture.md)
 - [La vérification des créances, la liquidation et la clôture](../comprendre/deroulement-phase-4-5.md)
 - [Les dettes avant la faillite : intérêts, frais et saisies](../comprendre/dettes-avant-faillite.md)
+- [Saisie conservatoire en Belgique : comment geler les biens de votre débiteur ?](../creanciers/saisie-conservatoire.md)
+- [Prescription d'une dette en Belgique : quels délais, et que change la faillite ?](../creanciers/prescription-dette.md)
 
 ## Sur le même thème
 

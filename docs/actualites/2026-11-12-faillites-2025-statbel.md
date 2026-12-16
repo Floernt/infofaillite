@@ -67,6 +67,7 @@ Pour un créancier, la très grande majorité des entreprises faillies sont de t
 
 - [Qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.md)
 - [Les droits des créanciers selon leur catégorie](../creanciers/creanciers-categories.md)
+- [Le Fonds de fermeture des entreprises : ce qu'il paie au travailleur en cas de faillite](../creanciers/fonds-de-fermeture-des-entreprises.md)
 
 ## Sur le même thème
 
