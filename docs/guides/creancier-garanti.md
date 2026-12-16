@@ -7,7 +7,7 @@ keywords: créancier hypothécaire faillite, gage fonds de commerce faillite, pr
 public:
 - creancier
 draft: true
-updated: '2026-11-30'
+updated: '2026-12-16'
 ---
 # Créancier garanti : hypothèque, gage, privilège, en six étapes
 

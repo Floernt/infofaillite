@@ -5,7 +5,7 @@ keywords: créancier salarié faillite, bailleur commercial faillite, banque hyp
   faillite, fournisseur chirographaire faillite, ONSS privilège faillite, administration
   fiscale faillite
 published: '2026-03-06'
-updated: '2026-12-06'
+updated: '2026-12-16'
 ---
 # Les droits des créanciers selon leur catégorie
 

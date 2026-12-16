@@ -6,16 +6,22 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-15'
+updated: '2026-12-16'
 hero:
   kicker: Questions fréquentes
-  lede: "Des réponses courtes et sourcées, classées dans l'ordre de la procédure, à filtrer selon que vous êtes indépendant, dirigeant, créancier ou travailleur."
+  lede: Des réponses courtes et sourcées, classées dans l'ordre de la procédure, à
+    filtrer selon que vous êtes indépendant, dirigeant, créancier ou travailleur.
   actions:
-    - {label: "Poser ma question", href: "/contact/", primary: true}
+  - label: Poser ma question
+    href: /contact/
+    primary: true
   facts:
-    - {count: faq, label: "questions et réponses"}
-    - {value: "4 profils", label: "indépendant, dirigeant, créancier, travailleur"}
-    - {value: "Livre XX", label: "articles cités pour chaque réponse"}
+  - count: faq
+    label: questions et réponses
+  - value: 4 profils
+    label: indépendant, dirigeant, créancier, travailleur
+  - value: Livre XX
+    label: articles cités pour chaque réponse
 ---
 # Questions fréquentes sur la faillite
 

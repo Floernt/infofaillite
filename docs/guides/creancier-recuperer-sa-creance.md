@@ -7,7 +7,7 @@ keywords: créancier faillite étapes, que faire client en faillite, déclarer c
 public:
 - creancier
 draft: true
-updated: '2026-11-30'
+updated: '2026-12-16'
 ---
 # Créancier : récupérer votre créance en sept étapes
 
