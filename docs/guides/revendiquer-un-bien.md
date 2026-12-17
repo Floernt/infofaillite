@@ -7,7 +7,7 @@ keywords: revendiquer un bien faillite, revendication curateur, réserve de prop
 public:
 - creancier
 draft: true
-updated: '2026-11-30'
+updated: '2026-12-17'
 ---
 # Revendiquer un bien chez le failli en cinq étapes
 
@@ -20,7 +20,7 @@ La rubrique [Je suis créancier](../creanciers/README.md) et la page sur [le des
 
 ## Avant de commencer : de quelle situation s'agit-il ? { #avant }
 
-Ce guide vise le propriétaire d'un bien que le failli détient sans en être propriétaire. Les cas les plus fréquents sont la vente avec clause de réserve de propriété, lorsque le prix n'a pas été payé, le matériel en leasing, le bien loué, et les marchandises en dépôt ou en consignation. Il ne vise pas le créancier qui dispose seulement d'une garantie sur un bien du failli, comme un gage, une hypothèque ou un privilège : ce créancier n'a pas de bien à reprendre, il a un rang sur le prix de vente. Voyez [les sûretés et cautions dans la faillite](../creanciers/suretes-cautions.md).
+Ce guide vise le propriétaire d'un bien que le failli détient sans en être propriétaire. Les cas les plus fréquents sont la vente avec clause de réserve de propriété, lorsque le prix n'a pas été payé, le matériel en leasing, le bien loué, et les marchandises en dépôt ou en consignation. Il ne vise pas le créancier qui dispose seulement d'une garantie sur un bien du failli, comme un gage, une hypothèque ou un privilège : ce créancier n'a pas de bien à reprendre, il a un rang sur le prix de vente. Voyez [les sûretés et cautions dans la faillite](../creanciers/suretes-cautions.md). Si vous faisiez construire votre logement par un promoteur ou un entrepreneur désormais en faillite, ce qui est déjà bâti vous appartient sans revendication : voyez [la loi Breyne face à la faillite du promoteur](../creanciers/loi-breyne-faillite.md).
 
 Un exemple simplifié et fictif accompagne le guide. Un fournisseur d'équipement de cuisine a livré le 3 février trois machines professionnelles à un restaurant, pour 9 000 euros. Ses conditions générales contiennent une clause de réserve de propriété, et la facture n'a pas été payée. Le jugement du 10 mars déclare la faillite du restaurant, fixe la date limite de déclaration des créances au 9 avril et le dépôt du premier procès-verbal de vérification au 30 avril.
 

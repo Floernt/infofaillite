@@ -4,7 +4,7 @@ description: Comment déclarer votre créance dans une faillite - Délai de 30 j
 keywords: déclarer créance faillite, délai 30 jours belgique, REGSOL créance, formulaire
   déclaration créance faillite, procédure déclaration faillite
 published: '2026-03-05'
-updated: '2026-12-16'
+updated: '2026-12-17'
 ---
 # Déclarer votre créance dans les trente jours
 
@@ -60,7 +60,7 @@ Votre déclaration doit être complète dès l'envoi initial. Vous ne pourrez pa
 
 ## Les cas particuliers de déclaration
 
-**Créance conditionnelle :** si votre créance dépend d'un événement futur incertain (garantie de parfait achèvement, indemnité dont le montant n'est pas encore fixé), déclarez-la en mentionnant son caractère conditionnel, en estimant le montant et en décrivant précisément la condition. Le curateur la mettra en réserve jusqu'à la réalisation de la condition.
+**Créance conditionnelle :** si votre créance dépend d'un événement futur incertain (garantie de parfait achèvement, indemnité dont le montant n'est pas encore fixé), déclarez-la en mentionnant son caractère conditionnel, en estimant le montant et en décrivant précisément la condition. Le curateur la mettra en réserve jusqu'à la réalisation de la condition. Si vous achetiez un logement sur plan ou faisiez construire, déclarez aussi le surcoût et le retard non couverts par la garantie légale : voyez [la loi Breyne en cas de faillite du promoteur](loi-breyne-faillite.md).
 
 **Créance à terme :** si l'échéance est postérieure au jugement (mensualités de loyer futures, échéances d'un prêt à venir), la faillite entraîne la déchéance du terme — la créance devient immédiatement exigible dans son intégralité. Déclarez le montant total et joignez le contrat.
 
