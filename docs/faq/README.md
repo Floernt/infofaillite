@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-16'
+updated: '2026-12-17'
 hero:
   kicker: Questions fréquentes
   lede: Des réponses courtes et sourcées, classées dans l'ordre de la procédure, à
@@ -1380,6 +1380,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Oui, par une saisie conservatoire, si la situation requiert célérité et si la créance est certaine, exigible et chiffrable au moins provisoirement (articles 1413 et 1415 du Code judiciaire). L'autorisation se demande par requête au juge des saisies, qui statue dans les huit jours. La saisie-arrêt sur compte bancaire peut aussi être pratiquée par huissier sur la base d'un titre authentique ou privé (article 1445). Elle vaut trois ans. Si le débiteur fait faillite avant le paiement, elle est suspendue (article XX.120 du CDE) et ne donne aucune priorité."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#loi-breyne-faillite-promoteur",
+      "name": "Le promoteur ou l'entrepreneur qui construit ma maison fait faillite : que reste-t-il de mon achat ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si le contrat relève de la loi Breyne (vente sur plan, clé sur porte), le terrain et tout ce qui est déjà incorporé au chantier vous appartiennent (articles 4 et 5 de la loi du 9 juillet 1971) : le curateur ne peut pas les vendre. Vous n'avez pu payer qu'un acompte de 5 % et des tranches plafonnées au coût des travaux exécutés (article 10). Le surcoût pour terminer se récupère sur le cautionnement de 5 % (entreprise agréée) ou sur la garantie d'achèvement (entreprise non agréée), puis le solde se déclare dans la faillite. Vous pouvez mettre le curateur en demeure de dire dans les quinze jours s'il poursuit le contrat (article XX.139 du CDE)."
       }
     },
     {

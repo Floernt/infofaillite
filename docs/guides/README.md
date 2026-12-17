@@ -8,7 +8,7 @@ public:
 - dirigeant
 - creancier
 published: '2026-11-12'
-updated: '2026-12-15'
+updated: '2026-12-16'
 hero:
   kicker: Guides
   lede: 'Une procédure, déroulée dans l''ordre où vous la vivrez : ce qui se passe,

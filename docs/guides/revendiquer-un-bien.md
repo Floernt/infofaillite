@@ -7,7 +7,7 @@ keywords: revendiquer un bien faillite, revendication curateur, réserve de prop
 public:
 - creancier
 draft: true
-updated: '2026-11-30'
+updated: '2026-12-17'
 ---
 # Revendiquer un bien chez le failli en cinq étapes
 
