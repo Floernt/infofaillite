@@ -551,6 +551,15 @@ Oui, par une saisie conservatoire, si la situation requiert célérité et si la
 
 </details>
 
+<details class="ifa-faq" id="loi-breyne-faillite-promoteur" data-profils="creancier" markdown>
+<summary>Le promoteur ou l'entrepreneur qui construit ma maison fait faillite : que reste-t-il de mon achat ?</summary>
+
+Si le contrat relève de la loi Breyne (vente sur plan, clé sur porte), le terrain et tout ce qui est déjà incorporé au chantier vous appartiennent (articles 4 et 5 de la loi du 9 juillet 1971) : le curateur ne peut pas les vendre. Vous n'avez pu payer qu'un acompte de 5 % et des tranches plafonnées au coût des travaux exécutés (article 10). Le surcoût pour terminer se récupère sur le cautionnement de 5 % (entreprise agréée) ou sur la garantie d'achèvement (entreprise non agréée), puis le solde se déclare dans la faillite. Vous pouvez mettre le curateur en demeure de dire dans les quinze jours s'il poursuit le contrat (article XX.139 du CDE).
+
+[Pour aller plus loin : la loi Breyne face à la faillite du promoteur](../creanciers/loi-breyne-faillite.md){ .ifa-more }
+
+</details>
+
 <details class="ifa-faq" id="creance-hypothecaire-declaration" data-profils="creancier" markdown>
 <summary>Ma créance est garantie par une hypothèque : dois-je quand même la déclarer ?</summary>
 

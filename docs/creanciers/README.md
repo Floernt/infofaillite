@@ -45,6 +45,7 @@ Votre client, locataire ou partenaire commercial a été déclaré en faillite ?
 [**Saisie conservatoire** Bloquer les biens ou les comptes du débiteur avant le jugement, et ce qu'il en reste en faillite.](saisie-conservatoire.md){ .ifa-subtile }
 [**Vérifier une faillite** BCE, Moniteur belge et Regsol : savoir si votre débiteur est en faillite.](savoir-si-une-entreprise-est-en-faillite.md){ .ifa-subtile }
 [**Fonds de fermeture** Ce que le FFE paie aux travailleurs, plafonds et démarches.](fonds-de-fermeture-des-entreprises.md){ .ifa-subtile }
+[**Promoteur en faillite (loi Breyne)** Maison sur plan ou clé sur porte : propriété, cautionnement de 5 %, garantie d'achèvement et curateur.](loi-breyne-faillite.md){ .ifa-subtile }
 </div>
 
 ---

@@ -90,6 +90,7 @@ nav = [
     { "Prescription d'une dette" = "creanciers/prescription-dette.md" },
     { "Vérifier une faillite" = "creanciers/savoir-si-une-entreprise-est-en-faillite.md" },
     { "Fonds de fermeture" = "creanciers/fonds-de-fermeture-des-entreprises.md" },
+    { "Promoteur en faillite (loi Breyne)" = "creanciers/loi-breyne-faillite.md" },
   ] },
   { "Comprendre la procédure" = [
     "comprendre/README.md",
