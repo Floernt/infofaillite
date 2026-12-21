@@ -2376,3 +2376,14 @@ html { font-size: 100%; }
 }
 @media (max-width: 1199px) { .md-sidebar--primary[hidden] { display: none !important; } }
 @media (max-width: 1199px) { body:has(.md-sidebar--primary[hidden]) .md-overlay { display: none !important; } }
+
+/* 21/12/2026 : retours Florian. Mode sombre : paragraphes d'introduction lisibles (gris foncé sur bleu nuit avant). */
+[data-md-color-scheme="slate"] .md-content__inner > p:first-of-type,
+[data-md-color-scheme="slate"] .md-content .md-content__inner:has(> .ifa-note) > p:first-of-type,
+[data-md-color-scheme="slate"] .md-content .md-content__inner:has(> .ifa-tiles) > p:first-of-type { color: #d6dcea !important; }
+[data-md-color-scheme="slate"] .md-content__inner > h2 + p, [data-md-color-scheme="slate"] .md-content__inner > h2 + p strong { color: #e4e9f3; }
+/* Bouton d'envoi : l'attribut hidden doit l'emporter sur le display du bouton (il restait sur « Envoi… »). */
+.md-typeset .ifa-cp__submit[hidden], .ifa-contact__form .ifa-pill[hidden] { display: none !important; }
+/* Erreur de formulaire bien visible */
+.ifa-contact__erreur:not([hidden]), .md-typeset .ifa-cp .ifa-contact__erreur:not([hidden]) { display: block; padding: .85rem 1rem; border-radius: 12px; background: #fde8e8; color: #8a1212; border: 2px solid #d93025; font-size: .95rem; font-weight: 700; line-height: 1.4; }
+.ifa-contact [aria-invalid="true"], .ifa-cp [aria-invalid="true"] { outline: 2px solid #d93025; outline-offset: 2px; border-color: #d93025; }
