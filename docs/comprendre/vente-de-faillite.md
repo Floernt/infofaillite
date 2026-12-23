@@ -1,12 +1,12 @@
 ---
 title: 'Vente de faillite en Belgique : où et comment acheter'
-description: 'Vente de faillite en Belgique : où trouver les enchères, qui vend (le curateur),
-  frais et TVA, biens vendus dans l''état, immeubles et reprise.'
+description: 'Vente de faillite en Belgique : où trouver les enchères, qui vend (le
+  curateur), frais et TVA, biens vendus dans l''état, immeubles et reprise.'
 keywords: vente faillite belgique, vente de faillite, enchère faillite belgique, vente
-  aux enchères faillite, vente publique faillite, acheter dans une faillite, lots de
-  faillite, immeuble de faillite, racheter une entreprise en faillite
+  aux enchères faillite, vente publique faillite, acheter dans une faillite, lots
+  de faillite, immeuble de faillite, racheter une entreprise en faillite
 published: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-23'
 ---
 # Vente de faillite en Belgique : où et comment acheter ?
 

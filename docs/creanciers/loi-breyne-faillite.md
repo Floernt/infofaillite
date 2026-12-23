@@ -1,6 +1,7 @@
 ---
 title: 'Loi Breyne et faillite du promoteur : que faire ?'
-description: "Faillite du promoteur ou de l'entrepreneur : ce que la loi Breyne protège, cautionnement de 5 %, garantie d'achèvement, curateur et étapes."
+description: 'Faillite du promoteur ou de l''entrepreneur : ce que la loi Breyne protège,
+  cautionnement de 5 %, garantie d''achèvement, curateur et étapes.'
 keywords: loi breyne, loi breyne faillite, faillite promoteur immobilier, faillite
   entrepreneur construction, entrepreneur en faillite chantier, garantie d'achèvement,
   cautionnement loi breyne, caution 5 % loi breyne, achat sur plan faillite, maison
@@ -8,7 +9,7 @@ keywords: loi breyne, loi breyne faillite, faillite promoteur immobilier, failli
 published: '2026-12-17'
 public:
 - creancier
-updated: '2026-12-17'
+updated: '2026-12-23'
 ---
 # Loi Breyne : que faire si le promoteur ou l'entrepreneur fait faillite ?
 
