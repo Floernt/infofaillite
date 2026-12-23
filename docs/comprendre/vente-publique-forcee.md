@@ -109,7 +109,7 @@ Pour le créancier, une saisie ne donne donc pas de priorité dans la faillite. 
 
 ## Quels frais paie l'acheteur ? { #frais }
 
-**Un pourcentage du prix, dégressif, qui comprend les droits d'enregistrement.** Le notaire doit annoncer ce montant avant l'ouverture des enchères (article 1585). Voici des tranches relevées dans un cahier des charges Biddit établi en Wallonie en avril 2026, sur la base d'un droit d'enregistrement de 12,5 %. Le barème de votre vente figure dans son propre cahier des charges.
+**Un pourcentage du prix, dégressif, qui comprend les droits d'enregistrement.** Le notaire doit annoncer ce montant avant l'ouverture des enchères (article 1585). Voici des tranches relevées dans un cahier des charges Biddit établi en Wallonie en avril 2026 pour une vente volontaire, sur la base d'un droit d'enregistrement de 12,5 %. Elles donnent un ordre de grandeur : le barème d'une vente forcée figure dans son propre cahier des charges, et c'est lui qui s'applique.
 
 | Prix d'adjudication | Frais de l'acheteur | Frais au prix maximal de la tranche |
 |---|---|---|
