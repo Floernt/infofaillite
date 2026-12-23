@@ -8,7 +8,7 @@ keywords: aveu de faillite étapes, comment faire aveu de faillite, délai d'un 
 public:
 - independant
 - dirigeant
-updated: '2026-12-16'
+updated: '2026-12-17'
 reponse: L'aveu de faillite se dépose en ligne sur Regsol, dans le mois qui suit la
   cessation de paiements. C'est une obligation légale dès que l'entreprise est en
   état de faillite. Un retard peut être retenu comme faute grave et exposer à un refus

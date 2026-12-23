@@ -6,7 +6,7 @@ keywords: dettes qui augmentent belgique, intérêts de retard dette, frais de r
   belgique, saisie sur salaire belgique, quotité insaisissable, saisie-arrêt salaire,
   indépendant complémentaire dettes, huissier saisie belgique
 published: '2026-08-31'
-updated: '2026-12-11'
+updated: '2026-12-23'
 ---
 # Les dettes avant la faillite : intérêts, frais et saisies
 
@@ -85,7 +85,7 @@ Deux précisions importantes. D'abord, la protection ne s'évapore pas lorsque l
 
 ### La saisie immobilière
 
-Lorsque le débiteur est propriétaire, le créancier peut faire saisir l'immeuble. La voie est nettement plus lourde et plus lente : elle passe par la désignation d'un notaire, un cahier des charges, une publicité et une vente publique. Elle n'a d'intérêt pour le créancier que si le produit de la vente dépasse les créances hypothécaires inscrites en rang antérieur — à défaut, il engage des frais considérables pour rien. C'est pourquoi elle est souvent brandie comme moyen de pression avant d'être réellement menée à terme.
+Lorsque le débiteur est propriétaire, le créancier peut faire saisir l'immeuble. La voie est nettement plus lourde et plus lente : elle passe par la désignation d'un notaire, un cahier des charges, une publicité et une [vente publique forcée](vente-publique-forcee.md). Elle n'a d'intérêt pour le créancier que si le produit de la vente dépasse les créances hypothécaires inscrites en rang antérieur — à défaut, il engage des frais considérables pour rien. C'est pourquoi elle est souvent brandie comme moyen de pression avant d'être réellement menée à terme.
 
 ### Le fichier central des avis de saisie
 

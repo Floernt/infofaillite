@@ -4,17 +4,25 @@ description: Comprendre la procédure de faillite en Belgique - Définition, act
 keywords: procédure de faillite belgique, déroulement faillite, curateur, juge-commissaire,
   période suspecte, clôture faillite, Livre XX Code de droit économique
 published: '2026-10-28'
-updated: '2026-12-15'
+updated: '2026-12-23'
 hero:
   kicker: La procédure
-  lede: "Du jugement déclaratif à la clôture : qui intervient, ce qui se passe, dans quels délais, et ce que la loi permet d'éviter. Le Livre XX du Code de droit économique, expliqué clairement."
+  lede: 'Du jugement déclaratif à la clôture : qui intervient, ce qui se passe, dans
+    quels délais, et ce que la loi permet d''éviter. Le Livre XX du Code de droit
+    économique, expliqué clairement.'
   actions:
-    - {label: "Le déroulement pas à pas", href: "/comprendre/deroulement-chronologique/", primary: true}
-    - {label: "Le rôle du curateur", href: "/comprendre/acteurs/"}
+  - label: Le déroulement pas à pas
+    href: /comprendre/deroulement-chronologique/
+    primary: true
+  - label: Le rôle du curateur
+    href: /comprendre/acteurs/
   facts:
-    - {value: "Livre XX", label: "du Code de droit économique"}
-    - {value: "5 phases", label: "du jugement à la clôture"}
-    - {value: "9 tribunaux", label: "de l'entreprise en Belgique"}
+  - value: Livre XX
+    label: du Code de droit économique
+  - value: 5 phases
+    label: du jugement à la clôture
+  - value: 9 tribunaux
+    label: de l'entreprise en Belgique
 ---
 # Comprendre la procédure de faillite
 
@@ -51,6 +59,7 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 [**La période suspecte et les nullités** Les actes antérieurs au jugement que le curateur peut remettre en cause.](periode-suspecte.md){ .ifa-subtile }
 [**La liquidation des actifs** Réalisation du patrimoine et actions en responsabilité des dirigeants.](liquidation-actifs.md){ .ifa-subtile }
 [**Les ventes de faillite** Où trouver les enchères, frais et TVA, biens vendus dans l'état, immeubles et reprise d'activité.](vente-de-faillite.md){ .ifa-subtile }
+[**La vente publique forcée** De la saisie immobilière à l'adjudication, délais, frais de l'acheteur, moyens de l'arrêter et effet d'une faillite.](vente-publique-forcee.md){ .ifa-subtile }
 </div>
 
 ## Les alternatives

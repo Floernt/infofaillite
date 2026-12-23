@@ -51,11 +51,13 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Prescription d'une dette (délais de 6 mois à 10 ans, articles 2244 et 2262bis, obligation naturelle, faillite et article XX.165) : https://infofaillite.be/creanciers/prescription-dette/
   - Saisie conservatoire (articles 1413 à 1460 du Code judiciaire, célérité, juge des saisies, saisie-arrêt sur compte bancaire, durée de trois ans, suspension en faillite par l'article XX.120) : https://infofaillite.be/creanciers/saisie-conservatoire/
   - Loi Breyne et faillite du promoteur ou de l'entrepreneur (articles 4, 5, 10, 12 et 13 de la loi du 9 juillet 1971, arrêté royal du 21 octobre 1971, cautionnement de 5 %, garantie d'achèvement, article XX.139 et mise en demeure du curateur en quinze jours) : https://infofaillite.be/creanciers/loi-breyne-faillite/
+  - Acompte en Belgique (différence avec les arrhes, bon de commande de l'article VI.88, plafonds de 15 % et 5 %, remboursement, faillite du vendeur et article XX.139, arrhes supprimées du Code civil au 1er septembre 2027) : https://infofaillite.be/creanciers/acompte/
 - Comprendre la procédure : https://infofaillite.be/comprendre/
   - Définition de la faillite : https://infofaillite.be/comprendre/definition-faillite/
   - La loi sur les faillites et ses réformes (2018, 2023, 2026) : https://infofaillite.be/comprendre/loi-sur-les-faillites/
   - Curateur de faillite et juge-commissaire (rôle, désignation, barème des honoraires, remplacement) : https://infofaillite.be/comprendre/acteurs/
   - Ventes de faillite (où acheter, frais et TVA, vente dans l'état, immeubles, reprise d'activité) : https://infofaillite.be/comprendre/vente-de-faillite/
+  - Vente publique forcée (saisie immobilière, articles 1560 à 1626 du Code judiciaire, délais, frais de l'acheteur, folle enchère, effet de la faillite par l'article XX.120) : https://infofaillite.be/comprendre/vente-publique-forcee/
   - Déroulement chronologique : https://infofaillite.be/comprendre/deroulement-chronologique/
   - Les alternatives à la faillite : https://infofaillite.be/comprendre/procedures-alternatives/
   - Règlement collectif de dettes ou faillite (cas de l'indépendant) : https://infofaillite.be/comprendre/reglement-collectif-de-dettes-ou-faillite/

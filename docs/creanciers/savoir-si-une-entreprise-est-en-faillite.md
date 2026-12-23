@@ -7,7 +7,7 @@ keywords: comment savoir si une entreprise est en faillite, faillite moniteur be
   faillites, vérifier faillite entreprise belgique, BCE situation juridique faillite,
   Regsol consulter faillite, numéro d'entreprise faillite
 published: '2026-11-30'
-updated: '2026-12-04'
+updated: '2026-12-23'
 ---
 # Comment savoir si une entreprise est en faillite en Belgique
 
@@ -120,7 +120,7 @@ La faillite arrête les poursuites individuelles. Pour être payé, même partie
 |---|---|
 | **Fournisseur, prestataire, bailleur** avec des factures impayées | [Déclarer votre créance](declarer-creance.md) sur Regsol dans le délai, avec vos factures |
 | **Fournisseur** dont les marchandises sont encore chez l'entreprise | Vérifier si votre contrat prévoit une réserve de propriété, et revendiquer vite : voir [sûretés et cautions](suretes-cautions.md) |
-| **Client** qui a versé un acompte | Déclarer l'acompte comme créance ; demander au curateur s'il poursuit le contrat |
+| **Client** qui a versé un acompte | [Déclarer l'acompte](acompte.md#etapes) comme créance ; demander au curateur s'il poursuit le contrat |
 | **Travailleur** de l'entreprise | Vous inscrire comme demandeur d'emploi, déclarer votre créance, puis vous tourner vers le [Fonds de fermeture des entreprises](fonds-de-fermeture-des-entreprises.md) |
 | **Caution** de l'entreprise | Lire [ce que la faillite change pour la caution](suretes-cautions.md) avant de payer |
 

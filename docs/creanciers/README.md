@@ -4,7 +4,7 @@ description: Guide complet pour les créanciers d'une faillite en Belgique - Dé
 keywords: créancier faillite belgique, déclarer créance faillite, délai 30 jours créance,
   dividende faillite, rang créanciers belgique
 published: '2026-03-05'
-updated: '2026-12-17'
+updated: '2026-12-23'
 hero:
   kicker: Je suis créancier
   lede: 'Votre client, locataire ou partenaire est en faillite. Vous êtes créancier
@@ -46,6 +46,7 @@ Votre client, locataire ou partenaire commercial a été déclaré en faillite ?
 [**Vérifier une faillite** BCE, Moniteur belge et Regsol : savoir si votre débiteur est en faillite.](savoir-si-une-entreprise-est-en-faillite.md){ .ifa-subtile }
 [**Fonds de fermeture** Ce que le FFE paie aux travailleurs, plafonds et démarches.](fonds-de-fermeture-des-entreprises.md){ .ifa-subtile }
 [**Promoteur en faillite (loi Breyne)** Maison sur plan ou clé sur porte : propriété, cautionnement de 5 %, garantie d'achèvement et curateur.](loi-breyne-faillite.md){ .ifa-subtile }
+[**Acompte** Différence avec les arrhes, montant maximal, remboursement et sort de l'acompte en cas de faillite.](acompte.md){ .ifa-subtile }
 </div>
 
 ---

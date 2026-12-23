@@ -1,12 +1,12 @@
 ---
 title: 'Vente de faillite en Belgique : où et comment acheter'
-description: 'Vente de faillite en Belgique : où trouver les enchères, qui vend (le curateur),
-  frais et TVA, biens vendus dans l''état, immeubles et reprise.'
+description: 'Vente de faillite en Belgique : où trouver les enchères, qui vend (le
+  curateur), frais et TVA, biens vendus dans l''état, immeubles et reprise.'
 keywords: vente faillite belgique, vente de faillite, enchère faillite belgique, vente
-  aux enchères faillite, vente publique faillite, acheter dans une faillite, lots de
-  faillite, immeuble de faillite, racheter une entreprise en faillite
+  aux enchères faillite, vente publique faillite, acheter dans une faillite, lots
+  de faillite, immeuble de faillite, racheter une entreprise en faillite
 published: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-23'
 ---
 # Vente de faillite en Belgique : où et comment acheter ?
 
@@ -74,7 +74,7 @@ Conséquences pratiques :
 
 **Devant notaire, après une décision du juge-commissaire.** Le curateur demande l'autorisation de vendre ; le juge-commissaire ordonne la vente publique ou autorise la vente de gré à gré ; le notaire désigné l'organise (article XX.193). Quand l'immeuble appartient au failli et à d'autres personnes (un conjoint, un associé), le tribunal peut en ordonner la vente à la requête du curateur, après avoir appelé les créanciers inscrits et les copropriétaires. Le curateur n'a pas besoin du consentement du conjoint du failli pour vendre (article XX.189).
 
-Pour l'acheteur, c'est une vente immobilière presque ordinaire : visite, offre au notaire ou enchères, acte authentique. La différence tient au calendrier, qui dépend des autorisations, et à l'absence de vendeur qui connaît le bien : interrogez le notaire sur l'état du bien, les occupants éventuels et les sûretés qui seront levées.
+Pour l'acheteur, c'est une vente immobilière presque ordinaire : visite, offre au notaire ou enchères, acte authentique. La différence tient au calendrier, qui dépend des autorisations, et à l'absence de vendeur qui connaît le bien : interrogez le notaire sur l'état du bien, les occupants éventuels et les sûretés qui seront levées. Les frais de l'acheteur et le déroulement des enchères sont détaillés dans [la vente publique forcée](vente-publique-forcee.md#frais).
 
 ## Peut-on racheter toute l'activité d'une entreprise en faillite ? { #reprise }
 
