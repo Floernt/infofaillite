@@ -51,6 +51,7 @@ Si vous êtes directement concerné, les rubriques [Je suis en faillite](../fail
 [**La période suspecte et les nullités** Les actes antérieurs au jugement que le curateur peut remettre en cause.](periode-suspecte.md){ .ifa-subtile }
 [**La liquidation des actifs** Réalisation du patrimoine et actions en responsabilité des dirigeants.](liquidation-actifs.md){ .ifa-subtile }
 [**Les ventes de faillite** Où trouver les enchères, frais et TVA, biens vendus dans l'état, immeubles et reprise d'activité.](vente-de-faillite.md){ .ifa-subtile }
+[**La vente publique forcée** De la saisie immobilière à l'adjudication, délais, frais de l'acheteur, moyens de l'arrêter et effet d'une faillite.](vente-publique-forcee.md){ .ifa-subtile }
 </div>
 
 ## Les alternatives

@@ -150,7 +150,7 @@ Face à une entreprise en faillite, la nullité n'est pas toujours la meilleure 
 
 **Vous êtes alors un créancier ordinaire, sans garantie légale.** C'est le cas typique de la rénovation d'une maison que vous possédez déjà, ou de travaux confiés séparément à plusieurs entreprises.
 
-- L'**acompte** versé pour des travaux non réalisés est une créance à [déclarer dans la faillite](declarer-creance.md), payée au marc le franc avec les autres [créanciers chirographaires](creanciers-categories.md).
+- L'[**acompte**](acompte.md) versé pour des travaux non réalisés est une créance à [déclarer dans la faillite](declarer-creance.md), payée au marc le franc avec les autres [créanciers chirographaires](creanciers-categories.md).
 - Ce qui a été posé chez vous est incorporé à votre immeuble.
 - Les biens que vous aviez achetés vous-même et laissés chez l'entrepreneur se revendiquent auprès du curateur avant le dépôt du premier procès-verbal de vérification des créances (article XX.194) : voyez le guide [revendiquer un bien dans une faillite](../guides/revendiquer-un-bien.md).
 - Si une garantie bancaire ou une caution a été prévue par contrat, elle reste due par celui qui l'a donnée : voyez [les sûretés et cautions dans la faillite](suretes-cautions.md).

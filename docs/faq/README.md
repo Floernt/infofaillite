@@ -409,6 +409,15 @@ Le curateur vend le mobilier le plus souvent aux enchères en ligne, par des pla
 
 ## Les créanciers { #creanciers }
 
+<details class="ifa-faq" id="faillite-arrete-vente-publique-forcee" data-profils="creancier independant dirigeant" markdown>
+<summary>La faillite arrête-t-elle la vente publique forcée d'un immeuble ?</summary>
+
+En principe oui : le jugement de faillite suspend les saisies en cours et le curateur vend l'immeuble (articles XX.120 et XX.193 du CDE). La vente peut toutefois se poursuivre pour le compte de la masse si l'ordonnance qui désigne le notaire n'est plus susceptible d'opposition au jour de la faillite. Le créancier hypothécaire premier inscrit peut aussi faire vendre lui-même le bien, après le dépôt du premier procès-verbal de vérification des créances.
+
+[Pour aller plus loin : la vente publique forcée, étape par étape](../comprendre/vente-publique-forcee.md){ .ifa-more }
+
+</details>
+
 <details class="ifa-faq" id="quest-ce-quune-creance" data-profils="creancier" markdown>
 <summary>Qu'est-ce qu'une créance ?</summary>
 
@@ -651,7 +660,7 @@ L'acompte devient en principe une créance ordinaire à déclarer dans la failli
 
 Deux situations sont plus favorables. Si le curateur décide de poursuivre le contrat, le client peut obtenir l'exécution prévue. Et si un bien déterminé, déjà individualisé, vous appartient, une revendication peut être envisagée, avant le dépôt du premier procès-verbal de vérification.
 
-[Pour aller plus loin : déclarer votre créance](../creanciers/declarer-creance.md){ .ifa-more }
+[Pour aller plus loin : l'acompte, son remboursement et la faillite du vendeur](../creanciers/acompte.md){ .ifa-more }
 
 </details>
 

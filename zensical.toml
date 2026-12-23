@@ -91,6 +91,7 @@ nav = [
     { "Vérifier une faillite" = "creanciers/savoir-si-une-entreprise-est-en-faillite.md" },
     { "Fonds de fermeture" = "creanciers/fonds-de-fermeture-des-entreprises.md" },
     { "Promoteur en faillite (loi Breyne)" = "creanciers/loi-breyne-faillite.md" },
+    { "Acompte et remboursement" = "creanciers/acompte.md" },
   ] },
   { "Comprendre la procédure" = [
     "comprendre/README.md",
@@ -108,6 +109,7 @@ nav = [
     { "Période suspecte et nullités" = "comprendre/periode-suspecte.md" },
     { "Liquidation et responsabilités" = "comprendre/liquidation-actifs.md" },
     { "Ventes de faillite" = "comprendre/vente-de-faillite.md" },
+    { "Vente publique forcée" = "comprendre/vente-publique-forcee.md" },
     { "La clôture" = "comprendre/cloture.md" },
     { "Faillite rapportée" = "comprendre/faillite-rapportee.md" },
     { "Les alternatives à la faillite" = "comprendre/procedures-alternatives.md" },

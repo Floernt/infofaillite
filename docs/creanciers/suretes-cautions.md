@@ -22,7 +22,7 @@ Une hypothèque est une garantie constituée sur un bien immeuble — appartemen
 
 Pour faire valoir ce droit, vous devez déclarer votre créance en mentionnant explicitement votre hypothèque : adresse complète de l'immeuble grevé, rang de l'hypothèque (1er, 2ème rang), montant inscrit et date de l'inscription au bureau des hypothèques. Joignez une copie de l'inscription hypothécaire et un extrait matriciel prouvant votre rang.
 
-Le créancier hypothécaire de premier rang dispose d'un droit particulier : après la clôture du premier procès-verbal de vérification des créances, il peut demander à vendre lui-même l'immeuble selon les règles de la saisie immobilière, sans attendre que le curateur l'organise. Le produit est consigné à la Caisse des Dépôts et Consignations et réparti selon les rangs hypothécaires enregistrés.
+Le créancier hypothécaire de premier rang dispose d'un droit particulier : après la clôture du premier procès-verbal de vérification des créances, il peut demander à vendre lui-même l'immeuble selon les règles de la [saisie immobilière](../comprendre/vente-publique-forcee.md#faillite), sans attendre que le curateur l'organise. Le produit est consigné à la Caisse des Dépôts et Consignations et réparti selon les rangs hypothécaires enregistrés.
 
 ### Le gage
 
