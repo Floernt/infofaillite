@@ -1,14 +1,15 @@
 ---
-title: 'Aveu de faillite : déclarer la faillite en six étapes'
-description: 'Faire aveu de faillite pas à pas : cessation de paiements, délai d''un
-  mois, pièces, dépôt de l''aveu sur Regsol, jugement et premiers jours.'
+title: 'Aveu de faillite : comment déclarer faillite en six étapes'
+description: 'Déclarer faillite en Belgique : faire aveu dans le mois de la
+  cessation de paiements, réunir les pièces, déposer sur Regsol, puis le jugement.'
 keywords: aveu de faillite étapes, comment faire aveu de faillite, délai d'un mois
   aveu, déposer aveu Regsol, pièces aveu de faillite, jugement de faillite sur aveu,
-  indépendant, dirigeant de société
+  indépendant, dirigeant de société, comment déclarer faillite, déclaration de faillite,
+  faire faillite, ouverture de la faillite
 public:
 - independant
 - dirigeant
-updated: '2026-12-17'
+updated: '2026-12-25'
 reponse: L'aveu de faillite se dépose en ligne sur Regsol, dans le mois qui suit la
   cessation de paiements. C'est une obligation légale dès que l'entreprise est en
   état de faillite. Un retard peut être retenu comme faute grave et exposer à un refus
@@ -33,6 +34,10 @@ retenir:
   être qualifiée de détournement d''actif.'
 - 'Prévenez les proches qui se sont portés caution : la faillite ne les libère pas.'
 faq:
+- q: Comment déclarer faillite en Belgique ?
+  r: 'Le débiteur fait aveu de faillite en ligne sur Regsol, dans le mois de la cessation
+    de ses paiements. La faillite est ensuite déclarée par un jugement du tribunal de
+    l''entreprise.'
 - q: Quel est le délai pour faire aveu de faillite ?
   r: L'aveu doit être déposé dans le mois qui suit la cessation de paiements. Ce délai
     court de la date à laquelle l'entreprise a cessé ses paiements de manière persistante,
@@ -59,6 +64,8 @@ sources:
 # Faire aveu de faillite en six étapes
 
 La rubrique [Je suis en faillite](../faillis/README.md) part du jugement déjà prononcé, et la page [Qu'est-ce qu'une faillite ?](../comprendre/definition-faillite.md) en expose les conditions. Ce guide remonte un peu plus tôt : il suit l'indépendant ou le dirigeant qui constate que son entreprise ne s'en sortira plus, jusqu'aux premiers jours qui suivent le jugement. À chaque étape, il précise ce qui se passe, ce que vous devez faire et le délai à ne pas manquer.
+
+**Déclarer faillite, faire aveu de faillite.** On dit couramment qu'une entreprise « déclare faillite ». La loi parle d'aveu pour la démarche du débiteur (article XX.102 du Code de droit économique). La faillite elle-même est déclarée par un jugement, sur aveu ou sur citation (article XX.100).
 
 !!! note "Information générale"
     Ce guide décrit le cadre légal. Il ne remplace pas l'analyse de votre dossier par un avocat, en particulier pour dater la cessation de paiements et rédiger l'exposé des causes.

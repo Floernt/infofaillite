@@ -20,7 +20,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 **Assemblée générale des créanciers** — Réunion de l'ensemble des créanciers, convoquée par le juge-commissaire (d'office ou sur demande de créanciers représentant plus d'un tiers du passif), pour débattre des comptes du curateur et approuver l'état de répartition.
 
-**Aveu de faillite** — Déclaration volontaire du débiteur au greffe du tribunal de l'entreprise reconnaissant qu'il est en état de faillite. L'aveu est une obligation légale dans le mois suivant la cessation de paiements. Son dépôt tardif peut entraîner une interdiction de gérer.
+**Aveu de faillite** — Déclaration volontaire du débiteur au greffe du tribunal de l'entreprise reconnaissant qu'il est en état de faillite. L'aveu est une obligation légale dans le mois suivant la cessation de paiements. Voir [déclarer faillite en six étapes](guides/aveu-de-faillite.md). Son dépôt tardif peut entraîner une interdiction de gérer.
 
 ---
 

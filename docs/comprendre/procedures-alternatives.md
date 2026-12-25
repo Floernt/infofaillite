@@ -1,13 +1,17 @@
 ---
-description: 'Les alternatives à la faillite en Belgique : réorganisation judiciaire
-  (amiable, PRJ privée ou publique), liquidation volontaire, dissolution judiciaire.'
+title: 'Réorganisation judiciaire (PRJ) et alternatives à la faillite'
+description: 'Procédure de réorganisation judiciaire en Belgique : conditions, PRJ
+  privée ou publique, et les autres alternatives à la faillite.'
 keywords: éviter faillite belgique, réorganisation judiciaire vs faillite, PRJ privée,
   PRJ publique, mesures amiables insolvabilité, réforme PRJ 2023, liquidation volontaire
   belgique, alternatives faillite, prévention insolvabilité belgique
 published: '2026-03-06'
-updated: '2026-12-04'
+updated: '2026-12-25'
+reponse: 'La procédure de réorganisation judiciaire (PRJ) s''ouvre lorsque la continuité
+  d''une entreprise est menacée, à court ou moyen terme. L''état de faillite n''y fait
+  pas obstacle en soi (article XX.45 du Code de droit économique).'
 ---
-# Les procédures alternatives à la faillite
+# Réorganisation judiciaire et autres alternatives à la faillite
 
 La faillite n'est pas la seule issue pour une entreprise en difficulté. Selon le stade des difficultés, le type de structure juridique et les objectifs poursuivis, plusieurs alternatives existent. Certaines permettent de sauver l'activité, d'autres d'organiser une liquidation ordonnée sans les contraintes de la procédure judiciaire collective. Cette page vous aide à identifier la procédure la mieux adaptée à votre situation.
 

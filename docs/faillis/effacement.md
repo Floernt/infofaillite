@@ -1,14 +1,19 @@
 ---
-description: L'effacement automatique des dettes après faillite - Conditions, portée,
-  exceptions et refus
-keywords: effacement dettes belgique, faillite effacement, dettes post-faillite, fautes
+title: 'Effacement des dettes après faillite en Belgique : conditions et refus'
+description: 'Effacement des dettes après faillite en Belgique : qui en bénéficie,
+  quelles dettes restent dues, sort des cautions et cas de refus (article XX.173).'
+keywords: effacement de dette, excusabilité du failli, effacement dettes belgique, faillite effacement, dettes post-faillite, fautes
   graves faillite, contestation effacement
 published: '2026-03-05'
-updated: '2026-12-09'
+updated: '2026-12-25'
+reponse: 'Le failli personne physique est libéré du solde de ses dettes (article
+  XX.173 du Code de droit économique). Pour les faillites prononcées depuis le 1er
+  septembre 2023, la clôture suffit, sans demande. Le tribunal peut toutefois refuser
+  l''effacement, en tout ou en partie, à la demande d''un intéressé.'
 public:
 - independant
 ---
-# L'effacement des dettes
+# L'effacement des dettes après une faillite
 
 Pour les personnes physiques déclarées en faillite, l'effacement des dettes est l'un des aspects les plus importants de la procédure. Prévu par l'article XX.173 du Code de droit économique, il offre une véritable seconde chance : les dettes qui restent impayées après la liquidation sont effacées.
 
@@ -154,6 +159,8 @@ Après l'effacement, aucun créancier ne peut plus vous réclamer les dettes con
 ---
 
 ## Questions fréquentes
+
+**L'excusabilité du failli existe-t-elle encore ?** Non pour les faillites ouvertes depuis le 1er mai 2018 : l'effacement l'a remplacée. Voir [l'excusabilité du failli](excusabilite-du-failli.md).
 
 **Les dettes fiscales sont-elles effacées ?** Oui, les dettes de TVA et d'impôts sur les revenus de l'activité faillie sont effacées à la clôture, sauf refus partiel du tribunal. En revanche, les nouvelles dettes fiscales liées aux revenus que vous générez après le jugement restent entièrement à votre charge.
 
