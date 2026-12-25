@@ -35,6 +35,8 @@ La procédure de faillite est organisée en cinq phases successives. Pour facili
 | 30 jours : déclaration de créance (conseillé) | Créanciers | Exclusion des répartitions provisoires |
 | 1 mois après PV : contredit | Créanciers | Perte du droit de contester |
 
+Le premier de ces délais est détaillé dans le guide [déclarer faillite : l'aveu pas à pas](../guides/aveu-de-faillite.md).
+
 Pour le tableau complet de tous les délais, consultez [les délais importants à ne pas manquer](../delais.md).
 
 ---
