@@ -4,7 +4,7 @@ description: Déroulement chronologique de la faillite en Belgique - Vue d'ensem
 keywords: déroulement faillite belgique, phases faillite, timeline faillite, étapes
   faillite, procédure faillite chronologie
 published: '2026-03-05'
-updated: '2026-12-15'
+updated: '2026-12-29'
 ---
 # Le déroulement chronologique de la faillite
 
@@ -37,7 +37,7 @@ La procédure de faillite est organisée en cinq phases successives. Pour facili
 
 Le premier de ces délais est détaillé dans le guide [déclarer faillite : l'aveu pas à pas](../guides/aveu-de-faillite.md).
 
-Pour le tableau complet de tous les délais, consultez [les délais importants à ne pas manquer](../delais.md).
+Pour le tableau complet de tous les délais, consultez [les délais importants à ne pas manquer](../delais.md). Avant l'échéance, voyez aussi, sur infoprj.be, [cessation de paiement : que faire avant la faillite ?](https://infoprj.be/dirigeants/cessation-de-paiement/)
 
 ---
 

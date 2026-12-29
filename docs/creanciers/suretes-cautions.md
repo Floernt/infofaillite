@@ -4,7 +4,7 @@ description: Les sûretés et cautions dans la faillite - Hypothèques, gages, p
 keywords: hypothèque faillite belgique, gage faillite, caution faillite, sûreté réelle
   faillite, privilège créancier faillite, déclaration créance
 published: '2026-03-06'
-updated: '2026-12-23'
+updated: '2026-12-29'
 ---
 # Les sûretés et cautions dans la faillite
 
@@ -53,6 +53,8 @@ Un privilège spécial s'exerce sur un bien déterminé. L'exemple le plus coura
 ### Le mécanisme de la caution
 
 La caution est une personne — physique ou morale — qui s'est engagée à payer la dette du failli si celui-ci ne le fait pas. La faillite du débiteur principal n'éteint pas l'obligation de la caution : les créanciers peuvent continuer à la poursuivre pour les montants non remboursés, même après la clôture de la faillite et l'effacement des dettes du failli.
+
+Pour le point de vue du dirigeant qui s'est porté caution, voyez, sur infoprj.be, [la caution personnelle en réorganisation ou en faillite](https://infoprj.be/dirigeants/caution-personnelle-dirigeant/).
 
 ### L'exercice de votre droit contre la caution
 

@@ -9,7 +9,7 @@ keywords: fonds de fermeture des entreprises, FFE faillite, indemnité de fermet
 public:
 - travailleur
 published: '2026-11-30'
-updated: '2026-12-16'
+updated: '2026-12-29'
 ---
 # Le Fonds de fermeture des entreprises : ce qu'il paie au travailleur en cas de faillite
 
@@ -161,6 +161,7 @@ Le Fonds doit payer **dans les trois mois** à compter du jour où deux conditio
 - [Le paiement des dividendes](paiement-dividendes.md)
 - [Les questions fréquentes des travailleurs](../faq/README.md#travailleurs-contrats)
 - [Ressources et organismes utiles](../ressources.md)
+- Employeur en réorganisation judiciaire et non en faillite : [PRJ et travailleurs, sur infoprj.be](https://infoprj.be/creanciers/travailleurs-prj/)
 - [Le site du Fonds de fermeture des entreprises (ONEM)](https://www.onem.be/ffe)
 - [Loi du 26 juin 2002 relative aux fermetures d'entreprises (Justel)](https://www.ejustice.just.fgov.be/eli/loi/2002/06/26/2002012847/justel)
 
