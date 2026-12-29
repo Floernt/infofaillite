@@ -7,7 +7,7 @@ keywords: employeur en faillite que faire, travailleur faillite étapes, salaire
 public:
 - travailleur
 draft: true
-updated: '2026-12-16'
+updated: '2026-12-29'
 ---
 # Travailleur : la faillite de votre employeur en six étapes
 

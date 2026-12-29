@@ -7,7 +7,7 @@ public:
 - independant
 - dirigeant
 published: '2026-03-05'
-updated: '2026-12-17'
+updated: '2026-12-23'
 hero:
   kicker: Je suis en faillite
   lede: Le jugement vient d'être prononcé. Selon que vous êtes indépendant ou dirigeant

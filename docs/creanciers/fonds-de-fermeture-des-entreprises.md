@@ -9,7 +9,7 @@ keywords: fonds de fermeture des entreprises, FFE faillite, indemnité de fermet
 public:
 - travailleur
 published: '2026-11-30'
-updated: '2026-12-16'
+updated: '2026-12-29'
 ---
 # Le Fonds de fermeture des entreprises : ce qu'il paie au travailleur en cas de faillite
 

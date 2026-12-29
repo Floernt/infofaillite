@@ -5,10 +5,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://infofaillite.be/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://infofaillite.be/a-propos/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
@@ -81,16 +77,16 @@
     <lastmod>2026-10-29</lastmod>
   </url>
   <url>
+    <loc>https://infofaillite.be/actualites/2026-12-24-directive-insolvabilite-2026-799/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://infofaillite.be/actualites/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/actualites/themes/</loc>
     <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://infofaillite.be/comprendre/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/acteurs-secondaires/</loc>
@@ -114,11 +110,11 @@
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/deroulement-chronologique/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/deroulement-phase-1-3/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/deroulement-phase-4-5/</loc>
@@ -158,11 +154,15 @@
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/procedures-alternatives/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/radiation-bce/</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://infofaillite.be/comprendre/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/comprendre/reglement-collectif-de-dettes-ou-faillite/</loc>
@@ -186,10 +186,6 @@
   </url>
   <url>
     <loc>https://infofaillite.be/contact/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://infofaillite.be/creanciers/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
@@ -222,7 +218,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/creanciers/fonds-de-fermeture-des-entreprises/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/creanciers/loi-breyne-faillite/</loc>
@@ -241,6 +237,10 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
+    <loc>https://infofaillite.be/creanciers/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://infofaillite.be/creanciers/reconnaissance-de-dette/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/creanciers/suretes-cautions/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/creanciers/verification-contestation/</loc>
@@ -263,10 +263,6 @@
   <url>
     <loc>https://infofaillite.be/delais/</loc>
     <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://infofaillite.be/faillis/</loc>
-    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/checklist-premiere-semaine/</loc>
@@ -282,7 +278,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/effacement/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/excusabilite-du-failli/</loc>
@@ -301,6 +297,10 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
+    <loc>https://infofaillite.be/faillis/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://infofaillite.be/faillis/reprendre-activite/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
@@ -310,7 +310,7 @@
   </url>
   <url>
     <loc>https://infofaillite.be/faillis/societe-en-faillite/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/faq/</loc>
@@ -318,19 +318,23 @@
   </url>
   <url>
     <loc>https://infofaillite.be/glossaire/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://infofaillite.be/guides/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/guides/aveu-de-faillite/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://infofaillite.be/guides/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/guides/reprendre-une-activite/</loc>
     <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://infofaillite.be/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://infofaillite.be/ressources/</loc>
