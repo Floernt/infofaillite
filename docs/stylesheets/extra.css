@@ -2387,3 +2387,6 @@ html { font-size: 100%; }
 /* Erreur de formulaire bien visible */
 .ifa-contact__erreur:not([hidden]), .md-typeset .ifa-cp .ifa-contact__erreur:not([hidden]) { display: block; padding: .85rem 1rem; border-radius: 12px; background: #fde8e8; color: #8a1212; border: 2px solid #d93025; font-size: .95rem; font-weight: 700; line-height: 1.4; }
 .ifa-contact [aria-invalid="true"], .ifa-cp [aria-invalid="true"] { outline: 2px solid #d93025; outline-offset: 2px; border-color: #d93025; }
+
+/* Lien dans le bandeau sombre « délai court » */
+.md-typeset .ifa-urgent p a { color: #fff; text-decoration: underline; }
