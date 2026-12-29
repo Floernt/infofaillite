@@ -54,6 +54,8 @@ Un privilège spécial s'exerce sur un bien déterminé. L'exemple le plus coura
 
 La caution est une personne — physique ou morale — qui s'est engagée à payer la dette du failli si celui-ci ne le fait pas. La faillite du débiteur principal n'éteint pas l'obligation de la caution : les créanciers peuvent continuer à la poursuivre pour les montants non remboursés, même après la clôture de la faillite et l'effacement des dettes du failli.
 
+Pour le point de vue du dirigeant qui s'est porté caution, voyez, sur infoprj.be, [la caution personnelle en réorganisation ou en faillite](https://infoprj.be/dirigeants/caution-personnelle-dirigeant/).
+
 ### L'exercice de votre droit contre la caution
 
 Le droit du créancier contre la caution est indépendant de la procédure de faillite. Vous pouvez la poursuivre dès que le failli est en défaut, sans attendre la clôture, et conserver ce droit après l'effacement des dettes du failli. Encore faut-il avoir énoncé la caution à temps dans la procédure.

@@ -213,7 +213,7 @@ Jurisprudence, doctrine et réformes du Livre XX, commentées et reliées au gui
 <section class="ifa-urgent" aria-label="Un délai court">
 <div>
 <h2>Un délai court vous concerne ?</h2>
-<p>L'aveu de faillite se dépose dans le mois qui suit la cessation de paiements. Plus vous attendez, plus les options se réduisent.</p>
+<p>L'aveu de faillite se dépose dans le mois qui suit la cessation de paiements. Plus vous attendez, plus les options se réduisent. <a href="https://infoprj.be/dirigeants/choisir-sa-voie/">Quelle voie choisir ?</a></p>
 </div>
 <a class="ifa-pill ifa-pill--solid" href="contact/">Poser ma question à Avroy avocat</a>
 </section>

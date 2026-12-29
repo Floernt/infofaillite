@@ -20,7 +20,7 @@ Votre situation est traitée dans la page sur [les droits des créanciers selon 
 
 ## Avant de commencer : de quelle situation s'agit-il ? { #avant }
 
-Ce guide suit le cas d'un travailleur salarié dont l'employeur, une société ou un indépendant, est déclaré en faillite. Il ne vise pas les autres procédures d'insolvabilité, comme la réorganisation judiciaire, ni la situation du dirigeant de la société faillie.
+Ce guide suit le cas d'un travailleur salarié dont l'employeur, une société ou un indépendant, est déclaré en faillite. Il ne vise pas les autres procédures d'insolvabilité, comme la réorganisation judiciaire, ni la situation du dirigeant de la société faillie. Si votre employeur est en réorganisation judiciaire, voyez, sur infoprj.be, [PRJ et travailleurs](https://infoprj.be/creanciers/travailleurs-prj/).
 
 Un exemple simplifié et fictif accompagne le guide. Une employée administrative travaille depuis huit ans dans une PME de vingt-cinq personnes, pour un salaire brut de 3 200 euros par mois. Ses salaires de février et de mars n'ont pas été payés, soit 6 400 euros bruts. Le jugement du 6 avril déclare la faillite de son employeur, fixe la date limite de déclaration des créances au 6 mai et le premier procès-verbal de vérification au 1er juin.
 
