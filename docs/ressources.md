@@ -24,7 +24,7 @@ Cette page rassemble les liens officiels, contacts et organismes d'aide utiles p
 
 ### Moniteur belge
 
-Le [Moniteur belge](https://www.ejustice.just.fgov.be/cgi/welcome.pl) publie les jugements déclaratifs de faillite dans les cinq jours suivant leur prononcé. Certains délais courent à partir de cette publication, comme l'appel ou la tierce opposition contre le jugement. Le délai de déclaration de créance, lui, court du jugement : l'extrait publié en indique la date limite. Le site n'a pas de rubrique « Faillites » : notre page donne [la liste des faillites au Moniteur belge](./creanciers/savoir-si-une-entreprise-est-en-faillite.md#liste) en accès direct, par tribunal, et la façon de chercher par nom ou par numéro d'entreprise.
+Le [Moniteur belge](https://www.ejustice.just.fgov.be/cgi/welcome.pl) publie les jugements déclaratifs de faillite dans les cinq jours suivant leur prononcé. Certains délais courent à partir de cette publication, comme l'appel ou la tierce opposition contre le jugement. Le délai de déclaration de créance, lui, court du jugement : l'extrait publié rappelle ce délai et la date de la faillite. Le site n'a pas de rubrique « Faillites » : notre page donne [la liste des faillites au Moniteur belge](./creanciers/savoir-si-une-entreprise-est-en-faillite.md#liste) en accès direct, par tribunal, et la façon de chercher par nom ou par numéro d'entreprise.
 
 ### JustBan — Registre des interdictions de gérer
 

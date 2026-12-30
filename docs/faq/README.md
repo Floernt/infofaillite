@@ -457,7 +457,7 @@ Non. Dès le jugement déclaratif, les actions et les voies d'exécution ne peuv
 <details class="ifa-faq" id="savoir-si-debiteur-en-faillite" data-profils="creancier travailleur" markdown>
 <summary>Comment savoir qu'un client ou un fournisseur est en faillite ?</summary>
 
-La Public Search de la Banque-Carrefour des Entreprises (BCE) est la source la plus rapide : la rubrique « situation juridique » indique la faillite. L'extrait du jugement publié au Moniteur belge donne la date du jugement, le curateur désigné et la date limite de déclaration des créances. Le curateur doit le faire publier dans les cinq jours (article XX.107 du CDE). Regsol, lui, ne se consulte qu'avec un compte, et le dossier est réservé aux créanciers et aux intéressés.
+La Public Search de la Banque-Carrefour des Entreprises (BCE) est la source la plus rapide : la rubrique « situation juridique » indique la faillite. L'extrait du jugement publié au Moniteur belge donne la date du jugement, le curateur désigné et le délai de déclaration des créances. Le curateur doit le faire publier dans les cinq jours (article XX.107 du CDE). Regsol, lui, ne se consulte qu'avec un compte, et le dossier est réservé aux créanciers et aux intéressés.
 
 Le curateur écrit aux créanciers qu'il connaît, mais ce courrier n'est pas une condition pour agir. Le délai de déclaration court même si vous n'avez reçu aucune notification, et l'ignorance de la faillite ne le suspend pas. Pour les clients qui montrent des signes de fragilité (retards répétés, [procédure de réorganisation en cours](https://infoprj.be/creanciers/debiteur-en-prj/)), une consultation régulière de la BCE et du Moniteur belge évite les mauvaises surprises.
 
@@ -479,7 +479,7 @@ L'envoi par écrit au curateur reste possible, notamment pour les travailleurs, 
 <details class="ifa-faq" id="delai-declaration-creance" data-profils="creancier travailleur" markdown>
 <summary>Dans quel délai déclarer ma créance, et si je l'ai manqué ?</summary>
 
-Le jugement de faillite fixe une date limite, qui ne peut dépasser trente jours à compter du jugement (article XX.104 du CDE). Elle figure sur Regsol et dans l'extrait publié au Moniteur belge.
+Le jugement de faillite fixe une date limite, qui ne peut dépasser trente jours à compter du jugement (article XX.104 du CDE). Elle figure sur Regsol ; l'extrait publié au Moniteur belge rappelle le délai et la date du jugement.
 
 Ce délai n'est pas fatal. Une déclaration tardive reste possible, mais le créancier en retard ne participe qu'aux répartitions faites sur l'actif non encore distribué et supporte les frais de vérification de sa créance (article XX.165). Le droit d'agir en admission se prescrit par un an à compter du jugement, sauf exceptions limitées. Déclarer dans le délai fixé par le jugement reste la règle prudente.
 
@@ -1316,7 +1316,7 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "name": "Comment savoir qu'un client ou un fournisseur est en faillite ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La Public Search de la Banque-Carrefour des Entreprises (BCE) est la source la plus rapide : la rubrique « situation juridique » indique la faillite. L'extrait du jugement publié au Moniteur belge donne la date du jugement, le curateur désigné et la date limite de déclaration des créances. Le curateur doit le faire publier dans les cinq jours (article XX.107 du CDE). Regsol, lui, ne se consulte qu'avec un compte, et le dossier est réservé aux créanciers et aux intéressés. Le curateur écrit aux créanciers qu'il connaît, mais ce courrier n'est pas une condition pour agir. Le délai de déclaration court même si vous n'avez reçu aucune notification, et l'ignorance de la faillite ne le suspend pas. Pour les clients qui montrent des signes de fragilité (retards répétés, procédure de réorganisation en cours), une consultation régulière de la BCE et du Moniteur belge évite les mauvaises surprises."
+        "text": "La Public Search de la Banque-Carrefour des Entreprises (BCE) est la source la plus rapide : la rubrique « situation juridique » indique la faillite. L'extrait du jugement publié au Moniteur belge donne la date du jugement, le curateur désigné et le délai de déclaration des créances. Le curateur doit le faire publier dans les cinq jours (article XX.107 du CDE). Regsol, lui, ne se consulte qu'avec un compte, et le dossier est réservé aux créanciers et aux intéressés. Le curateur écrit aux créanciers qu'il connaît, mais ce courrier n'est pas une condition pour agir. Le délai de déclaration court même si vous n'avez reçu aucune notification, et l'ignorance de la faillite ne le suspend pas. Pour les clients qui montrent des signes de fragilité (retards répétés, procédure de réorganisation en cours), une consultation régulière de la BCE et du Moniteur belge évite les mauvaises surprises."
       }
     },
     {
@@ -1334,7 +1334,7 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "name": "Dans quel délai déclarer ma créance, et si je l'ai manqué ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le jugement de faillite fixe une date limite, qui ne peut dépasser trente jours à compter du jugement (article XX.104 du CDE). Elle figure sur Regsol et dans l'extrait publié au Moniteur belge. Ce délai n'est pas fatal. Une déclaration tardive reste possible, mais le créancier en retard ne participe qu'aux répartitions faites sur l'actif non encore distribué et supporte les frais de vérification de sa créance (article XX.165). Le droit d'agir en admission se prescrit par un an à compter du jugement, sauf exceptions limitées. Déclarer dans le délai fixé par le jugement reste la règle prudente."
+        "text": "Le jugement de faillite fixe une date limite, qui ne peut dépasser trente jours à compter du jugement (article XX.104 du CDE). Elle figure sur Regsol ; l'extrait publié au Moniteur belge rappelle le délai et la date du jugement. Ce délai n'est pas fatal. Une déclaration tardive reste possible, mais le créancier en retard ne participe qu'aux répartitions faites sur l'actif non encore distribué et supporte les frais de vérification de sa créance (article XX.165). Le droit d'agir en admission se prescrit par un an à compter du jugement, sauf exceptions limitées. Déclarer dans le délai fixé par le jugement reste la règle prudente."
       }
     },
     {
