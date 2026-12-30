@@ -11,9 +11,9 @@ updated: '2026-12-30'
 ---
 # Faillites au Moniteur belge : consulter la liste et vérifier une entreprise
 
-La liste officielle des faillites en Belgique est celle des avis publiés au Moniteur belge, gratuite et sans inscription. **[Ouvrez les avis de faillite, du plus récent au plus ancien](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite)** : chaque avis donne le nom de l'entreprise, le tribunal, la date du jugement, le curateur et le délai pour déclarer une créance. Pour vérifier une seule entreprise, cherchez son numéro dans la [Public Search de la Banque-Carrefour des Entreprises](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=fr) (BCE) et lisez la ligne « Situation juridique » : la faillite y figure souvent avant sa parution au Moniteur. Si l'entreprise vous doit de l'argent, vous avez au plus trente jours à compter du jugement pour déclarer votre créance.
+La liste officielle des faillites en Belgique est celle des avis publiés au Moniteur belge, gratuite et sans inscription. **[Ouvrez les avis de faillite des 30 derniers jours](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31)**, du plus récent au plus ancien : chaque avis donne le nom de l'entreprise, le tribunal, la date du jugement, le curateur et le délai pour déclarer une créance. Pour vérifier une seule entreprise, cherchez son numéro dans la [Public Search de la Banque-Carrefour des Entreprises](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=fr) (BCE) et lisez la ligne « Situation juridique » : la faillite y figure souvent avant sa parution au Moniteur. Si l'entreprise vous doit de l'argent, vous avez au plus trente jours à compter du jugement pour déclarer votre créance.
 
-*Les liens de cette page interrogent le Moniteur belge en direct : la liste est celle du jour où vous cliquez.*
+*Les liens de cette page interrogent le Moniteur belge en direct : la liste est celle du jour où vous cliquez.*<noscript> Sans JavaScript, les listes des 30 derniers jours commencent au 1er décembre 2026, et celles des douze derniers mois au 1er janvier 2026.</noscript>
 
 !!! note "Information générale"
     Cette page explique où trouver l'information et ce qu'elle signifie. Elle ne remplace pas l'examen de votre situation par un avocat.
@@ -24,27 +24,31 @@ La liste officielle des faillites en Belgique est celle des avis publiés au Mon
 
 Sur le site du Moniteur belge, avec une recherche sur l'intitulé des avis. L'accueil du site ne propose pas de rubrique « Faillites », et le sommaire du jour ne détaille pas ces avis. Ces liens font la recherche à votre place :
 
-- **[Toutes les ouvertures de faillite publiées en français](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite)**, les plus récentes en premier ;
-- **[Les ouvertures de faillite publiées en néerlandais](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&nl=n&exp=Opening+van+het+faillissement)** : elles couvrent la Flandre et une partie des dossiers bruxellois.
+- **[Les faillites publiées en français, 30 derniers jours](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31)**, les plus récentes en premier ;
+- **[Les faillites publiées en néerlandais, 30 derniers jours](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&nl=n&exp=Opening+van+het+faillissement&pdd=2026-12-01&pdf=2099-12-31)** : elles couvrent la Flandre et une partie des dossiers bruxellois.
 
 La page de résultats n'affiche que le tribunal et la date de publication. Cliquez sur un avis pour lire le nom de l'entreprise.
 
 ### Les faillites par tribunal { #tribunaux }
 
-Chaque lien ouvre les avis d'un seul tribunal de l'entreprise, du plus récent au plus ancien.
+Chaque lien ouvre les avis des 30 derniers jours d'un seul tribunal de l'entreprise, du plus récent au plus ancien.
 
 | Tribunal de l'entreprise | Zone couverte par ces avis | Avis d'ouverture publiés en 2026 |
 |---|---|---:|
-| [francophone de Bruxelles](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=francophone+de+Bruxelles.+Ouverture+de+la+faillite) | Bruxelles (avis en français) | 1.702 |
-| [de Liège, division Liège](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=de+Li%E8ge%2C+division+Li%E8ge.+Ouverture+de+la+faillite) | Liège, Huy, Verviers | 851 |
-| [du Brabant wallon](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=du+Brabant+wallon.+Ouverture+de+la+faillite) | Nivelles, Wavre et le reste du Brabant wallon | 483 |
-| [de Liège, division Namur](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=de+Li%E8ge%2C+division+Namur.+Ouverture+de+la+faillite) | Namur, Dinant | 430 |
-| [du Hainaut, division Charleroi](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=du+Hainaut%2C+division+Charleroi.+Ouverture+de+la+faillite) | Charleroi | 395 |
-| [du Hainaut, division Mons](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=du+Hainaut%2C+division+Mons.+Ouverture+de+la+faillite) | Mons | 223 |
-| [du Hainaut, division Tournai](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=du+Hainaut%2C+division+Tournai.+Ouverture+de+la+faillite) | Tournai | 166 |
-| [de Liège, division Neufchâteau](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=de+Li%E8ge%2C+division+Neufch%E2teau.+Ouverture+de+la+faillite) | Neufchâteau, Arlon, Marche-en-Famenne | 118 |
+| [francophone de Bruxelles](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=francophone+de+Bruxelles.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Bruxelles (avis en français) | 1.702 |
+| [de Liège, division Liège](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=de+Li%E8ge%2C+division+Li%E8ge.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Liège, Huy, Verviers | 851 |
+| [du Brabant wallon](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=du+Brabant+wallon.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Nivelles, Wavre et le reste du Brabant wallon | 483 |
+| [de Liège, division Namur](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=de+Li%E8ge%2C+division+Namur.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Namur, Dinant | 430 |
+| [du Hainaut, division Charleroi](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=du+Hainaut%2C+division+Charleroi.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Charleroi | 395 |
+| [du Hainaut, division Mons](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=du+Hainaut%2C+division+Mons.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Mons | 223 |
+| [du Hainaut, division Tournai](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=du+Hainaut%2C+division+Tournai.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Tournai | 166 |
+| [de Liège, division Neufchâteau](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=de+Li%E8ge%2C+division+Neufch%E2teau.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Neufchâteau, Arlon, Marche-en-Famenne | 118 |
 
-*Comptage fait sur le site du Moniteur belge le 30 décembre 2026, pour les avis publiés depuis le 1er janvier.* Un avis peut être republié ou rectifié : ces nombres mesurent des publications, pas des entreprises. Les avis de Huy, Verviers, Dinant, Arlon et Marche-en-Famenne ne portent pas leur propre intitulé ; vous les trouvez surtout sous Liège, Namur et Neufchâteau. Pour la Communauté germanophone, [cherchez les avis qui citent Eupen](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite&text1=Eupen).
+*Comptage fait sur le site du Moniteur belge le 30 décembre 2026, pour les avis publiés depuis le 1er janvier.* Un avis peut être republié ou rectifié : ces nombres mesurent des publications, pas des entreprises. Les avis de Huy, Verviers, Dinant, Arlon et Marche-en-Famenne ne portent pas leur propre intitulé ; vous les trouvez surtout sous Liège, Namur et Neufchâteau. Pour la Communauté germanophone, dont les avis n'ont pas de lien propre, ouvrez [les avis des douze derniers mois qui citent Eupen](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite&pdd=2026-01-01&pdf=2099-12-31&text1=Eupen){ data-jours="365" }.
+
+### La liste complète, sans limite de date { #liste-complete }
+
+Vous cherchez une faillite plus ancienne ? Ouvrez [tous les avis en français qui portent l'intitulé « Ouverture de la faillite »](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite) ou [leur équivalent en néerlandais](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&nl=n&exp=Opening+van+het+faillissement). Le site du Moniteur belge peut mettre jusqu'à une minute à répondre : laissez la page se charger.
 
 ### Combien d'entreprises font faillite chaque mois ? { #chiffres }
 
@@ -60,10 +64,10 @@ Ouvrez le [formulaire de recherche du Moniteur belge](https://www.ejustice.just.
 |---|---|---|
 | **Numéro d'entreprise** | Le numéro dans « Mot(s) du texte » | Gardez les points : `0123.456.789`. Sans les points, notre essai n'a donné aucun résultat. |
 | **Nom** | Le nom complet dans « Une expression exacte », à la place de « Ouverture de la faillite » | Un mot isolé ramène trop d'avis. Vérifiez le numéro : deux sociétés peuvent porter un nom proche. |
-| **Date** | Les deux cases « Date de publication » | C'est la date de parution, pas celle du jugement, qui est antérieure. |
+| **Date** | Les deux cases « Date de publication » : début et fin | C'est la date de parution, pas celle du jugement, qui est antérieure. |
 | **Commune ou code postal** | La commune ou le code dans « Mot(s) du texte » | L'avis cite aussi l'adresse du curateur : lisez l'adresse de l'entreprise avant de conclure. |
 
-Exemple tout fait : [les faillites qui citent Seraing](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite&text1=Seraing). Remplacez « Seraing » par votre commune à la fin de l'adresse.
+Exemple tout fait : [les avis des douze derniers mois qui citent Seraing](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite&pdd=2026-01-01&pdf=2099-12-31&text1=Seraing){ data-jours="365" }. Pour une autre commune, remplacez « Seraing » à la fin de l'adresse si le nom n'a pas d'accent. Sinon (Liège, par exemple), passez par le formulaire.
 
 La recherche dans les **annexes des personnes morales** est une autre base. Elle montre les actes de la société (statuts, administrateurs, siège) et n'a pas de filtre « faillite ».
 
@@ -93,7 +97,7 @@ Ce décalage compte pour vous, car le délai de déclaration des créances part 
 | Fin du délai s'il est de trente jours, le maximum légal | Mercredi 3 février 2027 |
 | Temps qui reste à la parution | 23 jours, et non 30 |
 
-La date qui vous engage est celle du jugement et de l'avis : lisez-la, ne la calculez pas. La loi plafonne ce délai à trente jours (article XX.104).
+Les 97 avis relevés n'indiquent pas de date limite : ils disent « dans le délai de trente jours à dater du prononcé du jugement », le maximum prévu par la loi (article XX.104). Comptez donc à partir de la « date de la faillite » écrite dans l'avis, jamais de sa parution, et vérifiez la date limite sur Regsol. La date du premier procès-verbal de vérification, elle aussi dans l'avis, est une autre échéance.
 
 ---
 
@@ -137,7 +141,7 @@ La faillite arrête les poursuites individuelles. Pour être payé, même partie
 | Vous êtes… | La première chose à faire |
 |---|---|
 | **Fournisseur, prestataire, bailleur** avec des factures impayées | [Déclarer votre créance](declarer-creance.md) sur Regsol dans le délai, avec vos factures |
-| **Fournisseur** dont les marchandises sont encore chez l'entreprise | Vérifier si votre contrat prévoit une réserve de propriété, et revendiquer vite : voir [sûretés et cautions](suretes-cautions.md) |
+| **Fournisseur** dont les marchandises sont encore chez l'entreprise | Vérifier si votre contrat prévoit une [réserve de propriété](suretes-cautions.md), et [revendiquer vos biens](droits-specifiques.md#le-droit-de-revendiquer-vos-biens-propres) avant le dépôt du premier procès-verbal de vérification, dont la date figure dans l'avis. Après, le droit est perdu (article XX.194) |
 | **Client** qui a versé un acompte | [Déclarer l'acompte](acompte.md#etapes) comme créance ; demander au curateur s'il poursuit le contrat |
 | **Travailleur** de l'entreprise | Vous inscrire comme demandeur d'emploi, déclarer votre créance, puis vous tourner vers le [Fonds de fermeture des entreprises](fonds-de-fermeture-des-entreprises.md) |
 | **Caution** de l'entreprise | Lire [ce que la faillite change pour la caution](suretes-cautions.md) avant de payer |
@@ -145,7 +149,7 @@ La faillite arrête les poursuites individuelles. Pour être payé, même partie
 Votre rang de paiement dépend de votre créance : voir [les créanciers par catégorie](creanciers-categories.md) et [le paiement des dividendes](paiement-dividendes.md).
 
 !!! warning "Le délai court depuis le jugement, pas depuis la publication"
-    La date limite est fixée par le jugement et rappelée dans l'avis du Moniteur belge. Si vous découvrez la faillite plus tard, déclarez quand même : vous ne participerez qu'aux répartitions faites sur l'actif non encore distribué et vous supporterez les frais de la vérification tardive. Le droit d'agir s'éteint **un an après le jugement**, sauf exceptions, ou plus tôt si l'assemblée de clôture est convoquée (article XX.165).
+    Le délai est fixé par le jugement et rappelé dans l'avis du Moniteur belge. Si vous découvrez la faillite plus tard, déclarez quand même : vous ne participerez qu'aux répartitions faites sur l'actif non encore distribué et vous supporterez les frais de la vérification tardive. Le droit d'agir s'éteint **un an après le jugement**, sauf exceptions, ou plus tôt si l'assemblée de clôture est convoquée (article XX.165).
 
 ---
 
@@ -179,7 +183,7 @@ Pour aller plus loin côté créancier : [les signaux d'alerte chez un débiteur
 
 **Comment faire une recherche sur le Moniteur belge ?** Ouvrez le [formulaire de recherche](https://www.ejustice.just.fgov.be/cgi/rech.pl?language=fr), remplissez un critère (expression exacte, mot du texte, date de publication) et triez par date de publication. Pour les faillites, utilisez l'expression exacte « Ouverture de la faillite ».
 
-**Où voir les faillites du jour ?** Ouvrez [la liste des avis triée par date](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite) : les premiers résultats portent la date de la dernière édition. Certains jours, aucun avis ne paraît.
+**Où voir les faillites du jour ?** Ouvrez [les avis des 30 derniers jours](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) : les premiers résultats portent la date de la dernière édition. Certains jours, aucun avis ne paraît.
 
 **Où trouver les entreprises qui ont fermé sans faire faillite ?** Pas dans la liste des faillites. Une liquidation volontaire ou une dissolution se lit à la BCE, sur la ligne « Situation juridique », et dans les annexes des personnes morales du Moniteur belge.
 
@@ -199,7 +203,7 @@ Pour aller plus loin côté créancier : [les signaux d'alerte chez un débiteur
 
 - [Moniteur belge](https://www.ejustice.just.fgov.be/cgi/rech.pl?language=fr), recherche et avis de faillite ;
 - [BCE Public Search](https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=fr), SPF Économie ;
-- [Code de droit économique, livre XX](https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&table_name=loi&cn=2013022819), articles XX.16, XX.18, XX.104, XX.107 et XX.165 ;
+- [Code de droit économique, livre XX](https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&table_name=loi&cn=2013022819), articles XX.16, XX.18, XX.104, XX.107, XX.165 et XX.194 ;
 - [Statbel, faillites mensuelles](https://statbel.fgov.be/fr/themes/entreprises/faillites/faillites-mensuelles) ;
 - [Regsol](https://www.regsol.be), registre central de la solvabilité.
 
