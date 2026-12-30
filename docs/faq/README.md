@@ -457,11 +457,11 @@ Non. Dès le jugement déclaratif, les actions et les voies d'exécution ne peuv
 <details class="ifa-faq" id="savoir-si-debiteur-en-faillite" data-profils="creancier travailleur" markdown>
 <summary>Comment savoir qu'un client ou un fournisseur est en faillite ?</summary>
 
-La Public Search de la Banque-Carrefour des Entreprises (BCE) est la source la plus rapide : la rubrique « situation juridique » indique la faillite. L'extrait du jugement publié au Moniteur belge donne la date du jugement, le curateur désigné et la date limite de déclaration des créances. Regsol, lui, ne se consulte qu'avec un compte, et le dossier est réservé aux créanciers et aux intéressés. Le jugement est aussi publié par extrait au Moniteur belge, dans les cinq jours (article XX.107 du CDE).
+La Public Search de la Banque-Carrefour des Entreprises (BCE) est la source la plus rapide : la rubrique « situation juridique » indique la faillite. L'extrait du jugement publié au Moniteur belge donne la date du jugement, le curateur désigné et la date limite de déclaration des créances. Le curateur doit le faire publier dans les cinq jours (article XX.107 du CDE). Regsol, lui, ne se consulte qu'avec un compte, et le dossier est réservé aux créanciers et aux intéressés.
 
 Le curateur écrit aux créanciers qu'il connaît, mais ce courrier n'est pas une condition pour agir. Le délai de déclaration court même si vous n'avez reçu aucune notification, et l'ignorance de la faillite ne le suspend pas. Pour les clients qui montrent des signes de fragilité (retards répétés, [procédure de réorganisation en cours](https://infoprj.be/creanciers/debiteur-en-prj/)), une consultation régulière de la BCE et du Moniteur belge évite les mauvaises surprises.
 
-[Pour aller plus loin : comment savoir si une entreprise est en faillite](../creanciers/savoir-si-une-entreprise-est-en-faillite.md){ .ifa-more }
+[Consulter la liste des faillites au Moniteur belge et vérifier une entreprise](../creanciers/savoir-si-une-entreprise-est-en-faillite.md){ .ifa-more }
 
 </details>
 

@@ -24,6 +24,8 @@ Cette rubrique rassemble des notes sur l'actualité du droit belge de la faillit
 
 Vous pouvez aussi [parcourir les notes par thème](themes.md).
 
+Vous cherchez une entreprise précise ou les derniers jugements ? Consultez [la liste des faillites publiées au Moniteur belge](../creanciers/savoir-si-une-entreprise-est-en-faillite.md), à jour et par tribunal.
+
 <!-- actualites:auto:start -->
 ## 2026
 

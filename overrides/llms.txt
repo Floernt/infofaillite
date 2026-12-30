@@ -42,7 +42,7 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Déclarer une créance : https://infofaillite.be/creanciers/declarer-creance/
   - Sûretés et cautions : https://infofaillite.be/creanciers/suretes-cautions/
   - Paiement des dividendes : https://infofaillite.be/creanciers/paiement-dividendes/
-  - Savoir si une entreprise est en faillite (BCE, Moniteur belge, Regsol) : https://infofaillite.be/creanciers/savoir-si-une-entreprise-est-en-faillite/
+  - Liste des faillites au Moniteur belge et vérification d'une entreprise (liens directs par tribunal, recherche par numéro, nom, date ou commune, BCE, Regsol, délai réel de publication) : https://infofaillite.be/creanciers/savoir-si-une-entreprise-est-en-faillite/
   - Fonds de fermeture des entreprises (FFE) et droits du travailleur licencié (plafonds, indemnités de fermeture et de transition, formulaire F1, délai de trois mois, prescription d'un an) : https://infofaillite.be/creanciers/fonds-de-fermeture-des-entreprises/
   - Qu'est-ce qu'une créance (définition en droit belge, créance certaine, liquide et exigible, prescription) : https://infofaillite.be/creanciers/creance/
   - Reconnaissance de dette (validité en Belgique, prescription, faillite du débiteur) : https://infofaillite.be/creanciers/reconnaissance-de-dette/
