@@ -160,6 +160,16 @@ Le point de départ (dies a quo) est généralement le jour du jugement ou de la
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">23.10.2025 · Cour constitutionnelle</span>
+
+[Le délai de recours du failli contre le jugement de faillite court de la signification, pas de la publication](actualites/2026-12-31-delai-recours-failli-signification.md)
+</div>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">28.04.2025 · Cour de cassation (3e ch.)</span>
+
+[Le créancier hypothécaire doit renouveler son inscription même si elle expire pendant la faillite](actualites/2026-12-17-cassation-renouvellement-inscription-hypothecaire.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">24.09.2026 · Cour constitutionnelle</span>
 
 [Date de cessation de paiement : appel en 15 jours](actualites/2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md)
@@ -174,14 +184,9 @@ Le point de départ (dies a quo) est généralement le jour du jugement ou de la
 
 [Interdiction de gérer : appel prolongé à l'étranger](actualites/2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md)
 </div>
-<div class="ifa-relcard" markdown>
-<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">27.11.2025 · Cour constitutionnelle</span>
-
-[La Cour constitutionnelle censure l'absence de mention des voies de recours dans la publication du jugement de faillite au Moniteur belge](actualites/2026-11-19-publication-moniteur-voies-de-recours.md)
-</div>
 </div>
 
-Toutes les notes sur : [Délais de procédure](actualites/themes.md#delais)
+Toutes les notes sur : [Délais de procédure](actualites/themes.md#delais) · [Déclaration de créance](actualites/themes.md#declaration-creance)
 
 </div>
 <!-- actualites:auto:end -->

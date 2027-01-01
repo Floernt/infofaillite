@@ -16,7 +16,7 @@ Cette page rassemble les liens officiels, contacts et organismes d'aide utiles p
 
 ### REGSOL — Registre Central de Solvabilité
 
-[REGSOL](https://www.regsol.be) est le registre officiel belge de toutes les procédures de faillite et de réorganisation judiciaire. C'est votre outil de référence tout au long de la procédure. Après création d'un compte gratuit (via eID ou itsme), vous pouvez déclarer votre créance en ligne, consulter les coordonnées du curateur et du juge-commissaire, suivre l'état de vérification de votre créance, télécharger les rapports annuels du curateur et consulter l'état de répartition en fin de procédure.
+[REGSOL](https://www.regsol.be) est le registre officiel belge de toutes les procédures de faillite et de réorganisation judiciaire. C'est votre outil de référence tout au long de la procédure. Après création d'un compte gratuit, avec eID ou itsme pour les actes qui l'exigent ([comment se connecter à Regsol](./comprendre/regsol.md#connexion)), vous pouvez déclarer votre créance en ligne, consulter les coordonnées du curateur et du juge-commissaire, suivre l'état de vérification de votre créance, télécharger les rapports annuels du curateur et consulter l'état de répartition en fin de procédure.
 
 ### infoprj.be — Guide de la réorganisation judiciaire
 
@@ -49,13 +49,13 @@ Le tribunal de l'entreprise compétent est celui du centre des intérêts princi
 | [Liège, division de Huy](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-huy/contact) | Place Saint-Lambert 30, 4000 Liège (audiences : Quai d'Arona 4, 4500 Huy) | 02&nbsp;682&nbsp;07&nbsp;66 | huy.faillites.te@just.fgov.be |
 | [Liège, division de Verviers](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-verviers/contact) | Rue du Tribunal 4, 4800 Verviers | 02&nbsp;682&nbsp;03&nbsp;28 | verviers.greffe.te@just.fgov.be |
 | [Liège, division de Namur](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-namur/contact) | Rue Général Michel 10, 5000 Namur | 02&nbsp;682&nbsp;04&nbsp;27 | namur.faillites.te@just.fgov.be |
-| [Liège, division de Dinant](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-dinant/contact) | Rue Arthur Defoin 215B, 5500 Dinant | 02&nbsp;682&nbsp;18&nbsp;72 | dinant.greffe.te@just.fgov.be |
+| [Liège, division de Dinant](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-dinant/contact) | Rue Général Michel 10, 5000 Namur, depuis le 1er janvier 2027 (audiences : Rue Arthur Defoin 215B, 5500 Dinant) | 02&nbsp;682&nbsp;18&nbsp;72 | dinant.greffe.te@just.fgov.be |
 | [Liège, division d'Arlon](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-arlon/contact) | Place Schalbert A, 6700 Arlon | 02&nbsp;682&nbsp;23&nbsp;43 | luxembourg.faillites.te@just.fgov.be |
 | [Liège, division de Marche-en-Famenne](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-marche-en-famenne/contact) | Place Schalbert A, 6700 Arlon (audiences : Rue Victor Libert 9, 6900 Marche-en-Famenne) | 02&nbsp;682&nbsp;19&nbsp;89 | luxembourg.faillites.te@just.fgov.be |
 | [Liège, division de Neufchâteau](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-de-liege-division-neufchateau/contact) | Place Schalbert A, 6700 Arlon (audiences : Place Charles Bergh 7, 6840 Neufchâteau) | 02&nbsp;682&nbsp;08&nbsp;24 | luxembourg.faillites.te@just.fgov.be |
 | [Eupen](https://www.tribunaux-rechtbanken.be/fr/tribunal-de-lentreprise-deupen/contact) | Rathausplatz 4, 4700 Eupen | 02&nbsp;682&nbsp;08&nbsp;45 | kanzlei-ugeupen@just.fgov.be |
 
-Pour les tribunaux néerlandophones, y compris celui de Bruxelles, consultez le même site. Avant de vous déplacer, vérifiez l'adresse et les heures d'ouverture sur la page du tribunal : plusieurs greffes ont déménagé en 2025.
+Pour les tribunaux néerlandophones, y compris celui de Bruxelles, consultez le même site. Avant de vous déplacer, vérifiez l'adresse et les heures d'ouverture sur la page du tribunal : plusieurs greffes ont déménagé en 2025, et celui de Dinant le 1er janvier 2027. Le même jour, [les faillites de la province de Luxembourg sont passées à la division d'Arlon](./actualites/2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md).
 
 ---
 

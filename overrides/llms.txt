@@ -63,13 +63,14 @@ Le site est organisé en cinq rubriques, chacune ouverte par une page d'entrée 
   - Règlement collectif de dettes ou faillite (cas de l'indépendant) : https://infofaillite.be/comprendre/reglement-collectif-de-dettes-ou-faillite/
   - Liquidation déficitaire ou faillite (fermer une société endettée) : https://infofaillite.be/comprendre/liquidation-deficitaire/
   - Liquidation judiciaire en Belgique (terme français, dissolution judiciaire, liquidateur, passage à la faillite) : https://infofaillite.be/comprendre/liquidation-judiciaire/
+  - Regsol, registre central de la solvabilité (volet public ou private, connexion par eID, itsme ou mot de passe, déclaration de créance, accès au dossier, tarifs 2027, articles XX.9, XX.15 à XX.19, XX.131 et XX.155) : https://infofaillite.be/comprendre/regsol/
   - Tribunal de l'entreprise (compétences, neuf tribunaux et divisions, tribunal compétent pour une faillite) : https://infofaillite.be/comprendre/tribunal-de-l-entreprise/
   - Saisie sur salaire (montants insaisissables, calcul, procédure, effet de la faillite) : https://infofaillite.be/comprendre/saisie-sur-salaire/
   - Cessation d'activité ou faillite (indépendant qui arrête avec des dettes) : https://infofaillite.be/comprendre/cessation-d-activite/
   - Radiation BCE (délai d'un mois, radiation d'office après faillite ou liquidation, articles III.42 et III.52, conséquences) : https://infofaillite.be/comprendre/radiation-bce/
   - Faillite rapportée (opposition, tierce opposition, appel contre le jugement de faillite) : https://infofaillite.be/comprendre/faillite-rapportee/
   - Guide pas à pas : faire aveu de faillite en six étapes : https://infofaillite.be/guides/aveu-de-faillite/
-- Questions fréquentes (80 questions, par profil et par thème) : https://infofaillite.be/faq/
+- Questions fréquentes (83 questions, par profil et par thème) : https://infofaillite.be/faq/
 - Pages utiles :
   - Délais importants : https://infofaillite.be/delais/
   - Glossaire : https://infofaillite.be/glossaire/

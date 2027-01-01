@@ -27,7 +27,57 @@ Vous pouvez aussi [parcourir les notes par thème](themes.md).
 Vous cherchez une entreprise précise ou les derniers jugements ? Consultez [la liste des faillites publiées au Moniteur belge](../creanciers/savoir-si-une-entreprise-est-en-faillite.md), à jour et par tribunal.
 
 <!-- actualites:auto:start -->
+## 2027
+
+<div class="ifa-note" data-type="legislation" data-themes="aveu reorganisation-judiciaire acteurs-secondaires" markdown>
+
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-note__meta">Publiée le 1 janvier 2027 · Arrêté royal du 1er décembre 2026, Moniteur belge du 9 décembre 2026, 1 décembre 2026</span>
+
+### [Tribunal de l'entreprise : les faillites passent à Arlon](2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md)
+
+Depuis le 1er janvier 2027, les nouvelles faillites et réorganisations judiciaires de la province de Luxembourg relèvent de la division d'Arlon du tribunal de l'entreprise de Liège, et non plus de celle de Neufchâteau. Les dossiers ouverts avant cette date restent à Neufchâteau. Le même jour, le greffe de Dinant a rejoint celui de Namur.
+
+[Aveu de faillite](themes.md#aveu){ .ifa-tag } [Réorganisation judiciaire, pre-pack et dissolution judiciaire](themes.md#reorganisation-judiciaire){ .ifa-tag } [Ministère public et chambre des entreprises en difficulté](themes.md#acteurs-secondaires){ .ifa-tag }
+
+</div>
+
 ## 2026
+
+<div class="ifa-note" data-type="jurisprudence" data-themes="droits-failli aveu delais" markdown>
+
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-note__meta">Publiée le 31 décembre 2026 · Cour constitutionnelle, 23 octobre 2025</span>
+
+### [Le délai de recours du failli contre le jugement de faillite court de la signification, pas de la publication](2026-12-31-delai-recours-failli-signification.md)
+
+Par deux arrêts, la Cour constitutionnelle juge que le délai de quinze jours dont dispose le failli pour contester le jugement déclaratif, par tierce opposition après un aveu ou par appel après une citation, ne peut pas courir de la publication au Moniteur belge : il court de la signification que le curateur doit lui faire.
+
+[Droits du failli](themes.md#droits-failli){ .ifa-tag } [Aveu de faillite](themes.md#aveu){ .ifa-tag } [Délais de procédure](themes.md#delais){ .ifa-tag }
+
+</div>
+
+<div class="ifa-note" data-type="legislation" data-themes="reforme-legislative periode-suspecte responsabilite-dirigeants reorganisation-judiciaire" markdown>
+
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-note__meta">Publiée le 24 décembre 2026 · Directive (UE) 2026/799 du Parlement européen et du Conseil du 30 mars 2026 harmonisant certains aspects du droit de l'insolvabilité, 30 mars 2026</span>
+
+### [La directive européenne 2026/799 harmonise certains aspects du droit de l'insolvabilité, avec une transposition attendue pour le 22 janvier 2029](2026-12-24-directive-insolvabilite-2026-799.md)
+
+La directive (UE) 2026/799 fixe des règles minimales communes sur les actions révocatoires, la recherche des actifs, le pre-pack, l'obligation des dirigeants de demander l'ouverture d'une procédure d'insolvabilité et les comités de créanciers. Les États membres ont jusqu'au 22 janvier 2029 pour la transposer.
+
+[Réformes du Livre XX](themes.md#reforme-legislative){ .ifa-tag } [Période suspecte et nullités](themes.md#periode-suspecte){ .ifa-tag } [Comblement de passif et responsabilité des dirigeants](themes.md#responsabilite-dirigeants){ .ifa-tag } [Réorganisation judiciaire, pre-pack et dissolution judiciaire](themes.md#reorganisation-judiciaire){ .ifa-tag }
+
+</div>
+
+<div class="ifa-note" data-type="jurisprudence" data-themes="suretes-reelles declaration-creance liquidation" markdown>
+
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-note__meta">Publiée le 17 décembre 2026 · Cour de cassation (3e ch.), 28 avril 2025</span>
+
+### [Le créancier hypothécaire doit renouveler son inscription même si elle expire pendant la faillite](2026-12-17-cassation-renouvellement-inscription-hypothecaire.md)
+
+La faillite du débiteur ne fige pas les droits du créancier hypothécaire. Si l'inscription de son hypothèque arrive à expiration après le jugement déclaratif, il doit la renouveler pour conserver son droit de préférence jusqu'à ce que celui-ci soit reporté sur le prix du bien.
+
+[Gage, hypothèque et réserve de propriété](themes.md#suretes-reelles){ .ifa-tag } [Déclaration de créance](themes.md#declaration-creance){ .ifa-tag } [Réalisation des actifs](themes.md#liquidation){ .ifa-tag }
+
+</div>
 
 <div class="ifa-note" data-type="jurisprudence" data-themes="periode-suspecte delais" markdown>
 

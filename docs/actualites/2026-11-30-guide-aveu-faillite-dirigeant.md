@@ -103,7 +103,7 @@ Le mois de l'article XX.102 est un délai court, et il se prépare : pièces de 
 
 ## Sur le même thème
 
-- [Interdiction de gérer : appel prolongé à l'étranger](2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md) — jurisprudence, 9 décembre 2026
-- [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](2026-12-03-gand-business-angel-administrateur-responsabilite.md) — jurisprudence, 3 décembre 2026
-- [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
+- [Tribunal de l'entreprise : les faillites passent à Arlon](2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md) — législation, 1 janvier 2027
+- [Le délai de recours du failli contre le jugement de faillite court de la signification, pas de la publication](2026-12-31-delai-recours-failli-signification.md) — jurisprudence, 31 décembre 2026
+- [La directive européenne 2026/799 harmonise certains aspects du droit de l'insolvabilité, avec une transposition attendue pour le 22 janvier 2029](2026-12-24-directive-insolvabilite-2026-799.md) — législation, 24 décembre 2026
 <!-- actualites:auto:end -->

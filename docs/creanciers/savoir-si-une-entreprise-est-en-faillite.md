@@ -44,7 +44,7 @@ Chaque lien ouvre les avis des 30 derniers jours d'un seul tribunal de l'entrepr
 | [du Hainaut, division Tournai](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=du+Hainaut%2C+division+Tournai.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Tournai | 166 |
 | [de Liège, division Neufchâteau](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=de+Li%E8ge%2C+division+Neufch%E2teau.+Ouverture+de+la+faillite&pdd=2026-12-01&pdf=2099-12-31) | Neufchâteau, Arlon, Marche-en-Famenne | 118 |
 
-*Comptage fait sur le site du Moniteur belge le 30 décembre 2026, pour les avis publiés depuis le 1er janvier.* Un avis peut être republié ou rectifié : ces nombres mesurent des publications, pas des entreprises. Les avis de Huy, Verviers, Dinant, Arlon et Marche-en-Famenne ne portent pas leur propre intitulé ; vous les trouvez surtout sous Liège, Namur et Neufchâteau. Pour la Communauté germanophone, dont les avis n'ont pas de lien propre, ouvrez [les avis des douze derniers mois qui citent Eupen](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite&pdd=2026-01-01&pdf=2099-12-31&text1=Eupen){ data-jours="365" }.
+*Comptage fait sur le site du Moniteur belge le 30 décembre 2026, pour les avis publiés depuis le 1er janvier.* Un avis peut être republié ou rectifié : ces nombres mesurent des publications, pas des entreprises. Les avis de Huy, Verviers, Dinant, Arlon et Marche-en-Famenne ne portent pas leur propre intitulé ; vous les trouvez surtout sous Liège, Namur et Neufchâteau. Depuis le 1er janvier 2027, les nouvelles faillites de la province de Luxembourg relèvent de la [division d'Arlon](../actualites/2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md) : cherchez aussi, dès leur publication, [les avis de la division Arlon](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=de+Li%E8ge%2C+division+Arlon.+Ouverture+de+la+faillite&pdd=2027-01-01&pdf=2099-12-31). Pour la Communauté germanophone, dont les avis n'ont pas de lien propre, ouvrez [les avis des douze derniers mois qui citent Eupen](https://www.ejustice.just.fgov.be/cgi/rech_res.pl?language=fr&trier=publication&fr=f&exp=Ouverture+de+la+faillite&pdd=2026-01-01&pdf=2099-12-31&text1=Eupen){ data-jours="365" }.
 
 ### La liste complète, sans limite de date { #liste-complete }
 
@@ -130,7 +130,7 @@ Aucun registre ne montre tout. La BCE répond le plus vite, le Moniteur donne le
 
 ### Qui peut ouvrir un dossier sur Regsol ? { #regsol }
 
-Regsol est le registre central de la solvabilité, tenu par les ordres d'avocats (article XX.16). Le dossier s'ouvre aux magistrats, au curateur, au failli et aux **créanciers**. Un autre **tiers intéressé** peut demander l'accès au juge-commissaire, qui peut le limiter (article XX.18). Vous y [déclarez votre créance](declarer-creance.md) et vous y suivez sa [vérification](verification-contestation.md).
+Regsol est le registre central de la solvabilité, tenu par les ordres d'avocats (article XX.16). Le dossier s'ouvre aux magistrats, au curateur, au failli et aux **créanciers**. Un autre **tiers intéressé** peut demander l'accès au juge-commissaire, qui peut le limiter (article XX.18). Le volet public et le volet private, la connexion et les tarifs sont expliqués dans [Regsol, mode d'emploi](../comprendre/regsol.md). Vous y [déclarez votre créance](declarer-creance.md) et vous y suivez sa [vérification](verification-contestation.md).
 
 ---
 

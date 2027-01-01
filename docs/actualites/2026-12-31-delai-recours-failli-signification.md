@@ -70,7 +70,7 @@ Le délai reste court. Un failli qui envisage de contester le jugement a intér�
 
 ## Sur le même thème
 
+- [Tribunal de l'entreprise : les faillites passent à Arlon](2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md) — législation, 1 janvier 2027
 - [Date de cessation de paiement : appel en 15 jours](2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md) — jurisprudence, 15 décembre 2026
 - [En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](2026-12-10-droit-passerelle-faillite-2026.md) — pratique, 10 décembre 2026
-- [Interdiction de gérer : appel prolongé à l'étranger](2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md) — jurisprudence, 9 décembre 2026
 <!-- actualites:auto:end -->

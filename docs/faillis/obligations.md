@@ -97,6 +97,16 @@ Indépendamment de la procédure civile de faillite, le parquet peut engager des
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">01.12.2026 · Arrêté royal du 1er décembre 2026, Moniteur belge du 9 décembre 2026</span>
+
+[Tribunal de l'entreprise : les faillites passent à Arlon](../actualites/2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md)
+</div>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">23.10.2025 · Cour constitutionnelle</span>
+
+[Le délai de recours du failli contre le jugement de faillite court de la signification, pas de la publication](../actualites/2026-12-31-delai-recours-failli-signification.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">05.08.2026 · Tribunal de l'entreprise de Gand, division Gand (2e ch.)</span>
 
 [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](../actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md)

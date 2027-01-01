@@ -68,7 +68,7 @@ Le jugement rappelle qu'un siège au conseil emporte toutes les responsabilités
 
 ## Sur le même thème
 
-- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
-- [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
-- [Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md) — jurisprudence, 28 octobre 2026
+- [Tribunal de l'entreprise : les faillites passent à Arlon](2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md) — législation, 1 janvier 2027
+- [Le délai de recours du failli contre le jugement de faillite court de la signification, pas de la publication](2026-12-31-delai-recours-failli-signification.md) — jurisprudence, 31 décembre 2026
+- [La directive européenne 2026/799 harmonise certains aspects du droit de l'insolvabilité, avec une transposition attendue pour le 22 janvier 2029](2026-12-24-directive-insolvabilite-2026-799.md) — législation, 24 décembre 2026
 <!-- actualites:auto:end -->
