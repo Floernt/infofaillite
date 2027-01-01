@@ -479,7 +479,9 @@ Regsol public, sur regsol.be, si vous êtes créancier, failli, dirigeant ou leu
 
 En principe en ligne, dans le registre Regsol, en retrouvant le dossier par le nom ou le numéro d'entreprise du failli. La déclaration indique le montant (capital, intérêts échus et frais), la cause de la dette et les sûretés qui la garantissent : privilège, gage, hypothèque. Elle est accompagnée des pièces justificatives (factures, contrats, jugements).
 
-L'envoi par écrit au curateur reste possible, notamment pour les travailleurs, qui peuvent aussi passer par leur syndicat. Une déclaration complète dès le départ évite les difficultés : on ne peut pas réclamer plus que ce qui a été déclaré, et l'oubli d'une sûreté peut faire perdre le rang préférentiel. Pensez à indiquer votre IBAN pour le paiement d'un éventuel dividende.
+Une société ou une ASBL établie en Belgique doit passer par Regsol. Une personne physique (un travailleur, un indépendant en nom propre) ou une société établie à l'étranger peut encore écrire au bureau du curateur, par recommandé ou contre récépissé, sauf si un avocat ou un autre professionnel la représente (article XX.155, § 2, du CDE). Les travailleurs peuvent aussi passer par leur syndicat.
+
+Une déclaration complète dès le départ évite les difficultés : on ne peut pas réclamer plus que ce qui a été déclaré, et l'oubli d'une sûreté peut faire perdre le rang préférentiel. Pensez à indiquer votre IBAN pour le paiement d'un éventuel dividende.
 
 [Pour aller plus loin : le contenu de la déclaration](../creanciers/declarer-creance.md){ .ifa-more }
 
@@ -1343,7 +1345,7 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "name": "Comment déclarer une créance ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "En principe en ligne, dans le registre Regsol, en retrouvant le dossier par le nom ou le numéro d'entreprise du failli. La déclaration indique le montant (capital, intérêts échus et frais), la cause de la dette et les sûretés qui la garantissent : privilège, gage, hypothèque. Elle est accompagnée des pièces justificatives (factures, contrats, jugements). L'envoi par écrit au curateur reste possible, notamment pour les travailleurs, qui peuvent aussi passer par leur syndicat. Une déclaration complète dès le départ évite les difficultés : on ne peut pas réclamer plus que ce qui a été déclaré, et l'oubli d'une sûreté peut faire perdre le rang préférentiel. Pensez à indiquer votre IBAN pour le paiement d'un éventuel dividende."
+        "text": "En principe en ligne, dans le registre Regsol, en retrouvant le dossier par le nom ou le numéro d'entreprise du failli. La déclaration indique le montant (capital, intérêts échus et frais), la cause de la dette et les sûretés qui la garantissent : privilège, gage, hypothèque. Elle est accompagnée des pièces justificatives (factures, contrats, jugements). Une société ou une ASBL établie en Belgique doit passer par Regsol. Une personne physique (un travailleur, un indépendant en nom propre) ou une société établie à l'étranger peut encore écrire au bureau du curateur, par recommandé ou contre récépissé, sauf si un avocat ou un autre professionnel la représente (article XX.155, § 2, du CDE). Les travailleurs peuvent aussi passer par leur syndicat. Une déclaration complète dès le départ évite les difficultés : on ne peut pas réclamer plus que ce qui a été déclaré, et l'oubli d'une sûreté peut faire perdre le rang préférentiel. Pensez à indiquer votre IBAN pour le paiement d'un éventuel dividende."
       }
     },
     {

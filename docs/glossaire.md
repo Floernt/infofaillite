@@ -58,7 +58,7 @@ Tous les termes juridiques de la procédure de faillite expliqués simplement, c
 
 ## D
 
-**Déclaration de créance** — Formalité obligatoire par laquelle un créancier informe le curateur de l'existence et du montant de sa créance. Elle doit être déposée via REGSOL ou par recommandé au curateur dans le délai fixé par le jugement de faillite, au maximum trente jours à compter de celui-ci (article XX.104). Sans déclaration, le créancier ne peut pas être payé.
+**Déclaration de créance** — Formalité obligatoire par laquelle un créancier informe le curateur de l'existence et du montant de sa créance. Elle se dépose sur [REGSOL](comprendre/regsol.md#creance) dans le délai fixé par le jugement de faillite, au maximum trente jours à compter de celui-ci (article XX.104). Seules les personnes morales établies à l'étranger et les personnes physiques peuvent encore l'adresser au bureau du curateur, par recommandé ou contre récépissé, et seulement si aucun professionnel, comme un avocat, ne les représente (article XX.155, § 2). Sans déclaration, le créancier ne peut pas être payé.
 
 **Décharge** — Libération d'une obligation. La caution déchargée est libérée de son engagement de garantie. Le curateur déchargé est libéré de sa mission à la clôture de la faillite.
 
