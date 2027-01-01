@@ -7,7 +7,7 @@ keywords: moniteur belge faillites, liste des entreprises en faillite belgique, 
   namur, comment savoir si une entreprise est en faillite, vérifier faillite entreprise
   belgique, BCE situation juridique faillite, Regsol consulter faillite
 published: '2026-11-30'
-updated: '2026-12-30'
+updated: '2027-01-01'
 ---
 # Faillites au Moniteur belge : consulter la liste et vérifier une entreprise
 

@@ -11,7 +11,7 @@ public:
 - independant
 - dirigeant
 - creancier
-updated: '2026-12-06'
+updated: '2027-01-01'
 ---
 # Tribunal de l'entreprise : que juge-t-il et lequel est compétent pour une faillite ?
 

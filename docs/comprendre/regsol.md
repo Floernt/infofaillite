@@ -1,7 +1,7 @@
 ---
 title: 'Regsol public ou private : connexion, créance, accès'
-description: 'Regsol public ou private : quelle entrée choisir, se connecter par eID ou itsme,
-  déclarer une créance et accéder au dossier. Tarifs 2027.'
+description: 'Regsol public ou private : quelle entrée choisir, se connecter par eID
+  ou itsme, déclarer une créance et accéder au dossier. Tarifs 2027.'
 keywords: regsol, regsol public, regsol private, private regsol, regsol login, regsol
   connexion, regsol créer un compte, regsol faillite, regsol belgique, registre central
   de la solvabilité, déclarer une créance regsol, tarif regsol 2027, regsol itsme
@@ -10,6 +10,7 @@ public:
 - creancier
 - independant
 - dirigeant
+updated: '2027-01-01'
 ---
 # Regsol : public ou private, connexion et accès au dossier
 

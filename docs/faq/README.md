@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-30'
+updated: '2027-01-01'
 hero:
   kicker: Questions fréquentes
   lede: Des réponses courtes et sourcées, classées dans l'ordre de la procédure, à

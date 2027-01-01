@@ -4,7 +4,7 @@ description: Comprendre la procédure de faillite en Belgique - Définition, act
 keywords: procédure de faillite belgique, déroulement faillite, curateur, juge-commissaire,
   période suspecte, clôture faillite, Livre XX Code de droit économique
 published: '2026-10-28'
-updated: '2026-12-23'
+updated: '2027-01-01'
 hero:
   kicker: La procédure
   lede: 'Du jugement déclaratif à la clôture : qui intervient, ce qui se passe, dans

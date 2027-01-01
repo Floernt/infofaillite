@@ -3,20 +3,27 @@ description: Actualités du droit belge de la faillite - Jurisprudence, doctrine
   législation commentées sur le Livre XX du Code de droit économique
 keywords: actualité faillite belgique, jurisprudence faillite, doctrine insolvabilité,
   Livre XX Code de droit économique, effacement dettes jurisprudence
-updated: '2026-12-30'
+updated: '2027-01-01'
 hide:
 - navigation
 - toc
 hero:
   kicker: Actualités
-  lede: "Décisions de jurisprudence, doctrine et réformes du Livre XX du Code de droit économique, commentées et reliées aux pages du guide qu'elles éclairent."
+  lede: Décisions de jurisprudence, doctrine et réformes du Livre XX du Code de droit
+    économique, commentées et reliées aux pages du guide qu'elles éclairent.
   actions:
-    - {label: "Lire les dernières notes", href: "#2026", primary: true}
-    - {label: "Parcourir par thème", href: "/actualites/themes/"}
+  - label: Lire les dernières notes
+    href: '#2026'
+    primary: true
+  - label: Parcourir par thème
+    href: /actualites/themes/
   facts:
-    - {count: notes, label: "notes publiées"}
-    - {count: jurisprudence, label: "décisions commentées"}
-    - {count: legislation, label: "réformes décryptées"}
+  - count: notes
+    label: notes publiées
+  - count: jurisprudence
+    label: décisions commentées
+  - count: legislation
+    label: réformes décryptées
 ---
 # Actualités du droit de l'insolvabilité
 

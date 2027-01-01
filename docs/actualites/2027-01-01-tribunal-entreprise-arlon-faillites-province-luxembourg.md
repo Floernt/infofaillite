@@ -14,15 +14,18 @@ themes:
 articles_cde:
 - XX.12
 - XX.102
-resume: Depuis le 1er janvier 2027, les nouvelles faillites et réorganisations judiciaires de la province
-  de Luxembourg relèvent de la division d'Arlon du tribunal de l'entreprise de Liège, et non plus de celle
-  de Neufchâteau. Les dossiers ouverts avant cette date restent à Neufchâteau. Le même jour, le greffe de
-  Dinant a rejoint celui de Namur.
-description: 'Faillites du Luxembourg jugées à Arlon depuis le 1er janvier 2027, greffe de Dinant déplacé
-  à Namur : dossiers en cours, cantons et adresses.'
-keywords: tribunal de l'entreprise arlon, tribunal de l'entreprise neufchâteau, tribunal de l'entreprise
-  dinant, tribunal de l'entreprise namur, greffe tribunal de l'entreprise arlon, faillite province de luxembourg,
-  faillite arlon, faillite marche-en-famenne, tribunal de l'entreprise de liège divisions 2027
+resume: Depuis le 1er janvier 2027, les nouvelles faillites et réorganisations judiciaires
+  de la province de Luxembourg relèvent de la division d'Arlon du tribunal de l'entreprise
+  de Liège, et non plus de celle de Neufchâteau. Les dossiers ouverts avant cette
+  date restent à Neufchâteau. Le même jour, le greffe de Dinant a rejoint celui de
+  Namur.
+description: 'Faillites du Luxembourg jugées à Arlon depuis le 1er janvier 2027, greffe
+  de Dinant déplacé à Namur : dossiers en cours, cantons et adresses.'
+keywords: tribunal de l'entreprise arlon, tribunal de l'entreprise neufchâteau, tribunal
+  de l'entreprise dinant, tribunal de l'entreprise namur, greffe tribunal de l'entreprise
+  arlon, faillite province de luxembourg, faillite arlon, faillite marche-en-famenne,
+  tribunal de l'entreprise de liège divisions 2027
+updated: '2027-01-01'
 ---
 # Depuis le 1er janvier 2027, les faillites de la province de Luxembourg se jugent à Arlon, et non plus à Neufchâteau
 
