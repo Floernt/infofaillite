@@ -27,15 +27,15 @@ Le curateur publie également les coordonnées de votre dossier sur [REGSOL](htt
 
 ## Comment déclarer : les deux méthodes
 
-### Via REGSOL (recommandé)
+### Via REGSOL (obligatoire pour une société établie en Belgique)
 
 La déclaration en ligne via REGSOL est la méthode la plus rapide et la plus fiable. Elle génère immédiatement un horodatage et un accusé de réception, ce qui vous protège en cas de litige sur la date.
 
-La procédure est simple : connectez-vous sur [REGSOL](https://www.regsol.be), recherchez le dossier par le nom de l'entreprise faillie ou son numéro BCE, ouvrez l'onglet "Déclaration de créance" et complétez le formulaire en joignant vos documents justificatifs (PDF, taille totale maximale de 10 Mo). La déclaration est immédiatement enregistrée. Compte, eID ou itsme, boutons gris : voir [comment se connecter à Regsol](../comprendre/regsol.md#connexion).
+La procédure est simple : connectez-vous sur [REGSOL](https://www.regsol.be), recherchez le dossier par le nom de l'entreprise faillie ou son numéro BCE, ouvrez l'onglet « Informations générales », cliquez sur le bouton d'introduction d'une créance et complétez le formulaire en joignant vos documents justificatifs. La déclaration est immédiatement enregistrée. Compte, eID ou itsme, boutons gris : voir [comment se connecter à Regsol](../comprendre/regsol.md#connexion).
 
 ### Par courrier recommandé au curateur
 
-Si vous êtes une personne physique ou une société établie à l'étranger, et que vous n'êtes pas représenté par un avocat ou un autre professionnel, vous pouvez également adresser votre déclaration par lettre recommandée avec accusé de réception au cabinet du curateur. Une société établie en Belgique doit, elle, passer par Regsol (article XX.155, § 2). Les coordonnées du curateur figurent sur REGSOL et dans l'extrait du jugement publié au Moniteur belge.
+Si vous êtes une personne physique ou une société établie à l'étranger, et que vous n'êtes pas représenté par un avocat ou un autre professionnel, vous pouvez également adresser votre déclaration par lettre recommandée au bureau du curateur, ou l'y déposer contre récépissé. Une société établie en Belgique doit, elle, passer par Regsol (article XX.155, § 2). Les coordonnées du curateur figurent sur REGSOL et dans l'extrait du jugement publié au Moniteur belge.
 
 Attention : c'est la date de réception par le curateur qui fait foi, pas la date d'envoi. Envoyez votre recommandé au moins cinq jours ouvrables avant l'échéance pour être sûr d'arriver à temps.
 

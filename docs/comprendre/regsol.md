@@ -105,7 +105,7 @@ Tant que le curateur n'a pas commencé à traiter toutes les lignes, vous pouvez
 
 ### Une société peut-elle encore déclarer par courrier ?
 
-**Non, si elle est établie en Belgique.** La loi oblige les créanciers à déclarer dans le registre. Elle ne dispense que les personnes physiques et les personnes morales établies à l'étranger, « sauf si elles sont représentées par un tiers qui fournit l'assistance judiciaire à titre professionnel », comme un avocat ou un expert-comptable (article XX.155, § 2).
+**Non, si elle est établie en Belgique.** La loi oblige les créanciers à déclarer dans le registre. Elle ne dispense que les personnes morales établies à l'étranger et les personnes physiques, « sauf si elles sont représentées par un tiers qui fournit l'assistance judiciaire à titre professionnel », comme un avocat ou un expert-comptable (article XX.155, § 2).
 
 Ceux qui sont dispensés peuvent déposer leur déclaration au bureau du curateur, par recommandé ou contre récépissé. Une SRL qui envoie ses factures par la poste prend le risque de ne pas être considérée comme ayant déclaré.
 

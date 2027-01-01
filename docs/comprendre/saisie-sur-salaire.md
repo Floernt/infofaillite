@@ -1,72 +1,82 @@
 ---
-title: 'Saisie sur salaire : montants 2026, calcul et faillite'
-description: 'Saisie sur salaire en Belgique : 1.419 euros insaisissables en 2026, tranches,
-  enfant à charge, procédure et effet d''une faillite.'
+title: 'Saisie sur salaire : montants 2027, calcul et faillite'
+description: 'Saisie sur salaire en Belgique : 1.478 euros insaisissables en 2027,
+  tranches, enfant à charge, procédure et effet d''une faillite.'
 keywords: saisie sur salaire, saisie sur salaire belgique, quotité saisissable, quotité
-  insaisissable, montant insaisissable 2026, montant insaisissable 2027, saisie-arrêt
+  insaisissable, montant insaisissable 2027, montant insaisissable 2026, saisie-arrêt
   sur salaire, cession de rémunération, enfant à charge saisie, saisie sur salaire
   faillite, saisie sur salaire règlement collectif de dettes
 published: '2026-12-04'
 public:
 - independant
-updated: '2026-12-04'
+updated: '2027-01-01'
 ---
 # Saisie sur salaire en Belgique : combien peut-on vous prendre ?
 
-En Belgique, un créancier ne peut saisir qu'une partie du salaire net. En 2026, les **1.419 premiers euros nets par mois sont insaisissables** (article 1409 du Code judiciaire, montants fixés par l'arrêté royal du 3 décembre 2025). Au-delà, l'employeur peut retenir au plus 20 % de la tranche qui va jusqu'à 1.524 euros, 30 % de la tranche jusqu'à 1.682 euros, 40 % de la tranche jusqu'à 1.839 euros, puis **tout ce qui dépasse 1.839 euros**. La retenue diminue de **88 euros par enfant à charge**. Ces limites ne protègent pas contre une saisie pour pension alimentaire. Les montants de 2027 doivent paraître au Moniteur belge avant le 31 décembre 2026.
+En Belgique, un créancier ne peut saisir qu'une partie du salaire net. Depuis le 1er janvier 2027, les **1.478 premiers euros nets par mois sont insaisissables** (article 1409 du Code judiciaire, montants fixés par l'arrêté royal du 9 décembre 2026). Au-delà, l'employeur peut retenir au plus 20 % de la tranche qui va jusqu'à 1.588 euros, 30 % de la tranche jusqu'à 1.752 euros, 40 % de la tranche jusqu'à 1.916 euros, puis **tout ce qui dépasse 1.916 euros**. La retenue diminue de **91 euros par enfant à charge**. Ces limites ne protègent pas contre une saisie pour pension alimentaire.
 
 !!! note "Information générale"
-    Les montants de cette page sont ceux en vigueur au 4 décembre 2026. Ceux de 2027 n'étaient pas encore publiés à cette date : la page sera mise à jour dès leur parution. Pour un calcul qui engage votre situation, faites vérifier votre fiche de paie et l'acte de saisie.
+    Les montants de cette page s'appliquent depuis le 1er janvier 2027. Ils ont paru au Moniteur belge du 17 décembre 2026. Si vous comparez avec un autre site, vérifiez l'année : certains affichent encore ceux de 2026. Pour un calcul qui engage votre situation, faites vérifier votre fiche de paie et l'acte de saisie.
 
 ---
 
 ## Quel montant peut être saisi sur un salaire ? { #montant-saisissable }
 
-Seule la part du salaire net qui dépasse 1.419 euros par mois peut être saisie, et seulement par tranches. Le calcul se fait sur la rémunération nette du mois civil, après retenue du précompte professionnel et des cotisations de sécurité sociale (article 1411 du Code judiciaire). Le pécule de vacances suit les mêmes règles que le salaire (article 1409, § 1er).
+Seule la part du salaire net qui dépasse 1.478 euros par mois peut être saisie, et seulement par tranches. Le calcul se fait sur la rémunération nette du mois civil, après retenue du précompte professionnel et des cotisations de sécurité sociale (article 1411 du Code judiciaire). Le pécule de vacances suit les mêmes règles que le salaire (article 1409, § 1er).
 
-| Revenu net du mois (2026) | Salaire d'un travailleur | Allocations de chômage, indemnités de maladie, pensions, revenus d'une activité indépendante | Retenue maximale sur la tranche |
+| Revenu net du mois (2027) | Salaire d'un travailleur | Allocations de chômage, indemnités de maladie, pensions, revenus d'une activité indépendante | Retenue maximale sur la tranche |
 |---|---|---|---|
-| Jusqu'à 1.419 euros | 0 % | 0 % | 0 euro |
-| De 1.419,01 à 1.524 euros | 20 % | 20 % | 21 euros |
-| De 1.524,01 à 1.682 euros | 30 % | 40 % | 47,40 euros (salaire) ou 63,20 euros (autres revenus) |
-| De 1.682,01 à 1.839 euros | 40 % | 40 % | 62,80 euros |
-| Au-delà de 1.839 euros | 100 % | 100 % | tout ce qui dépasse |
-| Par enfant à charge | 88 euros de moins | 88 euros de moins | dans la limite de la part saisissable |
+| Jusqu'à 1.478 euros | 0 % | 0 % | 0 euro |
+| De 1.478,01 à 1.588 euros | 20 % | 20 % | 22 euros |
+| De 1.588,01 à 1.752 euros | 30 % | 40 % | 49,20 euros (salaire) ou 65,60 euros (autres revenus) |
+| De 1.752,01 à 1.916 euros | 40 % | 40 % | 65,60 euros |
+| Au-delà de 1.916 euros | 100 % | 100 % | tout ce qui dépasse |
+| Par enfant à charge | 91 euros de moins | 91 euros de moins | dans la limite de la part saisissable |
 
-Deux barèmes coexistent. Le premier vise les salaires et traitements (article 1409, § 1er). Le second vise les « revenus d'autres activités », donc aussi ceux d'un indépendant (article 1409, § 1erbis), et la loi l'étend aux allocations de chômage, aux pensions et aux indemnités d'incapacité de travail (article 1410, § 1er). Il ne compte que deux paliers partiels : 20 % puis 40 % dès 1.524 euros.
+Deux barèmes coexistent. Le premier vise les salaires et traitements (article 1409, § 1er). Le second vise les « revenus d'autres activités », donc aussi ceux d'un indépendant (article 1409, § 1erbis), et la loi l'étend aux allocations de chômage, aux pensions et aux indemnités d'incapacité de travail (article 1410, § 1er). Il ne compte que deux paliers partiels : 20 % puis 40 % dès 1.588 euros.
 
 Les revenus se cumulent. Une personne qui touche un salaire à temps partiel et une allocation de chômage voit les deux montants additionnés pour appliquer les tranches (article 1411).
 
 ---
 
-## Quel est le montant insaisissable en Belgique en 2026 ? { #montant-insaisissable }
+## Quel est le montant insaisissable en Belgique en 2027 ? { #montant-insaisissable }
 
-Le montant insaisissable est de **1.419 euros nets par mois en 2026**, majoré de 88 euros par enfant à charge sous la forme d'une réduction de la retenue. Ces chiffres viennent de l'arrêté royal du 3 décembre 2025 portant exécution de l'article 1409, § 2, du Code judiciaire, publié au [Moniteur belge du 10 décembre 2025](https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=2025-12-10&numac=2025009304) (numac 2025009304). Ils s'appliquent depuis le 1er janvier 2026.
+Le montant insaisissable est de **1.478 euros nets par mois en 2027**, contre 1.419 euros en 2026. Chaque enfant à charge réduit la retenue de 91 euros. Ces chiffres viennent de l'arrêté royal du 9 décembre 2026 portant exécution de l'article 1409, § 2, du Code judiciaire, publié au [Moniteur belge du 17 décembre 2026](https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=2026-12-17&numac=2026009383) (numac 2026009383). Ils s'appliquent depuis le 1er janvier 2027.
 
-**Comment ils sont calculés.** Le Code fixe des montants de base (1.316 euros pour le seuil insaisissable, 81 euros par enfant) que le Roi adapte chaque année à l'indice santé lissé de novembre, arrondis à l'euro supérieur et jamais sous le revenu d'intégration sociale (article 1409, § 2). Pour 2026 : indice de novembre 2025 (133,07) divisé par celui de novembre 2022 (123,47).
+**Comment ils sont calculés.** Le Code fixe des montants de base (1.316 euros pour le seuil insaisissable, 81 euros par enfant) que le Roi adapte chaque année à l'indice santé lissé de novembre, arrondis à l'euro supérieur et jamais sous le revenu d'intégration sociale (article 1409, § 2). Pour 2027 : indice de novembre 2026 (138,62) divisé par celui de novembre 2022 (123,47).
 
-**Et en 2027 ?** Les nouveaux montants doivent être publiés au Moniteur belge avant le 31 décembre et entrent en vigueur le 1er janvier suivant (article 1409, § 2). Au 4 décembre 2026, aucun arrêté fixant les montants de 2027 n'avait paru. D'ici là, les chiffres de 2026 restent les seuls applicables. Les montants peuvent aussi être adaptés en cours d'année si l'indice varie de plus de 5 % (article 1409, § 2bis).
+**Et en 2026 ?** Les anciens montants servent encore à vérifier une retenue de l'an dernier. Ils venaient de l'arrêté royal du 3 décembre 2025 ([Moniteur belge du 10 décembre 2025](https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=2025-12-10&numac=2025009304)).
+
+| Montant net par mois | 2026 | 2027 |
+|---|---|---|
+| Part insaisissable, jusqu'à | 1.419 euros | 1.478 euros |
+| Tranche à 20 %, jusqu'à | 1.524 euros | 1.588 euros |
+| Tranche à 30 % (salaire) ou 40 % (autres revenus), jusqu'à | 1.682 euros | 1.752 euros |
+| Tranche à 40 %, jusqu'à | 1.839 euros | 1.916 euros |
+| Réduction par enfant à charge | 88 euros | 91 euros |
+
+**Quand changeront-ils ?** Les montants de 2028 doivent être publiés au Moniteur belge avant le 31 décembre 2027, pour le 1er janvier 2028 (article 1409, § 2). Une adaptation en cours d'année est prévue si l'indice varie de plus de 5 % (article 1409, § 2bis).
 
 ---
 
 ## Quel est le montant maximum d'une saisie sur salaire en Belgique ? { #montant-maximum }
 
-Il n'y a pas de plafond en euros. Sur les tranches protégées, la retenue ne peut pas dépasser 131,20 euros par mois pour un salaire (21 + 47,40 + 62,80) et 147 euros pour les allocations et revenus indépendants (21 + 126). Tout ce qui dépasse 1.839 euros nets peut ensuite être saisi.
+Il n'y a pas de plafond en euros. Sur les tranches protégées, la retenue ne peut pas dépasser 136,80 euros par mois pour un salaire (22 + 49,20 + 65,60) et 153,20 euros pour les allocations et revenus indépendants (22 + 131,20). Tout ce qui dépasse 1.916 euros nets peut ensuite être saisi.
 
-**Exemple simplifié et fictif.** Sophie est employée. Son salaire net est de 2.000 euros par mois et elle a un enfant à charge. Un créancier fait pratiquer une saisie-arrêt chez son employeur en 2026.
+**Exemple simplifié et fictif.** Sophie est employée. Son salaire net est de 2.000 euros par mois et elle a un enfant à charge. Un créancier fait pratiquer une saisie-arrêt chez son employeur en 2027.
 
 | Tranche | Montant de la tranche | Taux | Saisissable |
 |---|---|---|---|
-| 0 à 1.419 euros | 1.419 euros | 0 % | 0 euro |
-| 1.419,01 à 1.524 euros | 105 euros | 20 % | 21,00 euros |
-| 1.524,01 à 1.682 euros | 158 euros | 30 % | 47,40 euros |
-| 1.682,01 à 1.839 euros | 157 euros | 40 % | 62,80 euros |
-| 1.839,01 à 2.000 euros | 161 euros | 100 % | 161,00 euros |
-| **Total avant réduction** | | | **292,20 euros** |
-| Réduction pour un enfant à charge | | | - 88,00 euros |
-| **Retenue mensuelle** | | | **204,20 euros** |
+| 0 à 1.478 euros | 1.478 euros | 0 % | 0 euro |
+| 1.478,01 à 1.588 euros | 110 euros | 20 % | 22,00 euros |
+| 1.588,01 à 1.752 euros | 164 euros | 30 % | 49,20 euros |
+| 1.752,01 à 1.916 euros | 164 euros | 40 % | 65,60 euros |
+| 1.916,01 à 2.000 euros | 84 euros | 100 % | 84,00 euros |
+| **Total avant réduction** | | | **220,80 euros** |
+| Réduction pour un enfant à charge | | | - 91,00 euros |
+| **Retenue mensuelle** | | | **129,80 euros** |
 
-Sophie garde 1.795,80 euros. Si ces 2.000 euros étaient une allocation de chômage, la tranche de 1.524 à 1.682 euros serait saisissable à 40 % : la retenue monterait à 220 euros après la réduction pour enfant. Si plusieurs créanciers saisissent, ils se partagent cette même part : la loi limite ce qui peut être cédé ou saisi « au total » (article 1409, § 1er).
+Sophie garde 1.870,20 euros. Avec les montants de 2026, la retenue aurait été de 204,20 euros. Si ces 2.000 euros étaient une allocation de chômage, la tranche de 1.588 à 1.752 euros serait saisissable à 40 % : la retenue monterait à 146,20 euros après la réduction pour enfant. Si plusieurs créanciers saisissent, ils se partagent cette même part : la loi limite ce qui peut être cédé ou saisi « au total » (article 1409, § 1er).
 
 La réduction pour enfant n'est pas automatique. Le débiteur doit remettre à son employeur le formulaire de déclaration d'enfant à charge, joint à l'acte de saisie, avec une preuve : composition de ménage, attestation de la mutuelle, jugement de garde ou extraits de compte prouvant le paiement d'une contribution alimentaire (articles 1409ter et 1409quater). Elle joue à partir du mois suivant, si l'employeur l'a reçue dix jours ouvrables avant la date de paie.
 
@@ -158,13 +168,13 @@ Cette voie est fermée à l'indépendant en activité, et le règlement collecti
 
 ## Questions fréquentes { #faq }
 
-**Quand les montants insaisissables de 2027 seront-ils connus ?** Avant le 31 décembre 2026, par un arrêté royal publié au Moniteur belge, pour une entrée en vigueur le 1er janvier 2027 (article 1409, § 2, du Code judiciaire). Ils dépendent de l'indice santé lissé de novembre 2026. Au 4 décembre 2026, ils n'étaient pas encore publiés.
+**Les montants insaisissables ont-ils changé au 1er janvier 2027 ?** Oui. La part protégée passe de 1.419 à 1.478 euros nets par mois, et la réduction par enfant à charge de 88 à 91 euros. L'arrêté royal du 9 décembre 2026 a paru au Moniteur belge le 17 décembre 2026.
 
 **Mon employeur doit-il appliquer la réduction pour enfant à charge de lui-même ?** Non. Vous devez lui remettre le formulaire de déclaration d'enfant à charge avec une preuve, et en envoyer une copie au créancier. Une seule déclaration suffit par procédure, même si plusieurs créanciers s'y joignent (article 1409ter, § 1er).
 
 **Les allocations familiales peuvent-elles être saisies ?** Non. Les prestations familiales ne sont ni cessibles ni saisissables (article 1410, § 2, du Code judiciaire). Il en va de même du revenu d'intégration et de l'aide sociale du CPAS.
 
-**Les revenus d'un indépendant sont-ils protégés ?** Oui. Les revenus d'autres activités que le travail salarié sont protégés par le barème de l'article 1409, § 1erbis : 1.419 euros insaisissables en 2026, puis 20 % et 40 %, et tout au-delà de 1.839 euros. Une saisie peut aussi viser les biens de l'activité : voir [les dettes avant la faillite](dettes-avant-faillite.md).
+**Les revenus d'un indépendant sont-ils protégés ?** Oui. Les revenus d'autres activités que le travail salarié sont protégés par le barème de l'article 1409, § 1erbis : 1.478 euros insaisissables en 2027, puis 20 % et 40 %, et tout au-delà de 1.916 euros. Une saisie peut aussi viser les biens de l'activité : voir [les dettes avant la faillite](dettes-avant-faillite.md).
 
 **Une saisie sur salaire peut-elle continuer pendant ma faillite ?** Non, pour les dettes antérieures au jugement : la saisie est suspendue (article XX.120 du Code de droit économique) et le créancier doit déclarer sa créance. Si vous n'êtes pas encore en faillite mais avez cessé vos paiements, le délai d'un mois pour faire aveu court déjà : voir [l'aveu de faillite en six étapes](../guides/aveu-de-faillite.md).
 
@@ -179,6 +189,7 @@ Cette voie est fermée à l'indépendant en activité, et le règlement collecti
 - [Déclarer sa créance dans une faillite](../creanciers/declarer-creance.md)
 - [Les alternatives à la faillite](procedures-alternatives.md)
 - [Code judiciaire, cinquième partie, articles 1409 à 1412 et 1539 à 1543 (Justel)](https://www.ejustice.just.fgov.be/eli/loi/1967/10/10/1967101056/justel)
+- [Arrêté royal du 9 décembre 2026, montants 2027 (Moniteur belge)](https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=2026-12-17&numac=2026009383)
 - [Arrêté royal du 3 décembre 2025, montants 2026 (Moniteur belge)](https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=2025-12-10&numac=2025009304)
 - [Saisie et cession sur salaires (SPF Emploi)](https://emploi.belgique.be/fr/themes/remuneration/protection-de-la-remuneration/saisie-et-cession-sur-salaires)
 - [Code de droit économique, livre XX (Justel)](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel)

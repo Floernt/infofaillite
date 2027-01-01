@@ -4,7 +4,7 @@ description: Guide complet pour les créanciers d'une faillite en Belgique - Dé
 keywords: créancier faillite belgique, déclarer créance faillite, délai 30 jours créance,
   dividende faillite, rang créanciers belgique
 published: '2026-03-05'
-updated: '2026-12-30'
+updated: '2027-01-01'
 hero:
   kicker: Je suis créancier
   lede: 'Votre client, locataire ou partenaire est en faillite. Vous êtes créancier
@@ -53,7 +53,7 @@ Votre client, locataire ou partenaire commercial a été déclaré en faillite ?
 
 ## Ce que vous devez faire en premier
 
-La déclaration de créance est la démarche la plus importante. Sans elle, vous ne pouvez pas être payé, quelle que soit la validité de votre dette. Vous devez déclarer via [REGSOL](https://www.regsol.be) ou par courrier recommandé au curateur dont les coordonnées figurent sur REGSOL. La déclaration doit mentionner le montant exact, la cause de la dette, toutes vos garanties éventuelles (hypothèque, gage, privilège) et l'IBAN sur lequel vous souhaitez recevoir votre dividende.
+La déclaration de créance est la démarche la plus importante. Sans elle, vous ne pouvez pas être payé, quelle que soit la validité de votre dette. Une société établie en Belgique doit déclarer sur [REGSOL](../comprendre/regsol.md#creance). Une société établie à l'étranger ou une personne physique peut aussi écrire au bureau du curateur, par recommandé ou contre récépissé, si aucun professionnel ne la représente (article XX.155, § 2). La déclaration doit mentionner le montant exact, la cause de la dette, toutes vos garanties éventuelles (hypothèque, gage, privilège) et l'IBAN sur lequel vous souhaitez recevoir votre dividende.
 
 Si votre créance est garantie par une caution, énoncez-la dans votre déclaration, avec ses nom, prénom et adresse, ou au plus tard dans les trois mois du jugement déclaratif. À défaut, la caution consommateur (pour une sûreté antérieure à 2026, la caution à titre gratuit) est déchargée et vous perdez votre recours contre elle (article XX.156, alinéa 3). Voyez [les sûretés et cautions dans la faillite](suretes-cautions.md#mention-caution-declaration).
 
@@ -63,7 +63,7 @@ Si votre créance est garantie par une caution, énoncez-la dans votre déclarat
 
 ### 1. Déclarer votre créance (dans les 30 jours)
 
-Vous déposez votre déclaration via REGSOL ou par recommandé au curateur. La déclaration doit être complète dès le départ — vous ne pourrez plus augmenter le montant après la vérification définitive. Pour la procédure détaillée et les erreurs à éviter, consultez [déclarer votre créance dans les trente jours](declarer-creance.md). Pour tout ce qui concerne les hypothèques, gages et cautions, lisez [les sûretés et cautions dans la faillite](suretes-cautions.md).
+Vous déposez votre déclaration sur REGSOL, ou auprès du curateur si vous êtes dispensé de la voie électronique. La déclaration doit être complète dès le départ — vous ne pourrez plus augmenter le montant après la vérification définitive. Pour la procédure détaillée et les erreurs à éviter, consultez [déclarer votre créance dans les trente jours](declarer-creance.md). Pour tout ce qui concerne les hypothèques, gages et cautions, lisez [les sûretés et cautions dans la faillite](suretes-cautions.md).
 
 ### 2. Attendre la vérification (de J+35 à douze mois)
 
