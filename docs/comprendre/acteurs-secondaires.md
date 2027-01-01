@@ -129,3 +129,21 @@ Le FFE paie aux travailleurs licenciés lors d'une faillite, dans la limite d'un
 - [Vos droits pendant la procédure de faillite](../faillis/droits.md)
 - [Déclarer votre créance dans les trente jours](../creanciers/declarer-creance.md)
 - [REGSOL — registre central de solvabilité](https://www.regsol.be)
+
+<!-- actualites:auto:start -->
+<div class="ifa-related" markdown>
+
+## Actualités liées
+
+<div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">01.12.2026 · Arrêté royal du 1er décembre 2026, Moniteur belge du 9 décembre 2026</span>
+
+[Tribunal de l'entreprise : les faillites passent à Arlon](../actualites/2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md)
+</div>
+</div>
+
+Toutes les notes sur : [Ministère public et chambre des entreprises en difficulté](../actualites/themes.md#acteurs-secondaires)
+
+</div>
+<!-- actualites:auto:end -->

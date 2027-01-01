@@ -6,7 +6,7 @@ keywords: questions fréquentes faillite, FAQ faillite belgique, faillite socié
 hide:
 - navigation
 published: '2026-10-29'
-updated: '2026-12-30'
+updated: '2027-01-01'
 hero:
   kicker: Questions fréquentes
   lede: Des réponses courtes et sourcées, classées dans l'ordre de la procédure, à
@@ -462,6 +462,15 @@ La Public Search de la Banque-Carrefour des Entreprises (BCE) est la source la p
 Le curateur écrit aux créanciers qu'il connaît, mais ce courrier n'est pas une condition pour agir. Le délai de déclaration court même si vous n'avez reçu aucune notification, et l'ignorance de la faillite ne le suspend pas. Pour les clients qui montrent des signes de fragilité (retards répétés, [procédure de réorganisation en cours](https://infoprj.be/creanciers/debiteur-en-prj/)), une consultation régulière de la BCE et du Moniteur belge évite les mauvaises surprises.
 
 [Consulter la liste des faillites au Moniteur belge et vérifier une entreprise](../creanciers/savoir-si-une-entreprise-est-en-faillite.md){ .ifa-more }
+
+</details>
+
+<details class="ifa-faq" id="regsol-public-ou-private" data-profils="creancier independant dirigeant" markdown>
+<summary>Regsol public ou private : lequel utiliser ?</summary>
+
+Regsol public, sur regsol.be, si vous êtes créancier, failli, dirigeant ou leur conseil. Regsol private est réservé aux curateurs, aux juges, aux greffes et au ministère public. Un compte avec adresse e-mail et mot de passe suffit pour déclarer une créance, sans frais ; l'eID ou itsme est nécessaire pour déposer un aveu de faillite ou une requête en réorganisation judiciaire. Une société établie en Belgique doit déclarer sa créance dans le registre (article XX.155, § 2, du CDE).
+
+[Pour aller plus loin : se connecter à Regsol et y déclarer une créance](../comprendre/regsol.md){ .ifa-more }
 
 </details>
 
@@ -1317,6 +1326,15 @@ Si le failli est une personne physique, le dessaisissement prend fin et il retro
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "La Public Search de la Banque-Carrefour des Entreprises (BCE) est la source la plus rapide : la rubrique « situation juridique » indique la faillite. L'extrait du jugement publié au Moniteur belge donne la date du jugement, le curateur désigné et le délai de déclaration des créances. Le curateur doit le faire publier dans les cinq jours (article XX.107 du CDE). Regsol, lui, ne se consulte qu'avec un compte, et le dossier est réservé aux créanciers et aux intéressés. Le curateur écrit aux créanciers qu'il connaît, mais ce courrier n'est pas une condition pour agir. Le délai de déclaration court même si vous n'avez reçu aucune notification, et l'ignorance de la faillite ne le suspend pas. Pour les clients qui montrent des signes de fragilité (retards répétés, procédure de réorganisation en cours), une consultation régulière de la BCE et du Moniteur belge évite les mauvaises surprises."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://infofaillite.be/faq/#regsol-public-ou-private",
+      "name": "Regsol public ou private : lequel utiliser ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Regsol public, sur regsol.be, si vous êtes créancier, failli, dirigeant ou leur conseil. Regsol private est réservé aux curateurs, aux juges, aux greffes et au ministère public. Un compte avec adresse e-mail et mot de passe suffit pour déclarer une créance, sans frais ; l'eID ou itsme est nécessaire pour déposer un aveu de faillite ou une requête en réorganisation judiciaire. Une société établie en Belgique doit déclarer sa créance dans le registre (article XX.155, § 2, du CDE)."
       }
     },
     {

@@ -52,7 +52,7 @@ Le partenaire qui envisage cette demande doit déposer une requête dans le regi
 
 ## Pour approfondir sur infofaillite.be
 
-- [L'effacement des dettes](../faillis/effacement.md)
+- [L'effacement des dettes après une faillite](../faillis/effacement.md)
 - [La clôture de la faillite](../comprendre/cloture.md)
 - [Les sûretés et cautions dans la faillite](../creanciers/suretes-cautions.md)
 - [Votre société est en faillite : ce qui change pour vous](../faillis/societe-en-faillite.md)

@@ -69,7 +69,7 @@ Jusqu'à l'intervention du législateur, et au plus tard jusqu'au 31 décembre 2
 
 ## Sur le même thème
 
+- [Le délai de recours du failli contre le jugement de faillite court de la signification, pas de la publication](2026-12-31-delai-recours-failli-signification.md) — jurisprudence, 31 décembre 2026
+- [La directive européenne 2026/799 harmonise certains aspects du droit de l'insolvabilité, avec une transposition attendue pour le 22 janvier 2029](2026-12-24-directive-insolvabilite-2026-799.md) — législation, 24 décembre 2026
 - [Date de cessation de paiement : appel en 15 jours](2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md) — jurisprudence, 15 décembre 2026
-- [En 2026, le droit passerelle verse jusqu'à 2.128,11 euros par mois à l'indépendant déclaré en faillite](2026-12-10-droit-passerelle-faillite-2026.md) — pratique, 10 décembre 2026
-- [Interdiction de gérer : appel prolongé à l'étranger](2026-12-09-cour-constitutionnelle-appel-interdiction-gerer-etranger.md) — jurisprudence, 9 décembre 2026
 <!-- actualites:auto:end -->

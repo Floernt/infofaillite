@@ -140,6 +140,11 @@ Démissionner sans rien faire n'efface pas les fautes déjà commises. Une démi
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">30.03.2026 · Directive (UE) 2026/799 du Parlement européen et du Conseil du 30 mars 2026 harmonisant certains aspects du droit de l'insolvabilité</span>
+
+[La directive européenne 2026/799 harmonise certains aspects du droit de l'insolvabilité, avec une transposition attendue pour le 22 janvier 2029](../actualites/2026-12-24-directive-insolvabilite-2026-799.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">05.08.2026 · Tribunal de l'entreprise de Gand, division Gand (2e ch.)</span>
 
 [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](../actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md)
@@ -158,11 +163,6 @@ Démissionner sans rien faire n'efface pas les fautes déjà commises. Une démi
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">10.09.2025 · Tribunal de l'entreprise francophone de Bruxelles</span>
 
 [Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](../actualites/2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md)
-</div>
-<div class="ifa-relcard" markdown>
-<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">06.03.2025 · Cour de cassation (1re ch.)</span>
-
-[La Cour de cassation confirme qu'un dirigeant démissionnaire reste « impliqué » dans la faillite de la société qu'il a quittée](../actualites/2026-10-28-cassation-dirigeant-demissionnaire-faillites-successives.md)
 </div>
 </div>
 

@@ -62,12 +62,13 @@ Plusieurs questions restent ouvertes et devront être tranchées par la jurispru
 ## Pour approfondir sur infofaillite.be
 
 - [Les sûretés et cautions dans la faillite](../creanciers/suretes-cautions.md)
-- [L'effacement des dettes](../faillis/effacement.md)
+- [L'effacement des dettes après une faillite](../faillis/effacement.md)
 - [Votre société est en faillite : ce qui change pour vous](../faillis/societe-en-faillite.md)
-- [Les procédures alternatives à la faillite](../comprendre/procedures-alternatives.md)
+- [Réorganisation judiciaire et autres alternatives à la faillite](../comprendre/procedures-alternatives.md)
 
 ## Sur le même thème
 
+- [Tribunal de l'entreprise : les faillites passent à Arlon](2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md) — législation, 1 janvier 2027
+- [La directive européenne 2026/799 harmonise certains aspects du droit de l'insolvabilité, avec une transposition attendue pour le 22 janvier 2029](2026-12-24-directive-insolvabilite-2026-799.md) — législation, 24 décembre 2026
 - [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](2026-11-26-nouveau-code-penal-banqueroute.md) — législation, 26 novembre 2026
-- [Faillite : ce que l'effacement et la décharge de caution changent pour le conjoint ou le partenaire du failli](2026-10-28-effacement-decharge-caution-conjoint-partenaire.md) — doctrine, 28 octobre 2026
 <!-- actualites:auto:end -->

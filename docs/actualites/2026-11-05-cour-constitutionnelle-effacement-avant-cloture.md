@@ -63,7 +63,7 @@ Le calcul du délai de trois ans part de l'expiration du droit de demander l'adm
 
 ## Pour approfondir sur infofaillite.be
 
-- [L'effacement des dettes](../faillis/effacement.md)
+- [L'effacement des dettes après une faillite](../faillis/effacement.md)
 - [La clôture de la faillite](../comprendre/cloture.md)
 - [La vérification des créances, la liquidation et la clôture](../comprendre/deroulement-phase-4-5.md)
 

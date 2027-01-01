@@ -116,6 +116,16 @@ Tous les fonds encaissés doivent être déposés à la Caisse des Dépôts et C
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">30.03.2026 · Directive (UE) 2026/799 du Parlement européen et du Conseil du 30 mars 2026 harmonisant certains aspects du droit de l'insolvabilité</span>
+
+[La directive européenne 2026/799 harmonise certains aspects du droit de l'insolvabilité, avec une transposition attendue pour le 22 janvier 2029](../actualites/2026-12-24-directive-insolvabilite-2026-799.md)
+</div>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">28.04.2025 · Cour de cassation (3e ch.)</span>
+
+[Le créancier hypothécaire doit renouveler son inscription même si elle expire pendant la faillite](../actualites/2026-12-17-cassation-renouvellement-inscription-hypothecaire.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">05.08.2026 · Tribunal de l'entreprise de Gand, division Gand (2e ch.)</span>
 
 [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](../actualites/2026-12-03-gand-business-angel-administrateur-responsabilite.md)
@@ -129,16 +139,6 @@ Tous les fonds encaissés doivent être déposés à la Caisse des Dépôts et C
 <span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">29.02.2024 · Loi du 29 février 2024 introduisant le livre II du Code pénal</span>
 
 [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](../actualites/2026-11-26-nouveau-code-penal-banqueroute.md)
-</div>
-<div class="ifa-relcard" markdown>
-<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">10.09.2025 · Tribunal de l'entreprise francophone de Bruxelles</span>
-
-[Fraude intragroupe avant faillite : le tribunal écarte les conventions et condamne personnellement le dirigeant](../actualites/2026-10-28-fraude-intragroupe-inopposabilite-dirigeant.md)
-</div>
-<div class="ifa-relcard" markdown>
-<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">08.01.2026 · Cour d'appel de Bruxelles (9e ch. F)</span>
-
-[Faillite : l'ancien administrateur doit rembourser l'intégralité de son compte courant, même si celui-ci dépasse le passif](../actualites/2026-10-28-compte-courant-administrateur-integralite-passif.md)
 </div>
 </div>
 

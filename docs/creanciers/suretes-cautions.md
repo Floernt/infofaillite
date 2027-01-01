@@ -151,6 +151,11 @@ En cas de disproportion manifeste avec le patrimoine et les revenus du garant au
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">28.04.2025 · Cour de cassation (3e ch.)</span>
+
+[Le créancier hypothécaire doit renouveler son inscription même si elle expire pendant la faillite](../actualites/2026-12-17-cassation-renouvellement-inscription-hypothecaire.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--doctrine">Doctrine</span> <span class="ifa-date">28.10.2026</span>
 
 [Faillite : ce que l'effacement et la décharge de caution changent pour le conjoint ou le partenaire du failli](../actualites/2026-10-28-effacement-decharge-caution-conjoint-partenaire.md)
@@ -162,7 +167,7 @@ En cas de disproportion manifeste avec le patrimoine et les revenus du garant au
 </div>
 </div>
 
-Toutes les notes sur : [Cautions](../actualites/themes.md#caution)
+Toutes les notes sur : [Gage, hypothèque et réserve de propriété](../actualites/themes.md#suretes-reelles) · [Cautions](../actualites/themes.md#caution)
 
 </div>
 <!-- actualites:auto:end -->

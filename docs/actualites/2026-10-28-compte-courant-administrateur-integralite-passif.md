@@ -62,4 +62,8 @@ Céder ses actions et démissionner n'éteint pas la dette en compte courant. L'
 
 - [La liquidation des actifs et la réalisation du patrimoine](../comprendre/liquidation-actifs.md)
 - [Le curateur de faillite et le juge-commissaire](../comprendre/acteurs.md)
+
+## Sur le même thème
+
+- [Le créancier hypothécaire doit renouveler son inscription même si elle expire pendant la faillite](2026-12-17-cassation-renouvellement-inscription-hypothecaire.md) — jurisprudence, 17 décembre 2026
 <!-- actualites:auto:end -->

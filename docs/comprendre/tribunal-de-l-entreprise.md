@@ -11,7 +11,7 @@ public:
 - independant
 - dirigeant
 - creancier
-updated: '2026-12-06'
+updated: '2027-01-01'
 ---
 # Tribunal de l'entreprise : que juge-t-il et lequel est compétent pour une faillite ?
 
@@ -95,6 +95,8 @@ La Belgique compte **neuf tribunaux de l'entreprise**, selon le site officiel de
 | **Gand** (*Gent*) | Bruges, Courtrai, Furnes, Gand, Ostende, Audenarde, Termonde, Ypres |
 | **Louvain** (*Leuven*) | Une seule division |
 
+Au tribunal de l'entreprise de Liège, trois divisions seulement jugent les faillites : Liège, Namur et, pour la province de Luxembourg, [Arlon depuis le 1er janvier 2027](../actualites/2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md), à la place de Neufchâteau.
+
 Les adresses, horaires du greffe et coordonnées de chaque division figurent sur le [site officiel des cours et tribunaux](https://www.tribunaux-rechtbanken.be/fr/tribunaux/tribunal-de-lentreprise).
 
 ---
@@ -105,7 +107,7 @@ Chaque chambre est composée d'**un juge de carrière** et de **deux juges consu
 
 Le **ministère public**, exercé par le procureur du Roi et ses substituts, intervient dans certaines affaires, notamment en matière de faillite : il peut citer en faillite (article XX.100) et demander une interdiction de gérer.
 
-Le **greffe** reçoit les actes et tient les dossiers. En matière d'insolvabilité, le dossier est électronique : il est tenu dans le **Registre central de la solvabilité** (Regsol), en service depuis le 1er avril 2017.
+Le **greffe** reçoit les actes et tient les dossiers. En matière d'insolvabilité, le dossier est électronique : il est tenu dans le **Registre central de la solvabilité** ([Regsol](regsol.md)), en service depuis le 1er avril 2017.
 
 ---
 

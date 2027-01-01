@@ -4,7 +4,7 @@ description: Comment déclarer votre créance dans une faillite - Délai de 30 j
 keywords: déclarer créance faillite, délai 30 jours belgique, REGSOL créance, formulaire
   déclaration créance faillite, procédure déclaration faillite
 published: '2026-03-05'
-updated: '2026-12-30'
+updated: '2027-01-01'
 ---
 # Déclarer votre créance dans les trente jours
 
@@ -31,11 +31,11 @@ Le curateur publie également les coordonnées de votre dossier sur [REGSOL](htt
 
 La déclaration en ligne via REGSOL est la méthode la plus rapide et la plus fiable. Elle génère immédiatement un horodatage et un accusé de réception, ce qui vous protège en cas de litige sur la date.
 
-La procédure est simple : connectez-vous sur [REGSOL](https://www.regsol.be), recherchez le dossier par le nom de l'entreprise faillie ou son numéro BCE, ouvrez l'onglet "Déclaration de créance" et complétez le formulaire en joignant vos documents justificatifs (PDF, taille totale maximale de 10 Mo). La déclaration est immédiatement enregistrée.
+La procédure est simple : connectez-vous sur [REGSOL](https://www.regsol.be), recherchez le dossier par le nom de l'entreprise faillie ou son numéro BCE, ouvrez l'onglet "Déclaration de créance" et complétez le formulaire en joignant vos documents justificatifs (PDF, taille totale maximale de 10 Mo). La déclaration est immédiatement enregistrée. Compte, eID ou itsme, boutons gris : voir [comment se connecter à Regsol](../comprendre/regsol.md#connexion).
 
 ### Par courrier recommandé au curateur
 
-Vous pouvez également adresser votre déclaration par lettre recommandée avec accusé de réception au cabinet du curateur. Les coordonnées du curateur figurent sur REGSOL et dans l'extrait du jugement publié au Moniteur belge.
+Si vous êtes une personne physique ou une société établie à l'étranger, et que vous n'êtes pas représenté par un avocat ou un autre professionnel, vous pouvez également adresser votre déclaration par lettre recommandée avec accusé de réception au cabinet du curateur. Une société établie en Belgique doit, elle, passer par Regsol (article XX.155, § 2). Les coordonnées du curateur figurent sur REGSOL et dans l'extrait du jugement publié au Moniteur belge.
 
 Attention : c'est la date de réception par le curateur qui fait foi, pas la date d'envoi. Envoyez votre recommandé au moins cinq jours ouvrables avant l'échéance pour être sûr d'arriver à temps.
 
@@ -113,3 +113,21 @@ Vous pouvez modifier votre déclaration après envoi, à condition de contacter 
 - [Le paiement des dividendes aux créanciers](paiement-dividendes.md)
 - [Les délais importants à ne pas manquer](../delais.md)
 - [REGSOL — déclarer votre créance en ligne](https://www.regsol.be)
+
+<!-- actualites:auto:start -->
+<div class="ifa-related" markdown>
+
+## Actualités liées
+
+<div class="ifa-relcards" markdown>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">28.04.2025 · Cour de cassation (3e ch.)</span>
+
+[Le créancier hypothécaire doit renouveler son inscription même si elle expire pendant la faillite](../actualites/2026-12-17-cassation-renouvellement-inscription-hypothecaire.md)
+</div>
+</div>
+
+Toutes les notes sur : [Déclaration de créance](../actualites/themes.md#declaration-creance)
+
+</div>
+<!-- actualites:auto:end -->

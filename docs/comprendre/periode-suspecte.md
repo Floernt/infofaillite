@@ -153,6 +153,11 @@ Pour comprendre les sanctions encourues en cas de faute grave de gestion, consul
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">30.03.2026 · Directive (UE) 2026/799 du Parlement européen et du Conseil du 30 mars 2026 harmonisant certains aspects du droit de l'insolvabilité</span>
+
+[La directive européenne 2026/799 harmonise certains aspects du droit de l'insolvabilité, avec une transposition attendue pour le 22 janvier 2029](../actualites/2026-12-24-directive-insolvabilite-2026-799.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--jurisprudence">Jurisprudence</span> <span class="ifa-date">24.09.2026 · Cour constitutionnelle</span>
 
 [Date de cessation de paiement : appel en 15 jours](../actualites/2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md)

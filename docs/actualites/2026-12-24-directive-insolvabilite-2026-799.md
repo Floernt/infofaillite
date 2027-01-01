@@ -67,11 +67,11 @@ Le délai d'aveu de faillite de l'article XX.102 du CDE, un mois, est plus court
 - [La période suspecte et les nullités en faillite](../comprendre/periode-suspecte.md)
 - [Votre responsabilité personnelle de dirigeant](../faillis/responsabilite-dirigeant.md)
 - [La liquidation des actifs et la réalisation du patrimoine](../comprendre/liquidation-actifs.md)
-- [Les procédures alternatives à la faillite](../comprendre/procedures-alternatives.md)
+- [Réorganisation judiciaire et autres alternatives à la faillite](../comprendre/procedures-alternatives.md)
 
 ## Sur le même thème
 
+- [Tribunal de l'entreprise : les faillites passent à Arlon](2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md) — législation, 1 janvier 2027
 - [Date de cessation de paiement : appel en 15 jours](2026-12-15-cour-constitutionnelle-appel-date-cessation-paiement.md) — jurisprudence, 15 décembre 2026
 - [Un investisseur devenu administrateur répond de la poursuite d'une activité sans issue](2026-12-03-gand-business-angel-administrateur-responsabilite.md) — jurisprudence, 3 décembre 2026
-- [Aveu de faillite : ce que le dirigeant doit préparer et déposer dans le mois qui suit la cessation de paiements](2026-11-30-guide-aveu-faillite-dirigeant.md) — pratique, 30 novembre 2026
 <!-- actualites:auto:end -->

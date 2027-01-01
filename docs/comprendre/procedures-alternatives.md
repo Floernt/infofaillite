@@ -160,6 +160,16 @@ Le choix dépend d'abord de votre situation concrète :
 
 <div class="ifa-relcards" markdown>
 <div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">01.12.2026 · Arrêté royal du 1er décembre 2026, Moniteur belge du 9 décembre 2026</span>
+
+[Tribunal de l'entreprise : les faillites passent à Arlon](../actualites/2027-01-01-tribunal-entreprise-arlon-faillites-province-luxembourg.md)
+</div>
+<div class="ifa-relcard" markdown>
+<span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">30.03.2026 · Directive (UE) 2026/799 du Parlement européen et du Conseil du 30 mars 2026 harmonisant certains aspects du droit de l'insolvabilité</span>
+
+[La directive européenne 2026/799 harmonise certains aspects du droit de l'insolvabilité, avec une transposition attendue pour le 22 janvier 2029](../actualites/2026-12-24-directive-insolvabilite-2026-799.md)
+</div>
+<div class="ifa-relcard" markdown>
 <span class="ifa-type ifa-type--legislation">Législation</span> <span class="ifa-date">29.02.2024 · Loi du 29 février 2024 introduisant le livre II du Code pénal</span>
 
 [La banqueroute dans le nouveau Code pénal, en vigueur depuis le 1er septembre 2026](../actualites/2026-11-26-nouveau-code-penal-banqueroute.md)
