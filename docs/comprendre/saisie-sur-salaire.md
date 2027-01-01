@@ -1,7 +1,7 @@
 ---
 title: 'Saisie sur salaire : montants 2027, calcul et faillite'
-description: 'Saisie sur salaire en Belgique : 1.478 euros insaisissables en 2027, tranches,
-  enfant à charge, procédure et effet d''une faillite.'
+description: 'Saisie sur salaire en Belgique : 1.478 euros insaisissables en 2027,
+  tranches, enfant à charge, procédure et effet d''une faillite.'
 keywords: saisie sur salaire, saisie sur salaire belgique, quotité saisissable, quotité
   insaisissable, montant insaisissable 2027, montant insaisissable 2026, saisie-arrêt
   sur salaire, cession de rémunération, enfant à charge saisie, saisie sur salaire
@@ -9,7 +9,7 @@ keywords: saisie sur salaire, saisie sur salaire belgique, quotité saisissable,
 published: '2026-12-04'
 public:
 - independant
-updated: '2026-12-04'
+updated: '2027-01-01'
 ---
 # Saisie sur salaire en Belgique : combien peut-on vous prendre ?
 
